@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Footer from "./components/Footer";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.techtonis.com"),
@@ -45,6 +46,7 @@ export default function RootLayout({
       <body className="bg-slate-950 text-white min-h-screen flex flex-col justify-between antialiased">
         <main className="flex-grow">{children}</main>
         <Footer />
+        <SpeedInsights />
       </body>
     </html>
   );
