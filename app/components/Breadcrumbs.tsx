@@ -4,9 +4,9 @@ import { SITE_URL } from "../siteTeam";
 type Crumb = { name: string; href: string };
 
 // Visible breadcrumb + BreadcrumbList schema. The first crumb always links home
-// with the anchor "Teen Patti Master" so every page points its main keyword at the home page.
+// with the site name as the home crumb.
 export default function Breadcrumbs({ items, className = "" }: { items: Crumb[]; className?: string }) {
-  const trail: Crumb[] = [{ name: "Teen Patti Master", href: "/" }, ...items];
+  const trail: Crumb[] = [{ name: "Techtonis", href: "/" }, ...items];
 
   return (
     <nav aria-label="Breadcrumb" className={`text-sm ${className}`}>

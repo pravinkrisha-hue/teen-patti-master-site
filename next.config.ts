@@ -9,10 +9,10 @@ const legacyBlogRedirects: Record<string, string> = {
   "teen-patti-gold-old-vs-new": "/blog/teen-patti-gold-new-vs-old",
   "teen-patti-gold-rules": "/games/teen-patti-gold",
   "teen-patti-gold-withdraw": "/games/teen-patti-gold",
-  "teen-patti-master-2026-edition": "/blog/teen-patti-master-new-version",
-  "teen-patti-master-2027-roadmap": "/blog/teen-patti-master-2027",
+  "teen-patti-master-2026-edition": "/blog/teen-patti-master-old-vs-new",
+  "teen-patti-master-2027-roadmap": "/blog/teen-patti-master-update-kaise-kare",
   "teen-patti-master-app-download": "/",
-  "teen-patti-master-2026": "/blog/teen-patti-master-new-version",
+  "teen-patti-master-2026": "/blog/teen-patti-master-old-vs-new",
   "teen-patti-master-app-download-free": "/",
   "teen-patti-master-faq-vs-real-game": "/blog/teen-patti-master-faq",
   "teen-patti-master-casino-game": "/blog/teen-patti-master-casino",
@@ -27,6 +27,12 @@ const legacyBlogRedirects: Record<string, string> = {
   "teen-patti-vungo": "/blog/teen-patti-master-vungo",
   "teen-patti-vungo-download-safe-bonus": "/blog/teen-patti-master-vungo",
   "yono-game-guide": "/games/yono-games",
+  // Merged pages (Nov 2026 audit): one page per search intent
+  "teen-patti-android-game": "/blog/teen-patti-master-download-guide",
+  "teen-patti-master-new-version": "/blog/teen-patti-master-old-vs-new",
+  "teen-patti-gold-old-version": "/blog/teen-patti-gold-new-vs-old",
+  "teen-patti-gold-new-version": "/blog/teen-patti-gold-new-vs-old",
+  "teen-patti-master-2027": "/blog/teen-patti-master-update-kaise-kare",
 };
 
 const nextConfig: NextConfig = {

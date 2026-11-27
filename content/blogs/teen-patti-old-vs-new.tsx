@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import QuickAnswer from "@/app/components/QuickAnswer";
 
 // 0. Download Link Constant
 
@@ -41,7 +42,7 @@ export const metadata: Metadata = {
     description:
       "Compare Teen Patti Master Old and New Version. Check out APK size, RAM performance, HD graphics, security update, gameplay to choose the right card game app.",
     url: "/blog/teen-patti-master-old-vs-new",
-    siteName: "TeenPattiMaster",
+    siteName: "Techtonis",
     type: "article",
     images: [
       {
@@ -89,12 +90,12 @@ export default function TeenPattiMasterPage() {
         "datePublished": "2026-09-25",
         "dateModified": "2026-09-25",
         "author": {
-          "@type": "Organization",
-          "name": "TeenPattiMaster",
+          "@type": "Person",
+          "name": "Rohan Mehta",
         },
         "publisher": {
           "@type": "Organization",
-          "name": "Teen Patti Master APK",
+          "name": "Techtonis",
         },
       },
       {
@@ -204,8 +205,10 @@ export default function TeenPattiMasterPage() {
 
           {/* H1 Heading */}
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight font-serif tracking-tight text-center sm:text-left">
-            Teen Patti Master Old Version vs New Version: Ultimate In-Depth Comparison
+            Teen Patti Master New vs Old Version: What Changed
           </h1>
+
+          <QuickAnswer slug="teen-patti-master-old-vs-new" />
 
           <p className="text-slate-300 text-xs sm:text-sm text-center sm:text-left">
             An exhaustive, modern breakdown of the popular 3-card poker mobile experience[cite: 1]. Learn hand rankings, Muflis &amp; AK47 variants, verified security protocols, and disciplined bankroll habits[cite: 1].

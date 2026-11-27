@@ -52,8 +52,8 @@ export default function TeenPattiMasterInstallProblems() {
               image: "https://www.techtonis.com/teen-patti-master-download.webp",
               datePublished: "2026-10-16",
               dateModified: "2026-10-16",
-              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/about#team" },
-              publisher: { "@type": "Organization", name: "Teen Patti Master APK", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
+              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
+              publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
             },
             {
               "@context": "https://schema.org",
@@ -242,7 +242,7 @@ export default function TeenPattiMasterInstallProblems() {
         </ul>
         <p>
           If you were updating from an older version, our Hindi guide{" "}
-          <Link href="/blog/teen-patti-master-2027" className="text-amber-400 underline">Teen Patti Master update kaise kare</Link>{" "}
+          <Link href="/blog/teen-patti-master-update-kaise-kare" className="text-amber-400 underline">Teen Patti Master update kaise kare</Link>{" "}
           covers update-specific problems.
         </p>
       </section>
@@ -279,8 +279,8 @@ export default function TeenPattiMasterInstallProblems() {
         </p>
         <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
           <p>
-            <strong className="text-white">18+ only.</strong> Real-money card games carry a risk of losing money and are restricted
-            in some Indian states. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
+            <strong className="text-white">18+ only.</strong> Online money games, their advertising and payments for them are banned in India under the 2025
+          Online Gaming Act, and playing for money carries a real risk of losing it. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
           </p>
         </div>
       </section>

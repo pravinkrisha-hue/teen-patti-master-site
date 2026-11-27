@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import QuickAnswer from "@/app/components/QuickAnswer";
 
 
 export const metadata: Metadata = {
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
     description:
       "Play Teen Patti Master offline with zero internet or mobile data. Sharpen 3-card skills against smart AI practice bots before entering real multiplayer cash tables.",
     url: "/blog/teen-patti-master-offline",
-    siteName: "Teen Patti Master Gaming App",
+    siteName: "Techtonis",
     images: [
       {
         url: "/teen-patti-master-offline.webp",
@@ -149,8 +150,10 @@ export default function OfflineModeArticle() {
 
           {/* H1 Heading */}
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight font-serif tracking-tight text-center sm:text-left">
-            Teen Patti Master Offline: Play Game Without Internet Using Smart AI
+            Can You Play Teen Patti Master Offline?
           </h1>
+
+          <QuickAnswer slug="teen-patti-master-offline" />
 
           <p className="text-amber-200/70 text-xs sm:text-sm text-center sm:text-left">
             Updated on September 23, 2026 • 10 min read • In-Depth Practice &amp; Strategy Tutorial

@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import QuickAnswer from "@/app/components/QuickAnswer";
 
 
 // 1. Google SEO & Ranking Metadata
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
     description:
       "Unlock up to ₹1500 sign-up cash with the Teen Patti Master welcome bonus. Step-by-step OTP registration, rollover tactics, and bank payout strategies.",
     url: "/blog/teen-patti-master-welcome-bonus",
-    siteName: "Teen Patti Fan",
+    siteName: "Techtonis",
     locale: "en_IN",
     type: "article",
   },
@@ -55,18 +56,20 @@ export default function TeenPattiMasterWelcomeBonus() {
 
           {/* Hero Main Heading */}
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-serif font-extrabold text-[#fdfaf3] tracking-tight leading-tight">
-            Teen Patti Master <span className="italic font-normal text-[#e4a834]">Welcome Bonus</span> Guide
+            Teen Patti Master Welcome Bonus: Terms and Wagering
           </h1>
 
+          <QuickAnswer slug="teen-patti-master-welcome-bonus" />
+
           <p className="text-sm sm:text-lg text-[#b8d4c2] max-w-3xl leading-relaxed font-light">
-            Claim ₹51 to ₹1,500 signup cash, master the turnover wagering math, bind your mobile securely, and learn the UPI withdrawal rules without account locks.
+            How sign-up and deposit bonuses work, what wagering requirements mean, why bonus credit can&apos;t be withdrawn straight away, and the terms to read before you deposit.
           </p>
 
           {/* Meta Badges Row */}
           <div className="flex flex-wrap items-center gap-y-2 gap-x-6 pt-4 text-xs sm:text-sm text-[#90b69e] border-t border-[#1a442c]">
             <div><strong className="text-[#e4a834]">Topic:</strong> Bonus &amp; Promotions</div>
             <div><strong className="text-[#e4a834]">Level:</strong> All Players</div>
-            <div><strong className="text-[#e4a834]">Updated:</strong> October 2026</div>
+            <div><strong className="text-[#e4a834]">Updated:</strong> November 2026</div>
             <div><strong className="text-[#e4a834]">Read:</strong> 18 min</div>
           </div>
 
@@ -143,7 +146,7 @@ export default function TeenPattiMasterWelcomeBonus() {
                 <div>
                   <h4 className="font-bold text-[#0b2416]">Step 1: Download the Authentic App Build</h4>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
-                    Always download the clean APK package from trusted sources. Check our complete <Link href="/" className="text-[#0b2416] font-bold underline hover:text-[#c99738]">Teen Patti Master APK Download Guide</Link> to avoid modified third-party files that strip bonus tracking cookies.
+                    Scan any APK file with Play Protect or VirusTotal before installing it. Check our complete <Link href="/" className="text-[#0b2416] font-bold underline hover:text-[#c99738]">Teen Patti Master APK Download Guide</Link> to avoid modified third-party files that strip bonus tracking cookies.
                   </p>
                 </div>
                 <div>

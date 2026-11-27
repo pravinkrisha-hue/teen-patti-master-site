@@ -14,26 +14,26 @@ export default function Footer() {
               <div className="w-9 h-9 relative rounded-lg overflow-hidden border border-amber-400/40">
                 <Image 
                   src="/teen-patti-master.webp" 
-                  alt="Teen Patti Master APK" 
+                  alt="Techtonis logo" 
                   fill 
                   sizes="36px"
                   className="object-cover" 
                 />
               </div>
               <span className="text-2xl font-black text-amber-400 tracking-wide font-serif">
-                Teen Patti Master <span className="text-emerald-400 text-lg">♠</span>
+                Techtonis <span className="text-emerald-400 text-lg">♠</span>
               </span>
             </div>
 
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed pr-2">
-              An independent guide to Indian card games: Teen Patti Master rules, hand rankings, safe APK installation, bonuses and responsible play. We are not the app publisher.
+              An independent guide to Indian card games: Teen Patti rules, hand odds, APK safety checks and responsible play. We are not the publisher of any app we cover.
             </p>
 
             <Link
               href="/"
               className="inline-flex items-center gap-2 text-xs font-semibold px-4 py-2 rounded-xl bg-stone-900/90 border border-stone-800 hover:border-amber-400/50 hover:text-white transition"
             >
-              📥 Teen Patti Master APK Download Guide
+              📘 Teen Patti Master Guide
             </Link>
           </div>
 
@@ -96,11 +96,11 @@ export default function Footer() {
             </div>
 
             <p className="leading-relaxed text-[11px] text-stone-400">
-              <strong className="text-amber-400 font-semibold">18+ only.</strong> Teen Patti Master APK provides information and guides about card games. India&apos;s 2025 Online Gaming Act bans online money games and their advertising — check the current law before playing for money. Play for entertainment only and never to make money or recover losses.
+              <strong className="text-amber-400 font-semibold">18+ only.</strong> Techtonis provides information and guides about card games. India&apos;s 2025 Online Gaming Act bans online money games and their advertising — check the current law before playing for money. Play for entertainment only and never to make money or recover losses.
             </p>
 
             <div className="flex flex-col sm:flex-row justify-between items-center pt-2 border-t border-stone-900 text-[11px] text-stone-500 gap-2">
-              <p>© {new Date().getFullYear()} Teen Patti Master APK. All rights reserved.</p>
+              <p>© {new Date().getFullYear()} Techtonis. All rights reserved.</p>
               <p className="text-stone-600">Independent guide • Not affiliated with any game publisher</p>
             </div>
           </div>

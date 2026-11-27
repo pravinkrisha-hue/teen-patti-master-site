@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
-import { AUTHOR, REVIEWER, LAST_REVIEWED, SITE_NAME, SITE_URL } from "../../siteTeam";
+import { AUTHOR, REVIEWER, LAST_REVIEWED, SITE_URL, personSchema, publisherRef } from "../../siteTeam";
 
 // Affiliate Download Link
 const MAIN_DOWNLOAD_URL = "https://www.earntp.com/m/ya5rcx?scene=&f=w&p=wa&l=en&tp=m173";
@@ -83,7 +83,7 @@ export async function generateMetadata({
     openGraph: {
       type: "website",
       url: canonicalPath,
-      siteName: "Teen Patti Master APK",
+      siteName: "Techtonis",
       title: currentMeta.title,
       description: currentMeta.description,
       images: [ogImage],
@@ -144,7 +144,7 @@ const gamesData: Record<string, {
     size: "41 MB",
     icon: "/junglee-rummy.webp",
     description: "The most trusted and secure platform for cash rummy gameplay.",
-    features: ["Instant Cash Games", "Zero Fraud System", "13-Card Rummy"],
+    features: ["Points, Pool & Deals Rummy", "Practice Tables", "13-Card Rummy"],
     downloadUrl: MAIN_DOWNLOAD_URL
   },
   "poker-stars-india": {
@@ -343,9 +343,7 @@ export default async function GameDetailPage({
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white mt-2 tracking-wide font-serif">{game.name}</h2>
               <div className="flex gap-3 text-sm text-gray-400 mt-1 font-semibold">
-                <span className={isRummy || isYono ? "text-emerald-400" : isGold || isOldVersion ? "text-amber-400" : isJunglee ? "text-cyan-400" : isPoker ? "text-indigo-400" : isWinzo ? "text-orange-400" : isStar ? "text-fuchsia-400" : "text-amber-400"}>⭐ {game.rating}</span>
-                <span>•</span>
-                <span>{game.size}</span>
+                <span className={isRummy || isYono ? "text-emerald-400" : isGold || isOldVersion ? "text-amber-400" : isJunglee ? "text-cyan-400" : isPoker ? "text-indigo-400" : isWinzo ? "text-orange-400" : isStar ? "text-fuchsia-400" : "text-amber-400"}>Independent guide</span>
                 {isGold && (
                   <>
                     <span>•</span>
@@ -361,7 +359,7 @@ export default async function GameDetailPage({
                 {isJunglee && (
                   <>
                     <span>•</span>
-                    <span className="text-cyan-400 font-bold">Legal</span>
+                    <span className="text-cyan-400 font-bold">13-Card Rummy</span>
                   </>
                 )}
                 {isPoker && (
@@ -438,38 +436,6 @@ export default async function GameDetailPage({
             </ul>
           </div>
 
-          <a
-            href={game.downloadUrl}
-            target="_blank"
-            rel="nofollow sponsored noopener noreferrer"
-            className={`block text-center w-full py-4 font-black text-base sm:text-lg rounded-2xl transition transform hover:scale-[1.01] ${
-              isGold 
-                ? "bg-gradient-to-r from-yellow-500 via-amber-400 to-yellow-600 hover:from-yellow-400 hover:to-amber-500 text-slate-950 shadow-[0_0_25px_rgba(234,179,8,0.5)] border border-yellow-200" 
-                : isRummy
-                ? "bg-gradient-to-r from-emerald-500 via-teal-400 to-emerald-600 hover:from-emerald-400 hover:to-teal-500 text-slate-950 shadow-[0_0_25px_rgba(16,185,129,0.5)] border border-emerald-300"
-                : isJunglee
-                ? "bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 hover:from-amber-400 hover:to-amber-300 text-slate-950 shadow-[0_0_25px_rgba(245,158,11,0.5)] border border-amber-300"
-                : isPoker
-                ? "bg-gradient-to-r from-indigo-500 via-violet-500 to-indigo-600 hover:from-indigo-400 hover:to-violet-400 text-white shadow-[0_0_30px_rgba(99,102,241,0.5)] border border-indigo-300"
-                : isWinzo
-                ? "bg-gradient-to-r from-orange-500 via-amber-500 to-red-500 hover:from-orange-400 hover:to-red-400 text-slate-950 shadow-[0_0_30px_rgba(249,115,22,0.5)] border border-orange-300"
-                : isStar
-                ? "bg-gradient-to-r from-fuchsia-500 via-purple-500 to-pink-500 hover:from-fuchsia-400 hover:to-pink-400 text-white shadow-[0_0_30px_rgba(217,70,239,0.6)] border border-fuchsia-300"
-                : isYono
-                ? "bg-gradient-to-r from-emerald-400 via-green-500 to-teal-500 hover:from-emerald-300 hover:to-teal-400 text-slate-950 shadow-[0_0_35px_rgba(16,185,129,0.6)] border border-emerald-200"
-                : isOldVersion
-                ? "bg-gradient-to-r from-amber-500 via-yellow-500 to-amber-600 hover:from-amber-400 hover:to-yellow-400 text-slate-950 shadow-[0_0_35px_rgba(245,158,11,0.6)] border border-amber-300"
-                : "bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-950 shadow-lg"
-            }`}
-          >
-            {sellsOwnApp ? `Download ${game.name} Now 🚀` : "Try Teen Patti Master 🚀"}
-          </a>
-          {!sellsOwnApp && (
-            <p className="text-xs text-center text-slate-400 mt-3">
-              This button installs <strong>Teen Patti Master</strong>, a different 3-card game. We don&apos;t distribute {game.name};
-              download it only from its developer&apos;s own website or app store.
-            </p>
-          )}
         </div>
 
         {/* 1. TEEN PATTI MASTER ARTICLE */}
@@ -477,7 +443,7 @@ export default async function GameDetailPage({
           <article className="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl space-y-8 text-gray-300 leading-relaxed text-sm sm:text-base">
             <header className="space-y-3 border-b border-slate-800 pb-6">
               <h1 className="text-2xl sm:text-4xl font-extrabold text-amber-400 leading-tight">
-                Teen Patti Master Review: Features, Rules, Hand Rankings &amp; Safe Real-Cash Play
+                Teen Patti Master Review: Features, Rules &amp; Legal Status
               </h1>
               <p className="text-gray-400 text-xs sm:text-sm">
                 Verified Guide • 12 min read • Hand Rankings, Cash Safety &amp; Legal Facts
@@ -633,7 +599,7 @@ export default async function GameDetailPage({
               </ol>
               <p>
                 For complete smartphone setup guidelines, check{' '}
-                <Link href="/blog/teen-patti-android-game" className="text-amber-400 underline font-semibold hover:text-amber-300">
+                <Link href="/blog/teen-patti-master-download-guide" className="text-amber-400 underline font-semibold hover:text-amber-300">
                   Teen Patti Android Game Guide
                 </Link>.
               </p>
@@ -873,7 +839,7 @@ export default async function GameDetailPage({
             <section className="space-y-3">
               <h2 className="text-xl sm:text-2xl font-bold text-yellow-400 font-serif">Download Teen Patti Gold For Android Phone</h2>
               <p>
-                Smartphones provide unmatched convenience, making verified APK downloads the preferred method for Android users. Always ensure you obtain your installation file from trusted and verified channels.
+                Apps that aren't on Google Play install from an APK file, and nobody but the developer can vouch for that file. Check every APK yourself before installing it.
               </p>
               <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-yellow-200/80">
                 <li>Verify developer and publisher credentials.</li>
@@ -1028,7 +994,7 @@ export default async function GameDetailPage({
             </h1>
             <div className="bg-gradient-to-r from-cyan-950/70 to-slate-900 border border-cyan-500/30 p-5 rounded-2xl">
               <p className="text-cyan-200 text-xs sm:text-sm font-medium">
-                ⚡ <strong>Quick Take:</strong> Junglee Rummy combines pure 13-card mathematical sequence building with RNG algorithms, offering instant cash rooms, daily tournaments, and smooth transitions for Teen Patti Master enthusiasts.
+                ⚡ <strong>Quick Take:</strong> Junglee Rummy combines pure 13-card mathematical sequence building with RNG algorithms, offering Points, Pool and Deals formats, tournaments, and smooth transitions for Teen Patti Master enthusiasts.
               </p>
             </div>
 
@@ -1454,7 +1420,7 @@ export default async function GameDetailPage({
                   </p>
                 </div>
                 <div className="bg-[#2d120c] p-5 rounded-2xl border border-orange-500/20 space-y-2">
-                  <h3 className="font-bold text-white text-base">⚡ Instant Cash Payouts</h3>
+                  <h3 className="font-bold text-white text-base">💳 Payouts After the 2025 Act</h3>
                   <p className="text-xs text-orange-200">
                     Jiteli amount transfer karva mate koi lambo samay lagto nathi. UPI (PhonePe, Google Pay, Paytm) ane Net Banking dwara seconds ma cashout mali jaay chhe.
                   </p>
@@ -1546,7 +1512,7 @@ export default async function GameDetailPage({
               </h2>
               <p className="text-xs text-orange-200">Niche na saral steps follow karo real-money multi-gaming apps na niyam mujab genuine build download karva mate:</p>
               <ol className="list-decimal list-inside space-y-2 text-orange-200 text-xs sm:text-sm">
-                <li>Click on the verified download button by visiting the website.</li>
+                <li>Download the APK file, then scan it with Play Protect or VirusTotal before opening it.</li>
                 <li>Browser ma <strong>&quot;File might be harmful&quot;</strong> warning aavti. <strong>Download Anyway</strong> select.</li>
                 <li>Open Phone <strong>Settings &gt; Security</strong> and turn on the permission of <strong>&quot;Install Unknown Apps&quot;</strong>.</li>
                 <li>APK file ko downloads folder mein jaake click karo aur install button daba do.</li>
@@ -1618,7 +1584,7 @@ export default async function GameDetailPage({
                 Teen Patti Star Review: VIP Tables, Free Chips and Card Strategy
               </h1>
               <p className="text-fuchsia-200/80 text-xs sm:text-sm">
-                Independent Analysis • 15 min read • Hand Rankings, Muflis, AK47 &amp; Instant Cash Payouts
+                Independent Analysis • 15 min read • Hand Rankings, Muflis, AK47 &amp; the 2025 Law
               </p>
               <div className="bg-[#120421]/90 border border-fuchsia-500/30 p-4 rounded-2xl mt-4">
                 <p className="text-fuchsia-200 text-xs sm:text-sm">
@@ -1794,7 +1760,7 @@ export default async function GameDetailPage({
                 How to Download &amp; Install Teen Patti Star APK
               </h2>
               <ol className="list-decimal list-inside space-y-2 text-purple-200 text-xs sm:text-sm">
-                <li>Click on the verified download button on this portal.</li>
+                <li>Download the APK file, then scan it with Play Protect or VirusTotal before opening it.</li>
                 <li>When prompted with <strong>&quot;File might be harmful&quot;</strong>, tap <strong>Download Anyway</strong>.</li>
                 <li>Go to phone <strong>Settings &gt; Security</strong> and toggle ON <strong>&quot;Install Unknown Apps&quot;</strong>.</li>
                 <li>Locate the downloaded 42 MB APK in your Downloads folder and tap <strong>Install</strong>.</li>
@@ -1908,7 +1874,7 @@ export default async function GameDetailPage({
                 Yono Games is an all-in-one digital casino and arcade gaming app engineered specifically for Indian smartphone enthusiasts. Bringing the electrifying atmosphere of international casino floors straight to mobile screens, the platform combines high-volatility slot machines, wheel spinners, arcade prediction contests, and classic Indian card games into a unified, secure dashboard.
               </p>
               <p>
-                The platform is renowned for its lightweight 58 MB design, delivering smooth spinning reels, high-definition audio-visual effects, and instantaneous transaction reconciliations. Unlike generic casual applications loaded with third-party ads, Yono Games operates on an ultra-secure server network that ensures zero downtime and instant cashout handling.
+                Yono Games bundles slots, roulette, lucky wheels and card games in one Android app. Most of these are games of chance: the outcome is set by the app's random number generator, not by skill. Under India's 2025 Online Gaming Act, money games like these are banned and payments for them can be blocked.
               </p>
             </section>
 
@@ -2011,7 +1977,7 @@ export default async function GameDetailPage({
                 How to Download &amp; Install Yono Games APK
               </h2>
               <ol className="list-decimal list-inside space-y-2 text-emerald-200 text-xs sm:text-sm">
-                <li>Click on the verified download button on this portal link.</li>
+                <li>Download the APK file, then scan it with Play Protect or VirusTotal before opening it.</li>
                 <li>If prompted with <strong>&quot;File might be harmful&quot;</strong>, tap <strong>Download Anyway</strong>.</li>
                 <li>Go to phone <strong>Settings &gt; Security</strong> and enable <strong>&quot;Install Unknown Apps&quot;</strong>.</li>
                 <li>Locate the 58 MB installer in your Downloads folder and tap <strong>Install</strong>.</li>
@@ -2052,7 +2018,7 @@ export default async function GameDetailPage({
                     <span className="text-xl text-emerald-400 font-mono ml-2 group-open:rotate-45 transition-transform duration-200">+</span>
                   </summary>
                   <div className="p-4 pt-0 text-xs sm:text-sm text-emerald-200 leading-relaxed border-t border-emerald-800/40 mt-1">
-                    While <strong className="text-amber-400">Teen Patti Master</strong> specializes primarily in multi-player 3-card poker strategy and tournaments, <strong>Yono Games</strong> focuses on jackpot slot machines, casino roulette, lucky wheels, and instant cash games.
+                    While <strong className="text-amber-400">Teen Patti Master</strong> specializes primarily in multi-player 3-card poker strategy and tournaments, <strong>Yono Games</strong> focuses on jackpot slot machines, casino roulette and lucky wheels, which are games of chance.
                   </div>
                 </details>
                 <details className="group bg-[#062814] border border-emerald-500/30 rounded-2xl overflow-hidden transition-all duration-200">
@@ -2379,6 +2345,46 @@ export default async function GameDetailPage({
           </article>
         )}
 
+        {/* The one affiliate link on this page, after the guide */}
+        <section aria-label="Download" className="bg-slate-900/70 border border-slate-800 rounded-2xl p-5 sm:p-6 space-y-3">
+          <p className="text-xs text-slate-400 text-center">
+            <strong className="text-slate-200">18+ only · Affiliate link.</strong> Online money games are restricted in India under the 2025 Online Gaming Act —{" "}
+            <Link href="/blog/is-teen-patti-master-legal" className="text-amber-300 underline">is it legal?</Link>
+          </p>
+          <a
+            href={game.downloadUrl}
+            target="_blank"
+            rel="nofollow sponsored noopener noreferrer"
+            className={`block text-center w-full py-4 font-black text-base sm:text-lg rounded-2xl transition transform hover:scale-[1.01] ${
+              isGold 
+                ? "bg-gradient-to-r from-yellow-500 via-amber-400 to-yellow-600 hover:from-yellow-400 hover:to-amber-500 text-slate-950 shadow-[0_0_25px_rgba(234,179,8,0.5)] border border-yellow-200" 
+                : isRummy
+                ? "bg-gradient-to-r from-emerald-500 via-teal-400 to-emerald-600 hover:from-emerald-400 hover:to-teal-500 text-slate-950 shadow-[0_0_25px_rgba(16,185,129,0.5)] border border-emerald-300"
+                : isJunglee
+                ? "bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 hover:from-amber-400 hover:to-amber-300 text-slate-950 shadow-[0_0_25px_rgba(245,158,11,0.5)] border border-amber-300"
+                : isPoker
+                ? "bg-gradient-to-r from-indigo-500 via-violet-500 to-indigo-600 hover:from-indigo-400 hover:to-violet-400 text-white shadow-[0_0_30px_rgba(99,102,241,0.5)] border border-indigo-300"
+                : isWinzo
+                ? "bg-gradient-to-r from-orange-500 via-amber-500 to-red-500 hover:from-orange-400 hover:to-red-400 text-slate-950 shadow-[0_0_30px_rgba(249,115,22,0.5)] border border-orange-300"
+                : isStar
+                ? "bg-gradient-to-r from-fuchsia-500 via-purple-500 to-pink-500 hover:from-fuchsia-400 hover:to-pink-400 text-white shadow-[0_0_30px_rgba(217,70,239,0.6)] border border-fuchsia-300"
+                : isYono
+                ? "bg-gradient-to-r from-emerald-400 via-green-500 to-teal-500 hover:from-emerald-300 hover:to-teal-400 text-slate-950 shadow-[0_0_35px_rgba(16,185,129,0.6)] border border-emerald-200"
+                : isOldVersion
+                ? "bg-gradient-to-r from-amber-500 via-yellow-500 to-amber-600 hover:from-amber-400 hover:to-yellow-400 text-slate-950 shadow-[0_0_35px_rgba(245,158,11,0.6)] border border-amber-300"
+                : "bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-950 shadow-lg"
+            }`}
+          >
+            {sellsOwnApp ? `Download ${game.name}` : "Download Teen Patti Master"}
+          </a>
+          {!sellsOwnApp && (
+            <p className="text-xs text-center text-slate-400 mt-3">
+              This button installs <strong>Teen Patti Master</strong>, a different 3-card game. We don&apos;t distribute {game.name};
+              download it only from its developer&apos;s own website or app store.
+            </p>
+          )}
+        </section>
+
         {/* Article schema + links to the other app pages and key guides (game pages used to be link dead-ends) */}
         <script
           type="application/ld+json"
@@ -2392,9 +2398,9 @@ export default async function GameDetailPage({
               mainEntityOfPage: `${SITE_URL}/games/${slug}`,
               image: `${SITE_URL}${game.icon}`,
               dateModified: LAST_REVIEWED,
-              author: { "@type": "Person", name: AUTHOR.name, url: `${SITE_URL}/about#team` },
-              reviewedBy: { "@type": "Person", name: REVIEWER.name, jobTitle: REVIEWER.role },
-              publisher: { "@type": "Organization", name: SITE_NAME, logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.png` } },
+              author: personSchema(AUTHOR),
+              reviewedBy: personSchema(REVIEWER),
+              publisher: publisherRef,
             }),
           }}
         />

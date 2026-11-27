@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "/",
-    siteName: "Teen Patti Master APK",
+    siteName: "Techtonis",
     locale: "en_IN",
     title: "Teen Patti Master 2026: APK Safety, Rules & Legal Guide",
     description:

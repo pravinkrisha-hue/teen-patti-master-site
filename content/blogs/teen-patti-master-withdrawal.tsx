@@ -65,8 +65,8 @@ export default function TeenPattiMasterWithdrawal() {
               image: "https://www.techtonis.com/teen-patti-master-2026.webp",
               datePublished: "2026-10-24",
               dateModified: "2026-10-24",
-              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/about#team" },
-              publisher: { "@type": "Organization", name: "Teen Patti Master APK", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
+              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
+              publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
             },
             {
               "@context": "https://schema.org",
@@ -120,8 +120,9 @@ export default function TeenPattiMasterWithdrawal() {
         <p>
           Open the Withdraw section, add a UPI ID or bank account <strong>in your own name</strong>, enter an amount within
           your <strong>withdrawable</strong> balance (not bonus credit), confirm, and save the order ID. Most problems come from
-          a name mismatch, unfinished KYC, or trying to withdraw bonus money. And remember: a genuine app never asks you to pay
-          anything to release a withdrawal.
+          a name mismatch, unfinished KYC, or trying to withdraw bonus money. Since India&apos;s 2025 Online Gaming Act, banks and
+          payment apps may also block money-game payouts, so some failures can&apos;t be fixed by the app. And remember: a genuine
+          app never asks you to pay anything to release a withdrawal.
         </p>
       </section>
 
@@ -233,8 +234,8 @@ export default function TeenPattiMasterWithdrawal() {
         </p>
         <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
           <p>
-            <strong className="text-white">18+ only.</strong> Real-money card games carry a risk of losing money, and India passed a central
-            law on online money games in 2025, with some states restricting them further. Check the current position where you live. Read our{" "}
+            <strong className="text-white">18+ only.</strong> Online money games, their advertising and payments for them are banned in India under the 2025
+          Online Gaming Act, and playing for money carries a real risk of losing it. Read our{" "}
             <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
           </p>
         </div>

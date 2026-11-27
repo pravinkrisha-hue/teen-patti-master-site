@@ -2,13 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { AUTHOR, REVIEWER, LAST_REVIEWED } from "../siteTeam";
 
-const reviewedDate = new Date(LAST_REVIEWED).toLocaleDateString("en-IN", {
-  day: "numeric",
-  month: "long",
-  year: "numeric",
-});
+const formatDate = (iso: string) =>
+  new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
 
-export default function AuthorBox() {
+// `reviewed` is the date this page's content last changed; pages without one use the site-wide date.
+export default function AuthorBox({ reviewed = LAST_REVIEWED }: { reviewed?: string }) {
   return (
     <section
       aria-label="Author and reviewer"
@@ -21,7 +19,7 @@ export default function AuthorBox() {
         <div className="space-y-1">
           <p className="text-[11px] uppercase tracking-widest text-slate-400">Written by</p>
           <p className="font-bold text-white">
-            <Link href="/about#team" className="hover:text-amber-400 transition">{AUTHOR.name}</Link>
+            <Link href={`/authors/${AUTHOR.slug}`} className="hover:text-amber-400 transition">{AUTHOR.name}</Link>
           </p>
           <p className="text-xs text-amber-400">{AUTHOR.role}</p>
           <p className="text-xs text-slate-400 leading-relaxed">{AUTHOR.bio}</p>
@@ -35,10 +33,10 @@ export default function AuthorBox() {
         <div className="space-y-1">
           <p className="text-[11px] uppercase tracking-widest text-slate-400">Tested &amp; reviewed by</p>
           <p className="font-bold text-white">
-            <Link href="/about#team" className="hover:text-emerald-300 transition">{REVIEWER.name}</Link>
+            <Link href={`/authors/${REVIEWER.slug}`} className="hover:text-emerald-300 transition">{REVIEWER.name}</Link>
           </p>
           <p className="text-xs text-emerald-300">
-            {REVIEWER.role} · Last reviewed <time dateTime={LAST_REVIEWED}>{reviewedDate}</time>
+            {REVIEWER.role} · Last updated <time dateTime={reviewed}>{formatDate(reviewed)}</time>
           </p>
           <p className="text-xs text-slate-400 leading-relaxed">{REVIEWER.bio}</p>
         </div>

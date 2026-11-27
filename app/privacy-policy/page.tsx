@@ -4,18 +4,18 @@ import InfoPage from "../components/InfoPage";
 import { CONTACT_EMAIL } from "../siteTeam";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy - Teen Patti Master APK",
+  title: "Privacy Policy | Techtonis",
   description:
-    "How Teen Patti Master APK (techtonis.com) handles visitor data, cookies, affiliate links and third-party services.",
+    "How Techtonis (techtonis.com) handles visitor data, cookies, affiliate links and third-party services.",
   alternates: { canonical: "/privacy-policy" },
-  openGraph: { type: "website", url: "/privacy-policy", title: "Privacy Policy - Teen Patti Master APK" },
+  openGraph: { type: "website", url: "/privacy-policy", title: "Privacy Policy | Techtonis" },
 };
 
 export default function PrivacyPolicyPage() {
   return (
     <InfoPage
       title="Privacy Policy"
-      intro="This policy explains what information is collected when you visit techtonis.com (Teen Patti Master APK) and how it is used."
+      intro="This policy explains what information is collected when you visit techtonis.com (Techtonis) and how it is used."
       updated="16 October 2026"
     >
       <section>

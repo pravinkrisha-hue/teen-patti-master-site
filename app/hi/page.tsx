@@ -62,7 +62,7 @@ export default function HindiPillarPage() {
       author: { "@type": "Person", name: AUTHOR.name, url: `${SITE_URL}/about#team` },
       reviewedBy: { "@type": "Person", name: REVIEWER.name, jobTitle: REVIEWER.role },
       lastReviewed: LAST_REVIEWED,
-      publisher: { "@type": "Organization", name: "Teen Patti Master APK", logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.png` } },
+      publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.png` } },
     },
     {
       "@context": "https://schema.org",
@@ -154,7 +154,7 @@ export default function HindiPillarPage() {
             फाइल असली है या नकली, यह जांचने के लिए{" "}
             <Link href="/blog/teen-patti-master-apk-download" className="text-amber-400 underline">APK safe or fake</Link> पढ़ें, और
             पुराना वर्ज़न अपडेट करना हो तो{" "}
-            <Link href="/blog/teen-patti-master-2027" className="text-amber-400 underline">Teen Patti Master update kaise kare</Link>।
+            <Link href="/blog/teen-patti-master-update-kaise-kare" className="text-amber-400 underline">Teen Patti Master update kaise kare</Link>।
           </p>
           <div className="text-center pt-2">
             <a
@@ -240,8 +240,8 @@ export default function HindiPillarPage() {
           <h2 className="text-lg font-bold text-white">और हिंदी गाइड</h2>
           <ul className="space-y-1 text-sm">
             <li><Link href="/blog/teen-patti-master-kaise-khele" className="text-amber-300 hover:underline">Teen Patti Master Kaise Khele? नियम और टिप्स</Link></li>
-            <li><Link href="/blog/teen-patti-master-2027" className="text-amber-300 hover:underline">Teen Patti Master Update Kaise Kare?</Link></li>
-            <li><Link href="/blog/teen-patti-master-new-version" className="text-amber-300 hover:underline">Teen Patti Master New Version</Link></li>
+            <li><Link href="/blog/teen-patti-master-update-kaise-kare" className="text-amber-300 hover:underline">Teen Patti Master Update Kaise Kare?</Link></li>
+            <li><Link href="/blog/teen-patti-master-old-vs-new" className="text-amber-300 hover:underline">Teen Patti Master New Version</Link></li>
             <li><Link href="/blog" className="text-amber-300 hover:underline">सभी गाइड देखें →</Link></li>
           </ul>
         </nav>

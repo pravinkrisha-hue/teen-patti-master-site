@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 
-const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-master-2027";
+const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-master-update-kaise-kare";
 
 const problems = [
   {
@@ -66,8 +66,8 @@ export default function TeenPattiMasterUpdateKaiseKare() {
               image: "https://www.techtonis.com/teen-patti-master-old-version.webp",
               datePublished: "2026-10-16",
               dateModified: "2026-10-16",
-              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/about#team" },
-              publisher: { "@type": "Organization", name: "Teen Patti Master APK", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
+              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
+              publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
             },
             {
               "@context": "https://schema.org",
@@ -98,7 +98,7 @@ export default function TeenPattiMasterUpdateKaiseKare() {
           हिंदी गाइड • अपडेट और समस्याओं का हल
         </span>
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
-          Teen Patti Master Update Kaise Kare? 2027 में पुराना वर्ज़न अपडेट करने का सही तरीका
+          Teen Patti Master Update Kaise Kare? पुराना वर्ज़न सही तरीके से अपडेट करें
         </h1>
         <p className="text-base sm:text-lg text-slate-400">
           ऐप खोला और ऊपर लिखा आया — &quot;New version available&quot;। अब सवाल यह है कि अपडेट दबाएं तो कहीं बैलेंस न उड़

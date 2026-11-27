@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import QuickAnswer from "@/app/components/QuickAnswer";
 
 
 // 1. SEO-Friendly Metadata for Google Search Console & Fast Indexing
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "All-inclusive Teen Patti Master FAQ guide. Step-by-step solutions for app setup, instant withdrawals, bankroll rules, and technical error troubleshooting.",
     url: "/blog/teen-patti-master-faq",
-    siteName: "Teen Patti Master Guide",
+    siteName: "Techtonis",
     images: [
       {
         url: "/teen-patti-master-faq.webp",
@@ -75,12 +76,12 @@ const faqSchema = {
         "The ultimate troubleshooting and reference handbook for Teen Patti Master players across India.",
       "image": "https://www.techtonis.com/teen-patti-master-faq.webp",
       "author": {
-        "@type": "Organization",
-        "name": "Techtonis"
+        "@type": "Person",
+        "name": "Rohan Mehta"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "Teen Patti Master APK",
+        "name": "Techtonis",
         "logo": {
           "@type": "ImageObject",
           "url": "https://www.techtonis.com/icon.png"
@@ -185,8 +186,10 @@ export default function TeenPattiFaq() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight font-serif tracking-tight text-center sm:text-left">
-            Teen Patti Master FAQ: 35+ Real Answers, Technical Fixes, Hand Rules &amp; Safety
+            Teen Patti Master FAQ: Real Answers on Safety, Bonus &amp; Payouts
           </h1>
+
+          <QuickAnswer slug="teen-patti-master-faq" />
 
           <p className="text-slate-400 text-xs sm:text-sm text-center sm:text-left">
             Updated: October 2026 • 20 min read • Complete Player Handbook

@@ -48,8 +48,8 @@ export default function TeenPattiProbability() {
               image: "https://www.techtonis.com/teen-patti-master-gold.webp",
               datePublished: "2026-11-01",
               dateModified: "2026-11-01",
-              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/about#team" },
-              publisher: { "@type": "Organization", name: "Teen Patti Master APK", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
+              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
+              publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
             },
             {
               "@context": "https://schema.org",

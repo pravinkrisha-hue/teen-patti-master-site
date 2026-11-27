@@ -1,26 +1,36 @@
-# Teen Patti Master APK (techtonis.com)
+# Techtonis (techtonis.com)
 
-> Independent guides to Indian card games: Teen Patti Master, Teen Patti Gold, Rummy, Yono and related apps. Covers rules, hand rankings, APK installation, bonuses, payments and responsible play. 18+ only. Real-money gaming may be restricted in some Indian states.
+> Techtonis is an independent guide to Indian card games, mainly Teen Patti. It explains rules, hand rankings and odds, how to check an APK file before installing it, how bonuses and withdrawals work, and what India's Promotion and Regulation of Online Gaming Act, 2025 means for players. Techtonis is not the publisher of any app it covers. 18+ only. Online money games, their advertising and payments for them are banned in India under the 2025 Act.
 
-## Game guides
-- [Teen Patti Master](https://www.techtonis.com/games/teen-patti-master): App overview, features and download guide
-- [Teen Patti Gold](https://www.techtonis.com/games/teen-patti-gold): Rules, private tables and rewards
-- [Rummy Circle](https://www.techtonis.com/games/rummy-circle): 13-card rummy rules and strategy
-- [Yono Games](https://www.techtonis.com/games/yono-games): Slots, mini-games and lobby overview
+## Rules, odds and strategy
+- [How to Play Teen Patti Master](https://www.techtonis.com/blog/teen-patti-master-game): Boot, Blind and Chaal, Side Show, Show and hand rankings
+- [Teen Patti Probability & Odds](https://www.techtonis.com/blog/teen-patti-probability): Exact chances of every hand out of 22,100
+- [Teen Patti Variations](https://www.techtonis.com/blog/teen-patti-variations): Muflis, AK47, Joker, Lowest/Highest Joker, 4 Card
+- [Teen Patti Strategy Tips](https://www.techtonis.com/blog/teen-patti-master-secrets): Blind play, folding, Side Show, bluffing, limits
+- [Teen Patti vs Poker](https://www.techtonis.com/blog/teen-patti-vs-poker): Key differences between the games
+- [History of Teen Patti](https://www.techtonis.com/blog/teen-patti-history): From Brag to Diwali tables
 
-## Key articles
-- [Teen Patti Master Game Overview](https://www.techtonis.com/blog/teen-patti-master-game): Rules, boot, blind and chaal explained
-- [Teen Patti Master FAQ](https://www.techtonis.com/blog/teen-patti-master-faq): Common questions on payouts, safety and devices
-- [Teen Patti Master APK Download](https://www.techtonis.com/blog/teen-patti-master-apk-download): Installing the Android APK safely
-- [Teen Patti Master Real Cash Game](https://www.techtonis.com/blog/teen-patti-master-real-cash-game): Bankroll safety and responsible play
-- [Teen Patti Master Loss Recovery Strategy](https://www.techtonis.com/blog/teen-patti-master-loss-recover): Limits and tilt control
-- [Teen Patti Master Customer Care](https://www.techtonis.com/blog/teen-patti-master-customer-care): Support channels and payment tickets
+## Hindi guides
+- [Teen Patti Master Kaise Khele](https://www.techtonis.com/blog/teen-patti-master-kaise-khele): Rules in Hindi
+- [Teen Patti Sequence List](https://www.techtonis.com/blog/teen-patti-sequence-list): Hand rankings in Hindi
+- [Teen Patti Kaise Jeete](https://www.techtonis.com/blog/teen-patti-kaise-jeete): Strategy tips in Hindi
+- [Ghar Par Teen Patti Kaise Khele](https://www.techtonis.com/blog/teen-patti-ghar-par-kaise-khele): Home games without money, in Hindi
+- [Hindi guide hub](https://www.techtonis.com/hi)
+
+## Safety, legal status and money
+- [Is Teen Patti Master Legal in India?](https://www.techtonis.com/blog/is-teen-patti-master-legal): The 2025 Online Gaming Act explained
+- [Teen Patti Master APK: Safe or Fake?](https://www.techtonis.com/blog/teen-patti-master-apk-download): Checks to run before installing
+- [Teen Patti Master Real Cash Games](https://www.techtonis.com/blog/teen-patti-master-real-cash-game): How cash tables work and their risks
+- [Teen Patti Master Withdrawal](https://www.techtonis.com/blog/teen-patti-master-withdrawal): Steps, KYC and fixes
+- [Teen Patti Master Customer Care](https://www.techtonis.com/blog/teen-patti-master-customer-care): Getting help and avoiding fake helplines
+- [Teen Patti Master FAQ](https://www.techtonis.com/blog/teen-patti-master-faq)
 
 ## About this site
-- [About Us](https://www.techtonis.com/about): Independent guide; editor Rohan Mehta, QA tester Sunil Sharma; affiliate disclosure
-- [Responsible Gaming](https://www.techtonis.com/responsible-gaming): 18+, state restrictions, limits and helplines
+- [About Techtonis](https://www.techtonis.com/about): Who runs the site, editorial policy, how it makes money (affiliate links)
+- [Rohan Mehta, Lead Gaming Editor](https://www.techtonis.com/authors/rohan-mehta)
+- [Sunil Sharma, QA Tester](https://www.techtonis.com/authors/sunil-sharma)
+- [Responsible Gaming](https://www.techtonis.com/responsible-gaming)
 - [Contact](https://www.techtonis.com/contact)
-- [Privacy Policy](https://www.techtonis.com/privacy-policy)
 
 ## Sitemap
 - [XML sitemap](https://www.techtonis.com/sitemap.xml)

@@ -46,8 +46,8 @@ export default function TeenPattiMasterVsStar() {
               image: "https://www.techtonis.com/teen-patti-star.webp",
               datePublished: "2026-10-24",
               dateModified: "2026-10-24",
-              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/about#team" },
-              publisher: { "@type": "Organization", name: "Teen Patti Master APK", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
+              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
+              publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
             },
             {
               "@context": "https://schema.org",
@@ -172,7 +172,7 @@ export default function TeenPattiMasterVsStar() {
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Safety: the checks that matter more than the name</h2>
         <ul className="space-y-2 list-disc pl-6">
-          <li>Download from one trusted source and stay with it for updates.</li>
+          <li>Scan every APK file before installing it, and update through the app itself rather than new download links.</li>
           <li>Check the app&apos;s permissions — a card game doesn&apos;t need to read your SMS or control your screen.</li>
           <li>Never pay a &quot;fee&quot; or &quot;tax&quot; to release a withdrawal.</li>
           <li>Ignore &quot;mod&quot;, &quot;hack&quot; or &quot;winning trick&quot; versions of either app.</li>
@@ -210,8 +210,8 @@ export default function TeenPattiMasterVsStar() {
 
       <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
         <p>
-          <strong className="text-white">18+ only.</strong> Real-money card games carry a risk of losing money and are restricted in India
-          and some states. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
+          <strong className="text-white">18+ only.</strong> Online money games, their advertising and payments for them are banned in India under the 2025
+          Online Gaming Act, and playing for money carries a real risk of losing it. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
         </p>
       </div>
     </article>

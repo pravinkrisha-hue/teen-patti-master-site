@@ -1,345 +1,159 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import type { Metadata } from "next";
+import { AUTHOR, personSchema, publisherRef } from "@/app/siteTeam";
 
+const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-master-online";
+const TITLE = "Teen Patti Master Online Tables: Types and How to Choose";
 
-// 1. SEO-Friendly Metadata for Google Ranking
-export const metadata: Metadata = {
-  title: "Online 3-Card Pro Guide to Teen Patti Master Table",
-  description:
-    "Master Teen Patti Master online tabal! Explore pure 3-card probabilities, bluffing techniques, bankroll management, and instant UPI payouts in this all-inclusive 2026 guide.",
-  keywords: [
-    "Teen Patti Master",
-    "Teen Patti Master Online",
-    "Teen Patti Master Live Tabal",
-    "Teen Patti Master Real Cash",
-    "Teen Patti Master Strategy",
-    "Teen Patti Master Bonus",
-    "3 Patti Master Cash Game",
-    "Live Card tabal",
-    "Teen Patti Rules",
-  ],
-  other: {
-    name: "Teen Patti Master Online Table: Live 3-Card Pro Guide",
-  },
-  alternates: {
-    canonical: "/blog/teen-patti-master-online",
-  },
-  openGraph: {
-    title: "Online 3-Card Pro Guide to Teen Patti Master tabal",
-    description:
-      "Master Teen Patti Master online tabal! Explore pure 3-card probabilities, bluffing techniques, bankroll management, and instant UPI payouts in this all-inclusive 2026 guide.",
-    url: "/blog/teen-patti-master-online",
-    siteName: "Teen Patti Master gaming app",
-    images: [
-      {
-        url: "/teen-patti-master-online",
-        width: 800,
-        height: 800,
-        alt: "Teen Patti Master Online tabal Guide",
-      },
-    ],
-    locale: "en_IN",
-    type: "article",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Online 3-Card Pro Guide to Teen Patti Master tabal",
-    description:
-      "Master Teen Patti Master online tabal! Explore pure 3-card probabilities, bluffing techniques, bankroll management, and instant UPI payouts.",
-    images: ["/teen-patti-master-online.webp"],
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-};
+const tables = [
+  ["Classic", "Standard rules: boot, Blind and Seen (Chaal), Side Show and Show.", "Learning the game; most hand values are as you expect."],
+  ["Muflis (Lowball)", "Hand rankings are reversed: the lowest hand wins.", "Re-learn which hands are strong before you bet."],
+  ["AK47", "Every Ace, King, 4 and 7 is wild.", "Big hands become common, so a pair is weak here."],
+  ["Joker", "A card chosen at random each hand acts as a wild card.", "Expect more Trails and Sequences than usual."],
+  ["Private table", "A room you create and share with friends using a code.", "Playing with people you know, at stakes you agree on."],
+];
 
-// 2. Structured Data (Schema Markup) for Google Fast Indexing
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "Can I get cards first in online tabal of Shu Teen Patti Master?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "No. Cards are not handed out remotely on client devices. A Random Number Generator (RNG) generates cards on remote servers. Cards are not downloaded until the player taps 'Seen'. Card predictor mods of any type are completely impossible.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "If the amount deposited is not reflecting in the wallet, what should be done?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Due to banking server network traffic, a delay of 2 to 3 minutes can happen occasionally. If chips do not show up within 5 minutes, submit a ticket in the in-app customer support with the 12-digit bank UTR reference number from PhonePe, GPay, or Paytm for manual crediting.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Shu ek j device par bahu account banavi shakay?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Not at all. Under the strict fair-play policy, only one single account is valid per smartphone hardware ID. Creating multiple fake guest accounts to farm bonuses will result in permanent hardware and account bans.",
-      },
-    },
-  ],
-};
+const faqs = [
+  {
+    q: "How do I join an online table in Teen Patti Master?",
+    a: "Open the lobby, pick a game type such as Classic or Muflis, then choose a table by its boot amount. The app seats you with other players and deals the next hand.",
+  },
+  {
+    q: "What is the boot amount?",
+    a: "The boot is the compulsory starting bet every player puts into the pot before cards are dealt. It also sets the size of the first bets, so a higher boot means a more expensive table.",
+  },
+  {
+    q: "Are the other players at online tables real?",
+    a: "The app says tables are played against other users. We can't verify this from outside the app, and some apps are known to fill tables with bots. Treat any claim about opponents with caution.",
+  },
+];
 
-export default function TeenPattiMasterOnlinetabal() {
+export default function TeenPattiMasterOnlineTabal() {
   return (
-    <>
-      {/* Schema Injection for Google Crawlers */}
+    <article className="max-w-4xl mx-auto py-6 text-slate-300 font-sans leading-relaxed space-y-10">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify([
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              headline: TITLE,
+              url: PAGE_URL,
+              image: "https://www.techtonis.com/teen-patti-master-online.webp",
+              datePublished: "2026-10-05",
+              dateModified: "2026-11-28",
+              inLanguage: "en-IN",
+              author: personSchema(AUTHOR),
+              publisher: publisherRef,
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+            },
+          ]),
+        }}
       />
 
-      <article className="space-y-10 text-slate-300 leading-relaxed text-sm sm:text-base font-sans selection:bg-amber-400 selection:text-black">
-        
-        {/* Top Header Floating Quick Action Strip */}
+      <header className="space-y-5 border-b border-slate-800 pb-8">
+        <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">
+          Game modes • Online tables
+        </span>
+        <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">{TITLE}</h1>
+        <div className="flex justify-center">
+          <Image
+            src="/teen-patti-master-online.webp"
+            alt="Teen Patti Master online table types: Classic, Muflis, AK47, Joker and private tables"
+            width={512}
+            height={512}
+            sizes="(max-width: 560px) 100vw, 512px"
+            className="w-full max-w-[512px] h-auto rounded-2xl border border-slate-800 shadow-xl"
+            priority
+          />
+        </div>
+      </header>
 
-        {/* 1. Hero Header Box with Featured Image */}
-        <header className="bg-gradient-to-br from-[#161d26] via-[#0f141c] to-[#0a0d12] border border-slate-700/80 p-6 sm:p-10 rounded-3xl shadow-xl space-y-6">
-          
-          {/* Breadcrumb Navigation for SEO */}
-          <nav aria-label="Breadcrumb" className="text-xs text-amber-400/90 flex items-center gap-2">
-            <Link href="/" className="hover:text-amber-200 underline">
-              Home
-            </Link>
-            <span>/</span>
-            <Link href="/" className="hover:text-amber-200 underline">
-              Guides
-            </Link>
-            <span>/</span>
-            <span className="text-slate-400">Online tabal Strategy</span>
-          </nav>
+      <section className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6 space-y-2">
+        <h2 className="text-xl font-bold text-amber-300">The short answer</h2>
+        <p>
+          Teen Patti Master&apos;s online lobby groups tables by game type (Classic, Muflis, AK47, Joker and private tables) and by
+          boot amount, the compulsory starting bet. Beginners should start with Classic at the lowest boot, because wild-card and
+          lowball tables change which hands are strong.
+        </p>
+      </section>
 
-          {/* Featured Image Container */}
-          <div className="w-full max-w-xs sm:max-w-sm mx-auto aspect-square relative rounded-3xl overflow-hidden border border-slate-700 shadow-[0_0_35px_rgba(245,158,11,0.2)] bg-black">
-            <Image
-              src="/teen-patti-master-online.webp"
-              alt="Teen Patti Master Online tabal Live Arena"
-              fill
-              className="object-cover"
-              priority
-            />
-          </div>
-
-          {/* Badges */}
-          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-1">
-            <span className="text-[11px] font-black uppercase tracking-widest text-amber-300 bg-amber-950/60 border border-amber-500/40 px-3.5 py-1 rounded-full inline-flex items-center gap-1.5">
-              <span>♠️</span> Live Multiplayer Arena
-            </span>
-            <span className="text-[11px] font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-3 py-1 rounded-full inline-flex items-center gap-1">
-              <span>🛡️</span> RNG tabal
-            </span>
-          </div>
-
-          {/* H1 Heading */}
-          <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight font-serif tracking-tight text-center sm:text-left">
-            Teen Patti Master Online tabal: Complete Strategy Design, Pure Probability, Master the Math and Bankroll
-          </h1>
-
-          <p className="text-slate-400 text-xs sm:text-sm text-center sm:text-left">
-            Updated: September 23, 2026 • 18 min read • Analytical Gameplay Breakdown
-          </p>
-
-          {/* Quick Summary Box */}
-          <div className="bg-[#0b0e14]/90 border border-slate-700/60 p-4 sm:p-5 rounded-2xl">
-            <p className="text-slate-200 text-xs sm:text-sm leading-relaxed">
-              ✨ <strong>Quick Take:</strong> Online card gaming has transitioned from family entertainment to a digital platform to hone analytical skills, mathematical accuracy, and risk management in this era in India. <strong className="text-amber-400">Teen Patti Master</strong> is that platform which was trusted by thousands of players from the beginning of aa kranti. Aa lekh koi samanya promotional summary nathi, Teen Patti Master na live multiplayer online tabal par shistbaddh rite ramva, pot odds ganva, psychological tells vanchva ane laamba gaale potana capital nu rakshan karva mate no ek deep technical blueprint chhe.
-            </p>
-          </div>
-        </header>
-
-
-        {/* 3. Live Variants Table */}
-        <section className="bg-[#111720] p-6 sm:p-8 rounded-3xl border border-slate-700/70 shadow-lg space-y-5">
-          <h2 className="text-xl sm:text-2xl font-black text-amber-300 border-b border-slate-700/60 pb-3 flex items-center gap-2">
-            <span>👑</span> Live tabal Na Mukhya Variants
-          </h2>
-          <p>
-            Teen Patti Master ma lobby ma vividh prakar na niyam dharavta tabal available chhe, jetha darek alag prakar ni mental preparation ane capital allocation ni maang kare chhe:
-          </p>
-
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border border-slate-700 rounded-2xl overflow-hidden text-xs sm:text-sm">
-              <thead className="bg-[#192230] text-amber-300 font-bold uppercase tracking-wider">
-                <tr>
-                  <th className="p-3.5">Game Mode</th>
-                  <th className="p-3.5">Core Mechanics</th>
-                  <th className="p-3.5">Safalta Mate Ni Primary Strategy</th>
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Table types at a glance</h2>
+        <div className="overflow-x-auto">
+          <table className="w-full text-left text-sm border border-slate-800 rounded-xl overflow-hidden">
+            <thead className="bg-slate-800 text-amber-300 text-xs uppercase">
+              <tr><th className="p-3">Table</th><th className="p-3">What changes</th><th className="p-3">What it means for you</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800 bg-slate-900/60">
+              {tables.map(([name, rule, tip]) => (
+                <tr key={name}>
+                  <td className="p-3 font-semibold text-white">{name}</td>
+                  <td className="p-3">{rule}</td>
+                  <td className="p-3 text-slate-400">{tip}</td>
                 </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-800 bg-[#0d1219]">
-                <tr>
-                  <td className="p-3.5 font-bold text-white">Classic 3 Patti</td>
-                  <td className="p-3.5 text-slate-300">Traditional rules, Boot collection, Blind (ardho daav), Ane seen (aakho daav)</td>
-                  <td className="p-3.5 text-slate-300">Fast fold on nabla cards and squeeze late position</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-bold text-white">Lowball (Muflis)</td>
-                  <td className="p-3.5 text-slate-300">Undhi Ranking; Nabla Ma Nablo Haath Vijeta Bane</td>
-                  <td className="p-3.5 text-slate-300">Play 2-3-5 off suit, fold A-A-A type hands</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-bold text-white">AK47 Dynamic</td>
-                  <td className="p-3.5 text-slate-300">Badha Aces, Kings, 4s and 7s are wild jokers</td>
-                  <td className="p-3.5 text-slate-300">Avoid big bets without holding at least one wild joker</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-bold text-white">Dragon vs Tiger</td>
-                  <td className="p-3.5 text-slate-300">15 sec nu single card arcade comparison</td>
-                  <td className="p-3.5 text-slate-300">Short trend analysis and Kadak betting limits</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Each variation is explained in detail in our <Link href="/blog/teen-patti-variations" className="text-amber-400 underline">Teen Patti variations guide</Link>.
+        </p>
+      </section>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
-            <div className="bg-[#0e131a] p-4 rounded-xl border border-slate-700/50">
-              <h4 className="font-bold text-white text-sm">Classic 3 Patti Table Ni Dynamics</h4>
-              <p className="text-xs text-slate-300 mt-1">
-                The dealer distributes the cards in a clockwise direction on a table. &apos;Boot amount&apos; is the amount each player has to put in the central pot from his account. Tyarbaad sharu thaay chhe table position ane strategic competition between blind players.
-              </p>
-            </div>
-            <div className="bg-[#0e131a] p-4 rounded-xl border border-slate-700/50">
-              <h4 className="font-bold text-white text-sm">Muflis Variant Nu Psychology</h4>
-              <p className="text-xs text-slate-300 mt-1">
-                Muflis ma traditional values ne reverse kari devama aave chhe. Jo tamara haath ma 2-3-5 jeva unsuited patta ave to te table parno sauthi powerful hand ganay chhe. Ghana nava players junu potanu balance gumavi bese chhe. Mota patta joi ne bet vadhaare chhe.
-              </p>
-            </div>
-          </div>
-        </section>
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">How a hand plays out at an online table</h2>
+        <ol className="space-y-3 list-decimal pl-6">
+          <li>Every player puts the <strong className="text-white">boot</strong> into the pot and gets three cards face down.</li>
+          <li>Players act in turn, clockwise. A <strong className="text-white">blind</strong> player bets without looking; a <strong className="text-white">seen</strong> player has looked and must bet at least twice the blind stake.</li>
+          <li>A seen player can ask the previous seen player for a <strong className="text-white">Side Show</strong>: a private comparison where the weaker hand packs.</li>
+          <li>Players who don&apos;t want to continue <strong className="text-white">pack</strong> (fold).</li>
+          <li>When two players are left, either can ask for a <strong className="text-white">Show</strong>; the better hand wins the pot.</li>
+        </ol>
+        <p>
+          The full rules are in <Link href="/blog/teen-patti-master-game" className="text-amber-400 underline">how to play Teen Patti Master</Link>,
+          and in Hindi in <Link href="/blog/teen-patti-master-kaise-khele" className="text-amber-400 underline">Teen Patti Master kaise khele</Link>.
+        </p>
+      </section>
 
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Choosing a table</h2>
+        <ul className="space-y-2 list-disc pl-6">
+          <li><strong className="text-white">Pick the boot by your limit, not your hopes.</strong> A pot can grow to many times the boot in one hand.</li>
+          <li><strong className="text-white">Fewer players, more decisions.</strong> At a table of three, you play more hands and bluffs work more often; at a full table, someone usually holds a real hand.</li>
+          <li><strong className="text-white">Use your position.</strong> Acting after most players lets you see who packed and who stayed seen before you decide.</li>
+          <li><strong className="text-white">Practise first.</strong> Free-chip and <Link href="/blog/teen-patti-master-offline" className="text-amber-400 underline">offline modes</Link> let you learn a variation without risking money.</li>
+        </ul>
+        <p>
+          For decisions inside a hand, see our <Link href="/blog/teen-patti-master-secrets" className="text-amber-400 underline">strategy tips</Link> and the{" "}
+          <Link href="/blog/teen-patti-probability" className="text-amber-400 underline">odds of each hand</Link>.
+        </p>
+      </section>
 
-        {/* 5. Table Positioning & Mind Games */}
-        <section className="bg-[#111720] p-6 sm:p-8 rounded-3xl border border-slate-700/70 shadow-lg space-y-5">
-          <h2 className="text-xl sm:text-2xl font-black text-amber-300 border-b border-slate-700/60 pb-3 flex items-center gap-2">
-            <span>🧠</span> Table Positioning &amp; Mind Games
-          </h2>
-          <p>
-            In online card rooms, success does not only depend on your cards, but also on where you are sitting at the table:
-          </p>
-
-          <div className="bg-[#0a0e14] p-4 rounded-2xl border border-slate-700 text-center font-mono text-xs text-amber-300 max-w-sm mx-auto">
-            <div>[ Dealer Button ]</div>
-            <div>/ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</div>
-            <div>[Early Position] &nbsp; &nbsp; [Late Position]</div>
-            <div>\ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; /</div>
-            <div className="text-emerald-400">[ Central Pot ]</div>
-          </div>
-
-          <ul className="space-y-3 pt-2 text-xs sm:text-sm text-slate-300">
-            <li className="bg-[#0e131a] p-4 rounded-xl border border-slate-700/50">
-              <strong className="text-white">Early Position Ni Drawbacks:</strong> The dealer has to make the first decision sitting with the players. When you have 4 or 5 players left in tamari pachal haji, playing weak or average cards in early position is very financially dangerous. Early position ma hamesha tight strategy apnavvi joie.
-            </li>
-            <li className="bg-[#0e131a] p-4 rounded-xl border border-slate-700/50">
-              <strong className="text-white">Late Position No Strength:</strong> Jo tamaro varo table na bija badha players pachi aavto hoy to tamne e khabar padi jaay chhe ke ketla loko fold thaya chhe ane ketla loko seen rami rahya chhe. If players are only making normal calls ahead, then you can increase pressure on the pot from a late position blind.
-            </li>
-            <li className="bg-[#0e131a] p-4 rounded-xl border border-slate-700/50">
-              <strong className="text-white">Sideshow No Strategic Use:</strong> Jyaare tame &apos;Seen&apos; hoy ane same valo player pan &apos;Seen&apos; hoy, tyare aakha table same pot moto karva karta tamari jamni baju na player pase sideshow mangvo safe chhe. Ek competitor table mathi bahar kari shakay chhe aana thi ardha kharche.
-            </li>
-          </ul>
-        </section>
-
-
-
-        {/* 8. Internal Linking Hub */}
-        <section className="bg-gradient-to-br from-[#161d26] to-[#0a0d12] p-6 sm:p-8 rounded-3xl border border-slate-700 shadow-lg space-y-4">
-          <h2 className="text-xl sm:text-2xl font-black text-amber-300 border-b border-slate-700/60 pb-3 flex items-center gap-2">
-            <span>📚</span> Recommended Teen Patti Master Guides
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-            <Link
-              href="/blog/teen-patti-master-real-cash-game"
-              className="p-3.5 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
-            >
-              <h4 className="font-bold text-amber-300 text-xs sm:text-sm group-hover:text-amber-200">
-                💰 Real Cash Table Strategy &rarr;
-              </h4>
-              <p className="text-[11px] text-slate-400 mt-1">
-                Explore cash showdowns, timing tells, and psychological warfare rules.
-              </p>
-            </Link>
-
-            <Link
-              href="/blog/teen-patti-master-customer-care"
-              className="p-3.5 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
-            >
-              <h4 className="font-bold text-amber-300 text-xs sm:text-sm group-hover:text-amber-200">
-                🎧 24/7 Customer Care &amp; WhatsApp &rarr;
-              </h4>
-              <p className="text-[11px] text-slate-400 mt-1">
-                Get instant help for pending UPI deposits, OTP delays, or cashout issues.
-              </p>
-            </Link>
-          </div>
-        </section>
-
-        {/* 9. FAQs Accordion */}
-        <section className="bg-[#111720] p-6 sm:p-8 rounded-3xl border border-slate-700/70 shadow-lg space-y-4">
-          <h2 className="text-xl sm:text-2xl font-black text-amber-300 border-b border-slate-700/60 pb-3 flex items-center gap-2">
-            <span>❓</span> Frequently Asked Questions (FAQ)
-          </h2>
-          <div className="space-y-3">
-            <details className="group bg-[#0e131a] border border-slate-700 rounded-2xl overflow-hidden transition-all duration-200">
-              <summary className="p-4 font-bold text-white flex justify-between items-center cursor-pointer hover:text-amber-300 transition list-none">
-                <span className="text-sm">Q1: Can I get cards first in online tabal of Shu Teen Patti Master?</span>
-                <span className="text-xl text-amber-400 font-mono ml-2 group-open:rotate-45 transition-transform duration-200">+</span>
-              </summary>
-              <div className="p-4 pt-0 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800 mt-1">
-                No. Cards are not handed out remotely on client devices. A Random Number Generator (RNG) generates cards on remote servers. Cards are not downloaded until the player taps &apos;Seen&apos;. Card predictor mods of any type are completely impossible.
-              </div>
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Frequently asked questions</h2>
+        <div className="space-y-3">
+          {faqs.map((f) => (
+            <details key={f.q} className="bg-slate-900/70 border border-slate-800 rounded-xl p-4">
+              <summary className="font-semibold text-white cursor-pointer">{f.q}</summary>
+              <p className="mt-2">{f.a}</p>
             </details>
+          ))}
+        </div>
+      </section>
 
-            <details className="group bg-[#0e131a] border border-slate-700 rounded-2xl overflow-hidden transition-all duration-200">
-              <summary className="p-4 font-bold text-white flex justify-between items-center cursor-pointer hover:text-amber-300 transition list-none">
-                <span className="text-sm">Q2: If the amount deposited is not reflecting in the wallet, what should be done?</span>
-                <span className="text-xl text-amber-400 font-mono ml-2 group-open:rotate-45 transition-transform duration-200">+</span>
-              </summary>
-              <div className="p-4 pt-0 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800 mt-1">
-                Due to banking server network traffic, a delay of 2 to 3 minutes can happen occasionally. If chips do not show up within 5 minutes, submit a ticket in the in-app customer support with the 12-digit bank UTR reference number from PhonePe, GPay, or Paytm for manual crediting.
-              </div>
-            </details>
-
-            <details className="group bg-[#0e131a] border border-slate-700 rounded-2xl overflow-hidden transition-all duration-200">
-              <summary className="p-4 font-bold text-white flex justify-between items-center cursor-pointer hover:text-amber-300 transition list-none">
-                <span className="text-sm">Q3: Shu ek j device par bahu account banavi shakay?</span>
-                <span className="text-xl text-amber-400 font-mono ml-2 group-open:rotate-45 transition-transform duration-200">+</span>
-              </summary>
-              <div className="p-4 pt-0 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800 mt-1">
-                Not at all. Under the strict fair-play policy, only one single account is valid per smartphone hardware ID. Creating multiple fake guest accounts to farm bonuses will result in permanent hardware and account bans.
-              </div>
-            </details>
-          </div>
-        </section>
-
-        {/* Footer Summary */}
-        <footer className="pt-4 border-t border-slate-800 text-xs text-slate-400 space-y-2">
-          <p>
-            Authenticate your gaming setup through our verified{" "}
-            <Link href="/" className="text-amber-400 font-bold hover:underline">
-              Teen Patti Master Home Portal
-            </Link>{" "}
-            and experience transparent, high-speed card tabal today.
-          </p>
-          <p className="text-[11px] text-slate-500">
-            Disclaimer: Online card games involve financial risk and may be habit-forming. Play responsibly, enforce your stop-loss boundaries, and participate only if you are 18+ and reside in eligible jurisdictions.
-          </p>
-        </footer>
-
-      </article>
-    </>
+      <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
+        <p>
+          <strong className="text-white">18+ only.</strong> Online money games, their advertising and payments for them are banned
+          in India under the 2025 Online Gaming Act, and playing for money carries a real risk of losing it.
+        </p>
+      </div>
+    </article>
   );
 }

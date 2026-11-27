@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import QuickAnswer from "@/app/components/QuickAnswer";
 
 
 export const metadata: Metadata = {
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
     description:
       "Claim instant ₹51 free bonus on Teen Patti Master without deposit. Step-by-step mobile OTP binding guide to unlock starting cash for 3-card real tables.",
     url: "/blog/teen-patti-master-51-bonus",
-    siteName: "Teen Patti Master Gaming App",
+    siteName: "Techtonis",
     images: [
       {
         url: "/teen-patti-master-51-bonus.webp",
@@ -146,8 +147,10 @@ export default function BonusClaimArticle() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight font-serif tracking-tight text-center sm:text-left">
-            Teen Patti Master ₹51 Bonus Claim Guide: Step-by-Step Free Cash Rewards
+            Teen Patti Master ₹51 Bonus: How It Works and Its Limits
           </h1>
+
+          <QuickAnswer slug="teen-patti-master-51-bonus" />
 
           <p className="text-amber-200/70 text-xs sm:text-sm text-center sm:text-left">
             Updated on September 22, 2026 • 15 min read • Complete Sign-up Rewards Walkthrough
@@ -314,7 +317,7 @@ export default function BonusClaimArticle() {
                 <tr>
                   <td className="p-3.5 font-bold text-white">Build Release</td>
                   <td className="p-3.5 text-emerald-400 font-semibold">
-                    <Link href="/blog/teen-patti-master-new-version" className="hover:underline">
+                    <Link href="/blog/teen-patti-master-old-vs-new" className="hover:underline">
                       v4.9 (2026 Latest Edition)
                     </Link>
                   </td>
@@ -378,9 +381,9 @@ export default function BonusClaimArticle() {
               className="p-4 rounded-2xl bg-[#120a04] border border-amber-900/40 hover:border-amber-500/60 transition group block"
             >
               <h3 className="font-bold text-amber-300 text-sm group-hover:text-amber-200 flex items-center gap-1.5">
-                <span>📥</span> APK Download (2026 Release) &rarr;
+                <span>📥</span> APK Safety Checklist &rarr;
               </h3>
-              <p className="text-xs text-slate-400 mt-1">Download the verified 45MB package directly with zero malware risks.</p>
+              <p className="text-xs text-slate-400 mt-1">Six checks to run before you install any APK file.</p>
             </Link>
 
             <Link

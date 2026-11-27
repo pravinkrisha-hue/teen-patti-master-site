@@ -17,7 +17,7 @@ const redFlags = [
 const faqs = [
   {
     q: "Is Teen Patti Master APK safe or not?",
-    a: "The genuine file from a trusted source is generally safe to install as software, but it is still an app from outside the Play Store, so Google has not checked it. Copycat and \"mod\" versions are not safe. Beyond the file itself, remember that real-money play carries a financial risk no app check can remove.",
+    a: "No one outside the developer can guarantee an APK file. A file that passes the checks below is less risky to install, but it is still an app from outside the Play Store, so Google has not checked it. Copycat and \"mod\" versions are not safe. Beyond the file itself, remember that real-money play carries a financial risk no app check can remove.",
   },
   {
     q: "How can I tell if Teen Patti Master is real or fake?",
@@ -52,8 +52,8 @@ export default function TeenPattiMasterApkSafeOrFake() {
               image: "https://www.techtonis.com/teen-patti-faq-real.webp",
               datePublished: "2026-10-16",
               dateModified: "2026-10-16",
-              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/about#team" },
-              publisher: { "@type": "Organization", name: "Teen Patti Master APK", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
+              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
+              publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
             },
             {
               "@context": "https://schema.org",
@@ -92,8 +92,8 @@ export default function TeenPattiMasterApkSafeOrFake() {
       <section className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6 space-y-2">
         <h2 className="text-xl font-bold text-amber-300">The honest short answer</h2>
         <p>
-          The genuine Teen Patti Master file, from a source you trust, is generally safe to install as software. Copies from
-          random channels and anything labelled &quot;mod&quot; or &quot;hack&quot; are not. And even the real app comes with
+          No website, including this one, can guarantee an APK file: only the developer can. A file that passes the checks below is lower risk. Copies from
+          random channels and anything labelled &quot;mod&quot; or &quot;hack&quot; are high risk. And even the real app comes with
           a risk no virus scan can remove: you can lose money. &quot;Safe to install&quot; and &quot;safe with your money&quot; are two
           different questions, and this guide covers both.
         </p>
@@ -126,7 +126,7 @@ export default function TeenPattiMasterApkSafeOrFake() {
           </div>
           <div className="bg-slate-900/70 border border-slate-800 rounded-xl p-4">
             <p className="font-bold text-white">4. The law</p>
-            <p className="text-sm mt-1">Real-money gaming is restricted in some Indian states. It&apos;s your responsibility to check yours.</p>
+            <p className="text-sm mt-1">India&apos;s 2025 Online Gaming Act bans online money games, their advertising and payments for them, across the country. Read our <Link href="/blog/is-teen-patti-master-legal" className="underline">legal explainer</Link>.</p>
           </div>
         </div>
       </section>
@@ -266,7 +266,7 @@ export default function TeenPattiMasterApkSafeOrFake() {
           error, our{" "}
           <Link href="/blog/teen-patti-master-download-guide" className="text-amber-400 underline">App not installed fix guide</Link>{" "}
           covers every message. Already have an older version? See{" "}
-          <Link href="/blog/teen-patti-master-2027" className="text-amber-400 underline">Teen Patti Master update kaise kare</Link>.
+          <Link href="/blog/teen-patti-master-update-kaise-kare" className="text-amber-400 underline">Teen Patti Master update kaise kare</Link>.
         </p>
       </section>
 
@@ -284,8 +284,8 @@ export default function TeenPattiMasterApkSafeOrFake() {
 
       <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
         <p>
-          <strong className="text-white">18+ only.</strong> Real-money card games carry a risk of losing money and are restricted
-          in some Indian states. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
+          <strong className="text-white">18+ only.</strong> Online money games, their advertising and payments for them are banned in India under the 2025
+          Online Gaming Act, and playing for money carries a real risk of losing it. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
         </p>
       </div>
     </article>

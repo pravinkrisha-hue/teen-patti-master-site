@@ -1,44 +1,40 @@
 // SEO titles, descriptions and topic clusters for every blog article
 
 export const BLOG_TITLES: Record<string, string> = {
-  "teen-patti-ghar-par-kaise-khele": "Ghar Par Teen Patti Kaise Khele (Diwali)",
-  "teen-patti-probability": "Teen Patti Probability & Odds",
-  "teen-patti-history": "Teen Patti History: Origin & Diwali",
+  "teen-patti-ghar-par-kaise-khele": "Ghar Par Teen Patti Kaise Khele? (Diwali Home Game)",
+  "teen-patti-probability": "Teen Patti Probability & Odds of Every Hand",
+  "teen-patti-history": "History of Teen Patti: From Brag to Diwali",
   "teen-patti-vs-poker": "Teen Patti vs Poker: Key Differences",
   "is-teen-patti-master-legal": "Is Teen Patti Master Legal in India? (2025 Law)",
-  "teen-patti-variations": "Teen Patti Master Variations: Muflis, AK47, Joker",
+  "teen-patti-variations": "Teen Patti Variations: Muflis, AK47, Joker & More",
   "teen-patti-kaise-jeete": "Teen Patti Kaise Jeete? 7 असली टिप्स",
   "teen-patti-master-vs-teen-patti-star": "Teen Patti Master vs Teen Patti Star: Which to Play?",
-  "teen-patti-sequence-list": "Teen Patti Master Sequence List: पूरी रैंकिंग (हिंदी)",
+  "teen-patti-sequence-list": "Teen Patti Sequence List: पूरी रैंकिंग (हिंदी)",
   "teen-patti-master-login": "Teen Patti Master Login Problem? OTP & Account Fixes",
-  "teen-patti-master-withdrawal": "Teen Patti Master Withdrawal: How to Withdraw & Fix Problems",
+  "teen-patti-master-withdrawal": "Teen Patti Master Withdrawal: Steps, KYC & Fixes",
   "teen-patti-master-apk-download": "Teen Patti Master APK Safe or Fake? How to Check",
-  "teen-patti-master-51-bonus": "Teen Patti Master ₹51 Bonus Claim Guide",
-  "teen-patti-master-offline": "Teen Patti Master Offline: Play Without Internet",
-  "teen-patti-master-2027": "Teen Patti Master Update Kaise Kare? (2027 हिंदी गाइड)",
-  "teen-patti-master-real-cash-game": "Teen Patti Master Real Cash Game",
-  "teen-patti-master-customer-care": "Teen Patti Master Customer Care",
-  "teen-patti-master-casino": "Teen Patti Master Casino Games",
-  "teen-patti-master-new-version": "Teen Patti Master New Version: Latest Update",
-  "teen-patti-master-online": "Teen Patti Master Online Table Play",
+  "teen-patti-master-51-bonus": "Teen Patti Master ₹51 Bonus: How It Works & Limits",
+  "teen-patti-master-offline": "Can You Play Teen Patti Master Offline?",
+  "teen-patti-master-update-kaise-kare": "Teen Patti Master Update Kaise Kare? (हिंदी गाइड)",
+  "teen-patti-master-real-cash-game": "Teen Patti Master Real Cash Games: Risks & the Law",
+  "teen-patti-master-customer-care": "Teen Patti Master Customer Care: How to Get Help",
+  "teen-patti-master-casino": "Teen Patti Master Casino Games: How Each One Works",
+  "teen-patti-master-online": "Teen Patti Master Online Tables: Types & How to Choose",
   "teen-patti-master-game": "How to Play Teen Patti Master: Rules, Blind & Chaal",
   "teen-patti-master-download-guide": "Teen Patti Master App Not Installed? Install Fixes",
-  "teen-patti-master-old-vs-new": "Teen Patti Master Old vs New Version",
-  "teen-patti-master-vs-gold": "Teen Patti Master vs Teen Patti Gold",
-  "teen-patti-android-game": "Teen Patti Android Game Setup",
-  "teen-patti-master-secrets": "Teen Patti Master Pro Secrets & Winning Tips",
-  "teen-patti-master-loss-recover": "Teen Patti Master Loss Recovery Strategy",
+  "teen-patti-master-old-vs-new": "Teen Patti Master New vs Old Version: What Changed",
+  "teen-patti-master-vs-gold": "Teen Patti Master vs Teen Patti Gold: Which to Choose?",
+  "teen-patti-master-secrets": "Teen Patti Strategy: 9 Tips That Actually Help",
+  "teen-patti-master-loss-recover": "Teen Patti Losses: How to Stop Chasing & Set Limits",
   "teen-patti-master-faq": "Teen Patti Master FAQ: Payouts, Safety & Bonus",
-  "teen-patti-master-welcome-bonus": "Teen Patti Master Welcome Bonus Guide",
-  "teen-patti-master-explained": "Teen Patti Master Features: VIP, Referral & Withdrawal",
-  "teen-patti-master-vungo": "Teen Patti Vungo Download & Safe Bonus",
-  "teen-patti-master-yono-game-apk": "Teen Patti Master Yono Game APK Features",
-  "teen-patti-master-vs-yono-game": "Teen Patti Master vs Yono Games",
+  "teen-patti-master-welcome-bonus": "Teen Patti Master Welcome Bonus: Terms & Wagering",
+  "teen-patti-master-explained": "What Is Teen Patti Master? Features Explained",
+  "teen-patti-master-vungo": "Teen Patti Vungo: Is It Safe? APK & Bonus Checks",
+  "teen-patti-master-yono-game-apk": "Teen Patti Master Yono Game APK: What's Inside",
+  "teen-patti-master-vs-yono-game": "Teen Patti Master vs Yono Games: Which Is Safer?",
   "teen-patti-master-vs-rummy": "Teen Patti Master vs Rummy: Which Is Better?",
-  "teen-patti-master-king": "Teen Patti Master King: Pro Table Strategy",
-  "teen-patti-gold-old-version": "Teen Patti Gold Old Version Legacy Guide",
-  "teen-patti-gold-new-version": "Teen Patti Gold New Version Updates",
-  "teen-patti-gold-new-vs-old": "Teen Patti Gold New vs Old Version",
+  "teen-patti-master-king": "Teen Patti Master King: Table Rules & Strategy",
+  "teen-patti-gold-new-vs-old": "Teen Patti Gold New vs Old Version: What Changed",
   "teen-patti-master-kaise-khele": "Teen Patti Master Kaise Khele? नियम और टिप्स (हिंदी)",
 };
 
@@ -56,32 +52,28 @@ export const BLOG_DESCRIPTIONS: Record<string, string> = {
   "teen-patti-master-withdrawal": "How Teen Patti Master withdrawal works: UPI and bank steps, KYC, bonus vs withdrawable balance, and fixes for pending, failed or rejected payouts.",
   "teen-patti-master-kaise-khele": "Teen Patti Master kaise khele? आसान हिंदी में boot, Blind-Chaal, Side Show, Show, पत्तों की रैंकिंग और नए खिलाड़ियों के लिए टिप्स।",
   "teen-patti-master-apk-download": "Is Teen Patti Master APK safe or fake? 6 checks before you install, red flags of fake apps, and how to protect your UPI money.",
-  "teen-patti-master-51-bonus": "Claim ₹51 instant welcome sign-up bonus on Teen Patti Master. Follow simple steps to bind mobile number with OTP and get free chips.",
-  "teen-patti-master-offline": "Learn how to play Teen Patti Master offline with AI practice bots without mobile internet connection. Complete offline mode tutorial.",
-  "teen-patti-master-2027": "Teen Patti Master update kaise kare? पुराना वर्ज़न बिना बैलेंस खोए अपडेट करने के 3 तरीके, 2027 फेक APK से बचाव और अपडेट समस्याओं का हल।",
-  "teen-patti-master-real-cash-game": "Essential rules, bankroll safety, and smart strategies for playing Teen Patti Master real cash games responsibly.",
-  "teen-patti-master-customer-care": "Get Teen Patti Master customer care contacts, 24/7 in-app support chat, WhatsApp helpline, and payment ticket resolution.",
-  "teen-patti-master-casino": "Explore online casino games in Teen Patti Master: Dragon vs Tiger, Roulette, Car Roulette, 7 Up Down, and 3-card poker tables.",
-  "teen-patti-master-new-version": "Download the newest Teen Patti Master version with improved table latency, zero lag, updated security, and UPI payouts.",
-  "teen-patti-master-online": "Complete guide to entering live multiplayer tables on Teen Patti Master, picking the right boot value, and playing against real opponents.",
-  "teen-patti-master-game": "Comprehensive overview of Teen Patti Master card rules, boot wagering rounds, blind moves, chaal limits, and show showdowns.",
+  "teen-patti-master-51-bonus": "How the Teen Patti Master ₹51 sign-up bonus works: binding your number with OTP, wagering rules, why bonus cash can't be withdrawn, and common problems.",
+  "teen-patti-master-offline": "Can Teen Patti Master be played without internet? What offline and practice modes offer, their limits, and free ways to practise the game.",
+  "teen-patti-master-update-kaise-kare": "Teen Patti Master update kaise kare? पुराना वर्ज़न बिना बैलेंस खोए अपडेट करने के 3 तरीके, 2027 फेक APK से बचाव और अपडेट समस्याओं का हल।",
+  "teen-patti-master-real-cash-game": "How Teen Patti Master cash tables work, why the 2025 Online Gaming Act matters, the rake that makes players lose over time, and safer ways to play.",
+  "teen-patti-master-customer-care": "How to contact Teen Patti Master support inside the app, what to send for deposit, withdrawal and login problems, and how to spot fake helplines.",
+  "teen-patti-master-casino": "The casino games inside Teen Patti Master, such as Dragon vs Tiger, Andar Bahar and 7 Up Down: how each works and why they are games of chance.",
+  "teen-patti-master-online": "Teen Patti Master online table types (Classic, Muflis, AK47, Joker, private) and boot amounts explained, with tips on choosing a table.",
+  "teen-patti-master-game": "How to play Teen Patti Master: boot, Blind and Chaal, Side Show and Show, hand rankings from Trail to High Card, and beginner mistakes.",
   "teen-patti-master-download-guide": "Teen Patti Master app not installed? Fix every install problem: package invalid, parse error, unknown apps blocked, Play Protect and storage.",
-  "teen-patti-master-old-vs-new": "Detailed comparison between old and new versions of Teen Patti Master: battery usage, APK file size, graphics, and table stability.",
-  "teen-patti-master-vs-gold": "Teen Patti Master vs Teen Patti Gold: comparison of bonus structures, VIP table perks, cashout reliability, and user interfaces.",
-  "teen-patti-android-game": "Best Android settings to optimize Teen Patti Master for zero lag, low battery consumption, and crash-free card sessions.",
-  "teen-patti-master-secrets": "Master winning strategies in Teen Patti Master: blind betting tactics, early hand folding rules, bankroll management, and bluffing timing.",
+  "teen-patti-master-old-vs-new": "What changed between old and new Teen Patti Master versions, why old APKs are risky, and how to update without losing your balance.",
+  "teen-patti-master-vs-gold": "Teen Patti Master vs Teen Patti Gold compared on game modes, free chips, bonus terms, payout problems and app safety, and which one suits you.",
+  "teen-patti-master-secrets": "Teen Patti strategy that works: hand odds, when to play Blind, folding early, using the Side Show, bluffing and setting a loss limit. No tricks.",
   "teen-patti-master-loss-recover": "Practical, disciplined loss recovery guide for Teen Patti Master: control tilt playing, set daily bankroll limits, and protect chips.",
-  "teen-patti-master-faq": "Frequently asked questions about Teen Patti Master: cashout limits, fair play, security alerts, and device compatibility.",
-  "teen-patti-master-welcome-bonus": "Guide to claiming your Teen Patti Master welcome bonus, daily login spin wheel chips, and promotional cashback codes.",
-  "teen-patti-master-explained": "In-depth breakdown of Teen Patti Master features, card rankings, VIP tiers, referral rewards, and withdrawal procedures.",
+  "teen-patti-master-faq": "Answers to common Teen Patti Master questions: APK safety, bonus terms, withdrawals, fair play, account problems and the 2025 law.",
+  "teen-patti-master-welcome-bonus": "How the Teen Patti Master welcome bonus works: wagering requirements, why bonus cash can't be withdrawn, expiry and common problems.",
+  "teen-patti-master-explained": "What Teen Patti Master is, who makes it, its game modes, VIP and referral features, and what India's 2025 law means for players.",
   "teen-patti-master-vungo": "Objective review of Teen Patti Vungo: download safety, APK authenticity check, bonus terms, and payout validation.",
-  "teen-patti-master-yono-game-apk": "Explore mini-games, slot features, arcade jackpots, and card lobbies inside the Teen Patti Master Yono ecosystem.",
-  "teen-patti-master-vs-yono-game": "Head-to-head showdown between Teen Patti Master and Yono Games: cashout speeds, user rewards, table varieties, and platform safety.",
-  "teen-patti-master-vs-rummy": "Detailed analytical comparison between Indian Rummy and Teen Patti Master: card rules, skill requirements, and cashout systems.",
-  "teen-patti-master-king": "Tactical advice for pro tables: how tournament players read opponents, adjust boot sizing, and dominate Teen Patti Master King games.",
-  "teen-patti-gold-old-version": "Download and guide for Teen Patti Gold old version: lightweight setup for legacy Android smartphones with minimal storage.",
-  "teen-patti-gold-new-version": "Discover the latest features in Teen Patti Gold new release: private room options, festive contests, and updated animations.",
-  "teen-patti-gold-new-vs-old": "Technical test and benchmarks: Teen Patti Gold old vs new build performance, frame rates, and memory footprints.",
+  "teen-patti-master-yono-game-apk": "What the Yono Game APK inside the Teen Patti Master ecosystem contains: slots, card games and mini-games, plus APK safety checks.",
+  "teen-patti-master-vs-yono-game": "Teen Patti Master vs Yono Games compared on game modes, bonus terms, payout problems and app safety, and which one to choose. Updated Nov 2026.",
+  "teen-patti-master-vs-rummy": "Teen Patti vs Rummy: rules, how much skill each needs, game speed and risk, and which suits you better. With links to both rule guides.",
+  "teen-patti-master-king": "Teen Patti Master King tables explained: rules, boot sizes, reading opponents and bankroll limits for higher-stake play.",
+  "teen-patti-gold-new-vs-old": "Teen Patti Gold new vs old version: what changed, why old APKs miss security fixes, and how to update safely on Android.",
 };
 
 // Topic clusters: each guide belongs to one group. Used for the /blog hub and "related guides".
@@ -95,9 +87,7 @@ export const BLOG_CLUSTERS: { id: string; name: string; intro: string; slugs: st
       "teen-patti-master-login",
       "teen-patti-master-apk-download",
       "teen-patti-master-download-guide",
-      "teen-patti-master-2027",
-      "teen-patti-android-game",
-      "teen-patti-master-new-version",
+      "teen-patti-master-update-kaise-kare",
       "teen-patti-master-old-vs-new",
     ],
   },
@@ -151,8 +141,6 @@ export const BLOG_CLUSTERS: { id: string; name: string; intro: string; slugs: st
     name: "Other Teen Patti Apps",
     intro: "Guides to Teen Patti Gold versions, Vungo and Yono.",
     slugs: [
-      "teen-patti-gold-new-version",
-      "teen-patti-gold-old-version",
       "teen-patti-gold-new-vs-old",
       "teen-patti-master-vungo",
       "teen-patti-master-yono-game-apk",
@@ -179,7 +167,6 @@ export function relatedSlugs(slug: string): string[] {
 
 // Articles whose own file has no Article/BlogPosting schema; the blog template adds one for them.
 export const NEEDS_ARTICLE_SCHEMA = new Set([
-  "teen-patti-android-game",
   "teen-patti-master-explained",
   "teen-patti-master-real-cash-game",
   "teen-patti-master-vungo",
@@ -189,7 +176,6 @@ export const NEEDS_ARTICLE_SCHEMA = new Set([
   "teen-patti-master-offline",
   "teen-patti-master-customer-care",
   "teen-patti-master-casino",
-  "teen-patti-master-new-version",
   "teen-patti-master-online",
   "teen-patti-master-game",
 ]);
@@ -198,8 +184,108 @@ export const NEEDS_ARTICLE_SCHEMA = new Set([
 export const HINDI_SLUGS = new Set([
   "teen-patti-ghar-par-kaise-khele",
   "teen-patti-master-kaise-khele",
-  "teen-patti-master-2027",
-  "teen-patti-master-new-version",
+  "teen-patti-master-update-kaise-kare",
   "teen-patti-sequence-list",
   "teen-patti-kaise-jeete",
 ]);
+
+// Answer-first text shown right under the H1 (QuickAnswer). Short, self-contained, with numbers where possible.
+export const BLOG_ANSWERS: Record<string, string> = {
+  "teen-patti-master-explained":
+    "Teen Patti Master is a third-party Android app for 3 Patti and other card and casino-style games. It isn't on Google Play and installs from an APK file. Its main features are Classic and variation tables (Muflis, AK47, Joker), private rooms, VIP levels and a refer-and-earn programme. Since India's 2025 Online Gaming Act, its real-money features carry legal and financial risk.",
+  "teen-patti-master-vungo":
+    "Teen Patti Vungo is a Teen Patti app distributed as an APK file outside Google Play. Nobody but its developer can vouch for that file, so scan it with Play Protect or VirusTotal, check the permissions it asks for, and avoid modded versions. Its bonuses come with wagering rules, and online money games are banned in India under the 2025 Act.",
+  "teen-patti-master-welcome-bonus":
+    "A Teen Patti Master welcome bonus is extra credit for signing up or making a first deposit. It usually can't be withdrawn until you have bet a set multiple of it (the wagering requirement), it can expire, and the app sets and changes the amount and terms. Read the in-app terms before depositing to claim one.",
+  "teen-patti-master-yono-game-apk":
+    "The Yono Game APK is a separate Android app with slots, roulette, card games and mini-games, often promoted alongside Teen Patti Master. Most of its games are games of chance decided by the app's random number generator. It installs from outside Google Play, so check the file before installing, and note that online money games are banned in India under the 2025 Act.",
+  "teen-patti-master-vs-rummy":
+    "Rummy rewards more skill: you build sets and sequences from 13 cards over many turns, so better players win more consistently. Teen Patti is faster and more luck-driven, with three cards and a few betting decisions per hand. Choose Rummy for strategy and Teen Patti for quick, social hands. Both are covered by India's 2025 ban on online money games.",
+  "teen-patti-master-game":
+    "Each player puts in the boot and gets three cards. Players take turns betting Blind (without looking) or Seen (after looking, at least twice the blind stake), can ask the previous seen player for a Side Show, or Pack. The last player left, or the better hand at the Show, wins. Hands rank: Trail, Pure Sequence, Sequence, Colour, Pair, High Card.",
+  "teen-patti-master-king":
+    "Teen Patti Master King tables are the app's higher-stake tables. The rules are the same as Classic Teen Patti, but the boot and pots are bigger, so every mistake costs more. Move up only once you are consistent at low stakes, and set a loss limit before you sit down.",
+  "teen-patti-master-vs-gold":
+    "Teen Patti Gold is a long-running social Teen Patti game listed on Google Play and played mainly with free chips. Teen Patti Master is an APK-only app built around cash tables. To play with friends without risking money, Teen Patti Gold is the safer choice; Teen Patti Master's cash features carry legal and financial risk under India's 2025 Online Gaming Act.",
+  "teen-patti-master-vs-yono-game":
+    "Teen Patti Master is built around card games such as 3 Patti, where your decisions matter; Yono Games is mostly slots, roulette and other games of chance decided by the app. Neither is on Google Play, and money play on both is banned in India under the 2025 Act. If you only want card games, play Teen Patti with free chips and avoid chance-based money games.",
+  "teen-patti-master-old-vs-new":
+    "New Teen Patti Master versions fix bugs and security issues, and the app's servers eventually stop accepting old builds. Old APKs from download sites miss those fixes and are often tampered with. Bind your mobile number first so your balance stays with your account, then update through the app's own prompt.",
+  "teen-patti-sequence-list":
+    "टीन पट्टी में हाथों की रैंकिंग ऊपर से नीचे: ट्रेल (तीन एक जैसे पत्ते), प्योर सीक्वेंस, सीक्वेंस, कलर, पेयर और हाई कार्ड। A-K-Q सबसे बड़ा सीक्वेंस है और A-2-3 उसके बाद आता है। सीक्वेंस कलर से बड़ा है, क्योंकि 22,100 संभावित हाथों में सीक्वेंस 720 बार और कलर 1,096 बार बनता है।",
+  "teen-patti-variations":
+    "The most common Teen Patti variations are Muflis (the lowest hand wins), AK47 (every Ace, King, 4 and 7 is wild), Joker (a random card is wild each hand), Lowest and Highest Joker (your own lowest or highest card is wild) and 4 Card (you get four cards and play your best three). Wild cards make big hands common, so a pair is worth much less.",
+  "teen-patti-gold-new-vs-old":
+    "New Teen Patti Gold versions add features and security fixes, and they are the versions the game's servers fully support. Old versions from download sites miss those fixes, may stop connecting and are often tampered with. Update from Google Play instead of installing an old APK file.",
+  "teen-patti-master-casino":
+    "Teen Patti Master's casino section has games such as Dragon vs Tiger, Andar Bahar, 7 Up Down and roulette. Unlike Teen Patti, these are pure games of chance: you bet on an outcome the app's random number generator decides, and the house edge means players lose over time. Money play on them is banned in India under the 2025 Act.",
+  "teen-patti-master-51-bonus":
+    "Teen Patti Master has advertised ₹51 in bonus credit for binding a mobile number with OTP (Profile, then Bind Mobile). It is bonus credit, not cash: it usually has to be wagered before any winnings can be withdrawn, and the app can change or end the offer. If it doesn't appear, check that your number is bound and the offer is still live.",
+  "teen-patti-master-faq":
+    "In short: Teen Patti Master is a third-party app installed from an APK, not from Google Play. Bonus credit can't be withdrawn until it has been wagered, withdrawals need KYC in your own name, and since India's 2025 Online Gaming Act, money play is banned and payments for it can be blocked. The answers below cover each question in detail.",
+  "teen-patti-master-loss-recover":
+    "You can't win back losses by playing more: each hand is independent, and the app's commission means that bigger stakes lose more on average. Stop when you reach a loss limit set in advance, take at least a day off, and never deposit to chase. If you can't stop, use the help listed on our Responsible Gaming page.",
+  "teen-patti-master-offline":
+    "Teen Patti Master's cash and multiplayer tables need an internet connection. Some versions include a practice mode against computer players with free chips, but whether it works fully offline depends on the version. For practice that works anywhere, play a home game with points instead of money.",
+};
+
+// Main image of each article: used for its social preview and Article schema.
+export const BLOG_IMAGES: Record<string, string> = {
+  "teen-patti-master-explained": "/master-app.webp",
+  "teen-patti-master-faq": "/teen-patti-master-faq.webp",
+  "teen-patti-gold-new-vs-old": "/teen-patti-gold-old-vs-new.webp",
+  "teen-patti-master-king": "/teen-patti-master-king.webp",
+  "teen-patti-master-loss-recover": "/teen-patti-master-loss-recover.webp",
+  "teen-patti-master-vs-gold": "/teen-patti-master-gold.webp",
+  "teen-patti-master-old-vs-new": "/teen-patti-master-old-vs-new.webp",
+  "teen-patti-master-real-cash-game": "/teen-patti-master-wining.webp",
+  "teen-patti-master-vungo": "/teen-patti-master-vungo.webp",
+  "teen-patti-master-vs-rummy": "/teen-paatti-master-rummy.webp",
+  "teen-patti-master-vs-yono-game": "/teen-patti-master-vs-yono-game.webp",
+  "teen-patti-master-welcome-bonus": "/teen-patti-master-welcome-bonus.webp",
+  "teen-patti-master-yono-game-apk": "/teen-patti-master-yono-game-apk.webp",
+  "teen-patti-master-update-kaise-kare": "/teen-patti-master-old-version.webp",
+  "teen-patti-master-apk-download": "/teen-patti-faq-real.webp",
+  "teen-patti-master-51-bonus": "/teen-patti-master-51-bonus.webp",
+  "teen-patti-master-offline": "/teen-patti-master-offline.webp",
+  "teen-patti-master-customer-care": "/teen-patti-master-customer.webp",
+  "teen-patti-master-casino": "/teen-patti-master-casino.webp",
+  "teen-patti-master-online": "/teen-patti-master-online.webp",
+  "teen-patti-master-game": "/teen-patti-master-game.webp",
+  "teen-patti-master-download-guide": "/teen-patti-master-download.webp",
+  "teen-patti-master-secrets": "/teen-patti-master-anroid.webp",
+  "teen-patti-master-kaise-khele": "/teen-patti-master-game.webp",
+  "teen-patti-ghar-par-kaise-khele": "/teen-patti-master-features.webp",
+  "teen-patti-probability": "/teen-patti-master-gold.webp",
+  "teen-patti-history": "/teen-paatti-master-rummy.webp",
+  "teen-patti-vs-poker": "/teen-patti-master-online.webp",
+  "is-teen-patti-master-legal": "/teen-patti-master-faq.webp",
+  "teen-patti-variations": "/teen-patti-master-casino.webp",
+  "teen-patti-kaise-jeete": "/teen-patti-master-wining.webp",
+  "teen-patti-master-vs-teen-patti-star": "/teen-patti-star.webp",
+  "teen-patti-sequence-list": "/teen-patti-master-2027.webp",
+  "teen-patti-master-login": "/teen-pattimaster-app.webp",
+  "teen-patti-master-withdrawal": "/teen-patti-master-2026.webp",
+};
+
+// Date each article's content last changed. Update the date when you edit an article.
+// Used for the sitemap lastmod, Article dateModified and the "Last reviewed" line.
+const AUDIT_UPDATE = "2026-11-28";
+export const BLOG_UPDATED: Record<string, string> = {
+  "is-teen-patti-master-legal": "2026-11-01",
+  "teen-patti-ghar-par-kaise-khele": "2026-11-01",
+  "teen-patti-history": "2026-11-01",
+  "teen-patti-kaise-jeete": "2026-10-29",
+  "teen-patti-master-kaise-khele": "2026-11-01",
+  "teen-patti-probability": "2026-11-01",
+  "teen-patti-vs-poker": "2026-11-01",
+};
+export function blogUpdated(slug: string): string {
+  return BLOG_UPDATED[slug] ?? AUDIT_UPDATE;
+}
+
+// English <-> Hindi versions of the same guide, for hreflang.
+export const BLOG_TRANSLATIONS: Record<string, { en: string; hi: string }> = {
+  "teen-patti-master-game": { en: "teen-patti-master-game", hi: "teen-patti-master-kaise-khele" },
+  "teen-patti-master-kaise-khele": { en: "teen-patti-master-game", hi: "teen-patti-master-kaise-khele" },
+};

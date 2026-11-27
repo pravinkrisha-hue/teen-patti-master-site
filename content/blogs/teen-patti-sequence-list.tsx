@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import QuickAnswer from "@/app/components/QuickAnswer";
 
 const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-sequence-list";
 
@@ -56,8 +57,8 @@ export default function TeenPattiSequenceList() {
               image: "https://www.techtonis.com/teen-patti-master-2027.webp",
               datePublished: "2026-10-24",
               dateModified: "2026-10-24",
-              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/about#team" },
-              publisher: { "@type": "Organization", name: "Teen Patti Master APK", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
+              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
+              publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
             },
             {
               "@context": "https://schema.org",
@@ -76,6 +77,8 @@ export default function TeenPattiSequenceList() {
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
           Teen Patti Sequence List: सभी हाथों की पूरी रैंकिंग (हिंदी में)
         </h1>
+
+        <QuickAnswer slug="teen-patti-sequence-list" />
         <p className="text-base sm:text-lg text-slate-400">
           तीन पत्ती में आधी लड़ाई इस बात की होती है कि आपको पता हो कि आपका हाथ कितना मज़बूत है। कई नए खिलाड़ी कलर को सीक्वेंस से
           बड़ा समझ लेते हैं, या A-2-3 को छोटा मान बैठते हैं — और बेवजह पैसा गंवा देते हैं। इस पेज पर हर हाथ की रैंकिंग, पूरी

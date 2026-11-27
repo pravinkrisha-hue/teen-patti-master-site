@@ -3,107 +3,106 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
 import { myArticles } from "@/content/blogs/allBlogs";
-import { BLOG_DESCRIPTIONS, BLOG_CLUSTERS, HINDI_SLUGS, NEEDS_ARTICLE_SCHEMA, blogTitle, relatedSlugs } from "@/content/blogs/blogMeta";
+import {
+  BLOG_DESCRIPTIONS,
+  BLOG_CLUSTERS,
+  BLOG_IMAGES,
+  BLOG_TRANSLATIONS,
+  HINDI_SLUGS,
+  NEEDS_ARTICLE_SCHEMA,
+  blogTitle,
+  blogUpdated,
+  relatedSlugs,
+} from "@/content/blogs/blogMeta";
 import AuthorBox from "../../components/AuthorBox";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import DownloadBar from "../../components/DownloadBar";
-import { AUTHOR, REVIEWER, LAST_REVIEWED, SITE_NAME, SITE_URL } from "../../siteTeam";
+import { AUTHOR, REVIEWER, SITE_NAME, SITE_URL, personSchema, publisherRef } from "../../siteTeam";
 
+const DEFAULT_IMAGE = "/teen-patti-master.webp";
 
-// 1. Dynamic SEO Metadata Function
+function resolveSlug(raw: string) {
+  return decodeURIComponent(raw).toLowerCase().trim();
+}
+
+// 1. SEO metadata
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ slug: string }> | { slug: string };
+  params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
-  const resolvedParams = await params;
-  const slug = decodeURIComponent(resolvedParams.slug).toLowerCase().trim();
-  const ArticleEntry = myArticles[slug];
-
-  if (!ArticleEntry) {
+  const slug = resolveSlug((await params).slug);
+  if (!myArticles[slug]) {
     return {
-      title: "Article Not Found - Teen Patti Master",
+      title: `Article Not Found | ${SITE_NAME}`,
       description: "The requested guide or article could not be found.",
       robots: { index: false, follow: true },
     };
   }
 
   const pageTitle = blogTitle(slug);
-  const fullTitle = pageTitle.includes("Teen Patti Master") ? pageTitle : `${pageTitle} - Teen Patti Master`;
+  const fullTitle = `${pageTitle} | ${SITE_NAME}`.length <= 65 ? `${pageTitle} | ${SITE_NAME}` : pageTitle;
   const canonicalPath = `/blog/${slug}`;
-
-  // 1. Check custom unique description, 2. check property inside article, 3. clean fallback
-  const uniqueDescription =
-    BLOG_DESCRIPTIONS[slug] ||
-    (typeof ArticleEntry === "object" && ArticleEntry !== null && "description" in ArticleEntry
-      ? (ArticleEntry as { description?: string }).description
-      : undefined) ||
-    `Detailed guide and comprehensive strategies for ${pageTitle} on Teen Patti Master.`;
+  const description = BLOG_DESCRIPTIONS[slug] || `${pageTitle}: an independent guide by ${SITE_NAME}.`;
+  const image = BLOG_IMAGES[slug] || DEFAULT_IMAGE;
+  const hindi = HINDI_SLUGS.has(slug);
+  const pair = BLOG_TRANSLATIONS[slug];
 
   return {
-    title: fullTitle,
-    description: uniqueDescription,
+    title: { absolute: fullTitle },
+    description,
     alternates: {
       canonical: canonicalPath,
+      ...(pair
+        ? { languages: { "en-IN": `/blog/${pair.en}`, "hi-IN": `/blog/${pair.hi}`, "x-default": `/blog/${pair.en}` } }
+        : {}),
     },
     openGraph: {
       type: "article",
       url: canonicalPath,
-      siteName: "Teen Patti Master APK",
+      siteName: SITE_NAME,
+      locale: hindi ? "hi_IN" : "en_IN",
       title: fullTitle,
-      description: uniqueDescription,
-      images: ["/teen-patti-master.webp"],
+      description,
+      images: [image],
+      modifiedTime: blogUpdated(slug),
     },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
-      description: uniqueDescription,
-      images: ["/teen-patti-master.webp"],
+      description,
+      images: [image],
     },
   };
 }
 
-// 2. Dynamic links mapping
+// 2. Static params
 export async function generateStaticParams() {
   return Object.keys(myArticles).map((slug) => ({ slug }));
 }
 
-// 3. Dynamic page render
-export default async function BlogPostPage({
-  params,
-}: {
-  params: Promise<{ slug: string }> | { slug: string };
-}) {
-  const resolvedParams = await params;
-  const rawSlug = resolvedParams.slug;
-  const slug = decodeURIComponent(rawSlug).toLowerCase().trim();
-
-  // URL pramane je-te article ni file select thashe
+// 3. Page
+export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
+  const slug = resolveSlug((await params).slug);
   const rawComponent = myArticles[slug];
+  if (!rawComponent) notFound();
 
-  if (!rawComponent) {
-    notFound();
-  }
-
-  // Component function chhe ke object wrapper (.default) te check kari ne extract karshe
   const ArticleComponent =
     typeof rawComponent === "function"
       ? rawComponent
       : rawComponent?.default && typeof rawComponent.default === "function"
       ? rawComponent.default
       : null;
-
-  if (!ArticleComponent) {
-    notFound();
-  }
+  if (!ArticleComponent) notFound();
 
   const cluster = BLOG_CLUSTERS.find((c) => c.slugs.includes(slug));
+  const hindi = HINDI_SLUGS.has(slug);
+  const updated = blogUpdated(slug);
+  const url = `${SITE_URL}/blog/${slug}`;
 
   return (
-    <div className="min-h-screen bg-slate-950 text-white py-10 px-4 sm:px-6 md:px-8 font-sans">
+    <div lang={hindi ? "hi-IN" : "en-IN"} className="min-h-screen bg-slate-950 text-white py-10 px-4 sm:px-6 md:px-8 font-sans">
       <div className="max-w-4xl mx-auto space-y-8">
-        
-        {/* Breadcrumb: Teen Patti Master (home) › Guides › article */}
         <Breadcrumbs
           items={[
             { name: "Guides", href: "/blog" },
@@ -111,33 +110,26 @@ export default async function BlogPostPage({
           ]}
         />
 
-        {/* The one download link on this page */}
-        <DownloadBar />
-
-        {/* Tame banaveli alag-alag file no content ahi render thashe */}
+        {/* The article: H1, then the answer, then the full guide */}
         <ArticleComponent />
 
-        {/* Author + tester review (E-E-A-T) */}
+        {/* The one affiliate link on this page, after the answer */}
+        <DownloadBar />
+
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebPage",
-              url: `${SITE_URL}/blog/${slug}`,
-              author: {
-                "@type": "Person",
-                name: AUTHOR.name,
-                jobTitle: AUTHOR.role,
-                url: `${SITE_URL}/about#team`,
-              },
-              reviewedBy: {
-                "@type": "Person",
-                name: REVIEWER.name,
-                jobTitle: REVIEWER.role,
-                url: `${SITE_URL}/about#team`,
-              },
-              lastReviewed: LAST_REVIEWED,
+              url,
+              inLanguage: hindi ? "hi-IN" : "en-IN",
+              isPartOf: { "@id": `${SITE_URL}/#website` },
+              primaryImageOfPage: `${SITE_URL}${BLOG_IMAGES[slug] || DEFAULT_IMAGE}`,
+              author: personSchema(AUTHOR),
+              reviewedBy: personSchema(REVIEWER),
+              lastReviewed: updated,
+              dateModified: updated,
             }),
           }}
         />
@@ -150,25 +142,25 @@ export default async function BlogPostPage({
                 "@type": "Article",
                 headline: blogTitle(slug),
                 description: BLOG_DESCRIPTIONS[slug],
-                url: `${SITE_URL}/blog/${slug}`,
-                mainEntityOfPage: `${SITE_URL}/blog/${slug}`,
-                image: `${SITE_URL}/teen-patti-master.webp`,
-                dateModified: LAST_REVIEWED,
-                inLanguage: HINDI_SLUGS.has(slug) ? "hi-IN" : "en-IN",
-                author: { "@type": "Person", name: AUTHOR.name, url: `${SITE_URL}/about#team` },
-                publisher: { "@type": "Organization", name: SITE_NAME, logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.png` } },
+                url,
+                mainEntityOfPage: url,
+                image: `${SITE_URL}${BLOG_IMAGES[slug] || DEFAULT_IMAGE}`,
+                dateModified: updated,
+                inLanguage: hindi ? "hi-IN" : "en-IN",
+                author: personSchema(AUTHOR),
+                publisher: publisherRef,
               }),
             }}
           />
         )}
-        <AuthorBox />
+        <AuthorBox reviewed={updated} />
 
-        {/* Hub links: back to the main Teen Patti Master page + guides from the same topic cluster */}
+        {/* Hub links: guides from the same topic cluster */}
         <nav aria-label="Related guides" className="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 sm:p-6 space-y-3">
-          <h2 className="text-lg font-bold text-white">More Teen Patti Master Guides: {cluster?.name}</h2>
+          <h2 className="text-lg font-bold text-white">More guides: {cluster?.name}</h2>
           <p className="text-sm text-slate-400">
             Start with the main{" "}
-            <Link href="/" className="text-amber-400 font-semibold hover:underline">Teen Patti Master APK download guide</Link>
+            <Link href="/" className="text-amber-400 font-semibold hover:underline">Teen Patti Master guide</Link>
             , then read:
           </p>
           <ul className="grid sm:grid-cols-2 gap-2 text-sm">
@@ -183,7 +175,7 @@ export default async function BlogPostPage({
           <Link href={`/blog#${cluster?.id ?? ""}`} className="inline-block text-sm text-amber-400 font-semibold hover:underline">
             See all {cluster?.name} guides →
           </Link>
-          {HINDI_SLUGS.has(slug) && (
+          {hindi && (
             <p className="text-sm">
               <Link href="/hi" hrefLang="hi-IN" className="text-amber-400 font-semibold hover:underline">
                 टीन पट्टी मास्टर की पूरी हिंदी गाइड →
@@ -191,7 +183,6 @@ export default async function BlogPostPage({
             </p>
           )}
         </nav>
-
       </div>
     </div>
   );

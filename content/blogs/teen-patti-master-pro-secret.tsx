@@ -1,402 +1,203 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import type { Metadata } from "next";
+import { AUTHOR, personSchema, publisherRef } from "@/app/siteTeam";
 
+const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-master-secrets";
+const TITLE = "Teen Patti Strategy: 9 Tips That Actually Help";
 
-// 1. SEO-Friendly Metadata for Google Fast Indexing
-export const metadata: Metadata = {
-  title: "Teen Patti Master Pro Secret: Real Winning Tips & Tricks",
-  description:
-    "Discover Teen Patti Master Pro secret tips, strategies, and bankroll tricks to boost your gameplay. Learn how to play smart and maximize your daily wins safely.",
-  keywords: [
-    "Teen Patti Master",
-    "Teen Patti Master Pro",
-    "Teen Patti Master Pro Secret",
-    "Teen Patti Master Winning Tricks",
-    "Teen Patti Master Real Cash",
-    "Teen Patti Master Strategy",
-    "Teen Patti Master Bonus",
-    "3 Patti Master Pro Game",
-    "Teen Patti Rules and Probability",
-  ],
-  other: {
-    name: "Teen Patti Master Pro Secret: Real Winning Tips & Tricks",
+const tips = [
+  {
+    title: "1. Know how rare each hand is",
+    text: "Of the 22,100 possible three-card hands, 74.4% are just a high card and only about 1 in 4 is a pair or better. A pair of 10s is already a better-than-average hand; an Ace-high often is not. Our probability guide has the full table.",
+    link: { href: "/blog/teen-patti-probability", label: "Teen Patti probability and odds" },
   },
-  alternates: {
-    canonical: "/blog/teen-patti-master-secrets",
+  {
+    title: "2. Use Blind play on purpose",
+    text: "A blind player bets half as much as a seen player, so playing blind for a round or two is a cheap way to see more of the pot. Switch to seen once the stake grows, so you aren't betting big without information.",
   },
-  openGraph: {
-    title: "Teen Patti Master Pro Secret: Real Winning Tips & Tricks",
-    description:
-      "Discover Teen Patti Master Pro secret tips, strategies, and bankroll tricks to boost your gameplay. Learn how to play smart and maximize your daily wins safely.",
-    url: "/blog/teen-patti-master-secrets",
-    siteName: "Teen Patti Master gaming app",
-    images: [
-      {
-        url: "/teen-patti-master-anroid.webp",
-        width: 800,
-        height: 800,
-        alt: "Teen Patti Master Pro Secret Guide",
-      },
-    ],
-    locale: "gu_IN",
-    type: "article",
+  {
+    title: "3. Pack weak hands early",
+    text: "Folding (Pack) costs nothing more than what you have already put in. Most money is lost by calling round after round with a low high-card hand and hoping.",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Teen Patti Master Pro Secret: Real Winning Tips & Tricks",
-    description:
-      "Discover Teen Patti Master Pro secret tips, strategies, and bankroll tricks to boost your gameplay.",
-    images: ["/teen-patti-master-anroid.webp"],
+  {
+    title: "4. Use the Side Show to save money",
+    text: "If you are seen and the previous player is seen too, you can ask to compare cards privately. The weaker hand must pack. It is a cheap way to drop out of a pot you are likely losing, or to knock out one opponent.",
   },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
+  {
+    title: "5. Watch how others bet",
+    text: "Players who suddenly raise after playing quietly, or who stay blind for a long time and then go big, are giving information. Note it, but remember one hand proves nothing.",
   },
-};
+  {
+    title: "6. Bluff rarely, and against few players",
+    text: "A bluff works best against one or two opponents who have shown weakness. Against a full table, someone usually has a real hand.",
+  },
+  {
+    title: "7. Learn the tie-breaking rules",
+    text: "A-2-3 is a sequence, and in most rules A-K-Q is the highest sequence. When hands are equal, the higher cards decide, then the rules of the table. Our sequence list explains each case.",
+    link: { href: "/blog/teen-patti-sequence-list", label: "Teen Patti sequence list" },
+  },
+  {
+    title: "8. Adjust for variations",
+    text: "In Muflis the lowest hand wins, and in Joker or AK47 games wild cards make big hands common, so a pair is worth much less. Re-learn hand values before playing a variation.",
+    link: { href: "/blog/teen-patti-variations", label: "Teen Patti variations" },
+  },
+  {
+    title: "9. Set a limit before you sit down",
+    text: "Decide how much and how long you'll play before the first hand, and stop when you reach either. No strategy beats a bad run, and chasing losses is the most expensive habit in the game.",
+    link: { href: "/blog/teen-patti-master-loss-recover", label: "loss control guide" },
+  },
+];
 
-// 2. Structured Data (Schema Markup) for Google Fast Indexing & Rich Snippets
-const schemaMarkup = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "headline": "Teen Patti Master Pro Secret: Real Winning Tips & Tricks",
-      "description":
-        "Discover Teen Patti Master Pro secret tips, strategies, and bankroll tricks to boost your gameplay. Learn how to play smart and maximize your daily wins safely.",
-      "image": "https://www.techtonis.com/teen-patti-master-anroid.webp",
-      "author": {
-        "@type": "Organization",
-        "name": "Techtonis"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Teen Patti Master APK",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.techtonis.com/icon.png"
-        }
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.techtonis.com/blog/teen-patti-master-secrets"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Teen Patti Master Pro ma sauthi moti bhul kai chhe?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Andhadhundh blind ramya karvu ane haari gaya pachhi gussama aavine revenge playing karvu sauthi moti bhul chhe. Pro players hamesha strict bankroll management vapre chhe."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Shu Pure Sequence karta Trail moto hoy chhe?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ha, Teen Patti card rankings ma Trail (Trio/Set) sauthi uchho ane powerful haath chhe, tyarbaad Pure Sequence aave chhe."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Pro players potana balance nu risk kevi rite manage kare chhe?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Pro players potana kul wallet balance na matra 2% thi 5% hissa thi j single round sharu kare chhe ane daily stop-loss nu kadak palan kare chhe."
-          }
-        }
-      ]
-    }
-  ]
-};
+const myths = [
+  ["Card predictor apps and \"hack\" tools", "They can't see other players' cards. They are scams built to steal money, logins or bank details."],
+  ["\"Hot\" tables or lucky times of day", "Each deal is independent. A table that paid out an hour ago is no more likely to pay out now."],
+  ["Always playing blind wins more", "Blind is cheaper per round, but playing every hand blind means betting without information."],
+];
+
+const faqs = [
+  {
+    q: "What is the best strategy in Teen Patti?",
+    a: "Fold weak hands early, play blind for a round or two when the stake is low, use the Side Show to leave pots you are losing, and set a loss limit before you start. Knowing that only about 1 in 4 hands is a pair or better helps you judge how strong your hand really is.",
+  },
+  {
+    q: "Is there a trick to always win at Teen Patti?",
+    a: "No. Cards are dealt at random and strategy only improves your decisions over many hands. Anyone selling a guaranteed trick or predictor tool is running a scam.",
+  },
+  {
+    q: "When should I play blind in Teen Patti?",
+    a: "Early in a hand, when the stake is low. A blind player pays half what a seen player pays, so it is a cheap way to stay in. Once the stake grows, look at your cards before betting more.",
+  },
+];
 
 export default function TeenPattiMasterProSecret() {
   return (
-    <>
-      {/* Schema Injection for Google Crawlers */}
+    <article className="max-w-4xl mx-auto py-6 text-slate-300 font-sans leading-relaxed space-y-10">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaMarkup) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify([
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              headline: TITLE,
+              url: PAGE_URL,
+              image: "https://www.techtonis.com/teen-patti-master-anroid.webp",
+              datePublished: "2026-10-05",
+              dateModified: "2026-11-28",
+              inLanguage: "en-IN",
+              author: personSchema(AUTHOR),
+              publisher: publisherRef,
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+            },
+          ]),
+        }}
       />
 
-      <article className="space-y-10 text-slate-300 leading-relaxed text-sm sm:text-base font-sans selection:bg-amber-400 selection:text-black">
-        
-        {/* Top Header Floating Quick Action Strip */}
+      <header className="space-y-5 border-b border-slate-800 pb-8">
+        <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">
+          Strategy guide
+        </span>
+        <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">{TITLE}</h1>
+        <div className="flex justify-center">
+          <Image
+            src="/teen-patti-master-anroid.webp"
+            alt="Teen Patti strategy tips: blind play, side show and hand odds"
+            width={512}
+            height={512}
+            sizes="(max-width: 560px) 100vw, 512px"
+            className="w-full max-w-[512px] h-auto rounded-2xl border border-slate-800 shadow-xl"
+            priority
+          />
+        </div>
+      </header>
 
-        {/* 1. Hero Header Box with Featured Image */}
-        <header className="bg-gradient-to-br from-[#161d26] via-[#0f141c] to-[#0a0d12] border border-slate-700/80 p-6 sm:p-10 rounded-3xl shadow-xl space-y-6">
-          
-          {/* Breadcrumb Navigation for SEO */}
-          <nav aria-label="Breadcrumb" className="text-xs text-amber-400/90 flex items-center gap-2">
-            <Link href="/" className="hover:text-amber-200 underline">
-              Home
-            </Link>
-            <span>/</span>
-            <Link href="/" className="hover:text-amber-200 underline">
-              Guides
-            </Link>
-            <span>/</span>
-            <span className="text-slate-400">Pro Secret</span>
-          </nav>
+      <section className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6 space-y-2">
+        <h2 className="text-xl font-bold text-amber-300">The short answer</h2>
+        <p>
+          There is no secret that guarantees wins in Teen Patti. What helps is knowing how rare each hand is (only about 1 in 4
+          hands is a pair or better), folding weak hands early, playing blind only while the stake is low, using the Side Show to
+          leave losing pots cheaply, and setting a loss limit before you start.
+        </p>
+      </section>
 
-          {/* Featured Image Container (Optimized for Google Image Search) */}
-          <div className="w-full max-w-xs sm:max-w-sm mx-auto aspect-square relative rounded-3xl overflow-hidden border border-slate-700 shadow-[0_0_35px_rgba(245,158,11,0.2)] bg-black">
-            <Image
-              src="/teen-patti-master-anroid.webp"
-              alt="Teen Patti Master Pro Secret Strategy and Winning Guide"
-              title="Teen Patti Master Pro Secret Card Ranking Strategy"
-              fill
-              unoptimized
-              priority
-              className="object-cover"
-            />
-          </div>
-
-          {/* Badges */}
-          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-1">
-            <span className="text-[11px] font-black uppercase tracking-widest text-amber-300 bg-amber-950/60 border border-amber-500/40 px-3.5 py-1 rounded-full inline-flex items-center gap-1.5">
-              <span>♠️</span> Pro Level Playbook
-            </span>
-            <span className="text-[11px] font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-3 py-1 rounded-full inline-flex items-center gap-1">
-              <span>🛡️</span> Verified Bankroll Rules
-            </span>
-          </div>
-
-          {/* H1 Heading */}
-          <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight font-serif tracking-tight text-center sm:text-left">
-            Teen Patti Master Pro Secret: સ્માર્ટ ગેમપ્લે, સાચી સ્ટ્રેટેજી અને જીતવાની સિક્રેટ ટિપ્સ
-          </h1>
-
-          <p className="text-slate-400 text-xs sm:text-sm text-center sm:text-left">
-            Updated: 2026 Edition • 15 min read • Advanced Gameplay Breakdown
-          </p>
-
-          {/* Quick Summary Box */}
-          <div className="bg-[#0b0e14]/90 border border-slate-700/60 p-4 sm:p-5 rounded-2xl">
-            <p className="text-slate-200 text-xs sm:text-sm leading-relaxed">
-              ✨ <strong>Quick Take:</strong> ઓનલાઇન કાર્ડ ગેમિંગની દુનિયામાં <strong className="text-amber-400">Teen Patti Master</strong> આજે સૌથી વધુ લોકપ્રિય અને ચર્ચિત નામ બની ગયું છે. લાખો ખેલાડીઓ દરરોજ મનોરંજન અને પોતાની કુશળતા ચકાસવા માટે આ પ્લેટફોર્મનો ઉપયોગ કરે છે. પરંતુ શું માત્ર નસીબના સહારે દર વખતે જીત મેળવી શકાય ખરી? બિલકુલ નહીં. કાર્ડ ગેમ્સમાં ગણતરી, માનસિક સંયમ અને યોગ્ય વ્યૂહરચના વગર લાંબો સમય ટકી રહેવું મુશ્કેલ છે. જો તમે <Link href="/blog/teen-patti-master-loss-recover" className="text-amber-400 underline font-semibold hover:text-amber-300">loss recover</Link> કરવા માંગતા હોવ કે પ્રો પ્લેયર બનવા માંગતા હોવ, તો આ આર્ટિકલ તમારા માટે એક કમ્પ્લીટ ટેકનિકલ બ્લુપ્રિન્ટ છે.
-            </p>
-          </div>
-        </header>
-
-
-        {/* 3. Section 2: Pro Secrets */}
-        <section className="bg-[#111720] p-6 sm:p-8 rounded-3xl border border-slate-700/70 shadow-lg space-y-5">
-          <h2 className="text-xl sm:text-2xl font-black text-amber-300 border-b border-slate-700/60 pb-3 flex items-center gap-2">
-            <span>🧠</span> Teen Patti Master Pro Secret: પ્રો પ્લેયર્સ કઈ રીતે રમે છે?
-          </h2>
-          <p>
-            સામાન્ય ખેલાડીઓ માત્ર પોતાના હાથમાં કયા કાર્ડ આવ્યા છે તેના પર જ ધ્યાન આપે છે, જ્યારે એક પ્રો પ્લેયર આખી ટેબલની સ્થિતિ, વિરોધી ખેલાડીઓનું વલણ અને રિસ્ક-ટુ-રિવોર્ડ રેશિયો જુએ છે. ચાલો જાણીએ તે ટોચના સિક્રેટ્સ:
-          </p>
-
-          <ul className="space-y-3 pt-1 text-xs sm:text-sm text-slate-300">
-            <li className="bg-[#0e131a] p-4 rounded-xl border border-slate-700/50">
-              <strong className="text-white text-sm block mb-1">સિક્રેટ ૧: અંધાધૂંધ બ્લાઇન્ડ (Blind) રમવાનું બંધ કરો</strong>
-              નવા ખેલાડીઓ ઘણીવાર ઉત્સાહમાં આવીને સતત બ્લાઇન્ડ રમતા રહે છે. જો ટેબલ પરના અન્ય ખેલાડીઓ ખૂબ સાવચેતીથી રમી રહ્યા હોય, ત્યારે શરૂઆતના ૧-૨ રાઉન્ડમાં બ્લાઇન્ડ રમીને તેમના પર માનસિક દબાણ લાવી શકાય. પરંતુ જો પોટ લિમિટ મોટી થઈ રહી હોય, તો સમયસર કાર્ડ જોઈ લેવા (Seen) ડહાપણભર્યું છે.
-            </li>
-            <li className="bg-[#0e131a] p-4 rounded-xl border border-slate-700/50">
-              <strong className="text-white text-sm block mb-1">સિક્રેટ ૨: બેંકરોલ મેનેજમેન્ટ (Bankroll Management)</strong>
-              આ સમગ્ર રમતનું સૌથી મોટું રહસ્ય છે. જો તમારી પાસે ૧,૦૦૦ રૂપિયાનું બેલેન્સ હોય, તો ક્યારેય પણ એક જ રાઉન્ડમાં ૨૦૦ કે ૫૦૦ રૂપિયાની બાજી ન લગાવો. તમારા કુલ ફંડના માત્ર ૨% થી ૫% હિસ્સાથી જ સિંગલ રાઉન્ડ શરૂ કરો. સળંગ ૨ કે ૩ રાઉન્ડ હારી જાવ તો ટેબલ બદલો અથવા થોડો વિરામ લો. ક્યારેય ગુસ્સામાં આવીને નુકસાન ભરપાઈ કરવા (Revenge Playing) મોટી શરત ન લગાવો.
-            </li>
-            <li className="bg-[#0e131a] p-4 rounded-xl border border-slate-700/50">
-              <strong className="text-white text-sm block mb-1">સિક્રેટ ૩: ટેબલ ઓબ્ઝર્વેશન (વિરોધીઓને વાંચવાની કળા)</strong>
-              ઓનલાઇન હોવા છતાં, ખેલાડીઓની પેટર્ન પકડી શકાય છે: કયો ખેલાડી હંમેશા નાના કાર્ડ પર તરત પેક (Pack) થઈ જાય છે? કોણ બ્લફ (Bluff - ખોટો ડોળ) કરી રહ્યું છે? કોણ માત્ર મોટા કાર્ડ (Trail / Pure Sequence) વખતે જ ચાલ વધારે છે? આ પેટર્નને ૨-૩ રાઉન્ડ શાંતિથી જોઈને ઓળખો અને પછી તે મુજબ તમારી ચાલ નક્કી કરો.
-            </li>
-          </ul>
-        </section>
-
-        {/* 4. Section 3: Card Rankings Table */}
-        <section className="bg-gradient-to-br from-[#141a23] to-[#0c1017] p-6 sm:p-8 rounded-3xl border border-slate-700/70 shadow-lg space-y-5">
-          <h2 className="text-xl sm:text-2xl font-black text-amber-300 border-b border-slate-700/60 pb-3 flex items-center gap-2">
-            <span>📊</span> કાર્ડ રેન્કિંગની સાચી ગણતરી અને સંભાવનાઓ
-          </h2>
-          <p>
-            ગેમમાં પ્રવેશતા પહેલા પત્તાની શક્તિ (Card Ranking) સ્પષ્ટ હોવી જરૂરી છે. ઘણા ખેલાડીઓ કલર અને સિક્વન્સ વચ્ચે ગૂંચવાઈને મોટી ભૂલ કરી બેસે છે.
-          </p>
-
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border border-slate-700 rounded-2xl overflow-hidden text-xs sm:text-sm">
-              <thead className="bg-[#192230] text-amber-300 font-bold uppercase tracking-wider">
-                <tr>
-                  <th className="p-3.5">ક્રમ</th>
-                  <th className="p-3.5">કાર્ડ કોમ્બિનેશન</th>
-                  <th className="p-3.5">વર્ણન</th>
-                  <th className="p-3.5">જીતવાની સંભાવના</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-800 bg-[#0d1219]">
-                <tr>
-                  <td className="p-3.5 font-bold text-amber-400">1</td>
-                  <td className="p-3.5 font-semibold text-white">Trail / Trio (સેટ)</td>
-                  <td className="p-3.5 text-slate-300">એક જ અંકના ત્રણ પત્તા (ઉદા. A-A-A, K-K-K)</td>
-                  <td className="p-3.5 text-emerald-400 font-bold">સૌથી ઊંચી</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-bold text-amber-400">2</td>
-                  <td className="p-3.5 font-semibold text-white">Pure Sequence</td>
-                  <td className="p-3.5 text-slate-300">એક જ રંગના ક્રમબદ્ધ પત્તા (ઉદા. A-2-3 અથવા J-Q-K)</td>
-                  <td className="p-3.5 text-emerald-400 font-bold">ખૂબ ઊંચી</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-bold text-amber-400">3</td>
-                  <td className="p-3.5 font-semibold text-white">Sequence (રન)</td>
-                  <td className="p-3.5 text-slate-300">અલગ-અલગ રંગના ક્રમબદ્ધ પત્તા</td>
-                  <td className="p-3.5 text-cyan-400">મધ્યમ-ઊંચી</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-bold text-amber-400">4</td>
-                  <td className="p-3.5 font-semibold text-white">Color (ફ્લશ)</td>
-                  <td className="p-3.5 text-slate-300">એક જ કલરના કોઈપણ ત્રણ પત્તા</td>
-                  <td className="p-3.5 text-amber-300">મધ્યમ</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-bold text-amber-400">5</td>
-                  <td className="p-3.5 font-semibold text-white">Pair (જોડી)</td>
-                  <td className="p-3.5 text-slate-300">કોઈપણ બે સરખા પત્તા (ઉદા. 8-8-K)</td>
-                  <td className="p-3.5 text-orange-400">સરેરાશ</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-bold text-amber-400">6</td>
-                  <td className="p-3.5 font-semibold text-white">High Card</td>
-                  <td className="p-3.5 text-slate-300">સામાન્ય મોટો પત્તો</td>
-                  <td className="p-3.5 text-rose-400">સૌથી ઓછી</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <div className="bg-[#0e131a] p-4 rounded-xl border border-amber-500/30">
-            <h4 className="text-amber-300 font-bold mb-1">💡 પ્રો ટિપ:</h4>
-            <p className="text-xs sm:text-sm text-slate-200">
-              જો તમારી પાસે માત્ર High Card અથવા નાની Pair હોય, તો બિનજરૂરી ચાલ ખેંચવા કરતાં વહેલા પેક થઈ જવું એ તમારો સૌથી મોટો નફો છે. પૈસા બચાવવા એ પણ જીતવા સમાન છે.
-            </p>
-          </div>
-        </section>
-
-        {/* 5. Section 4 & 5: Common Mistakes & Responsible Gaming */}
-        <section className="bg-[#111720] p-6 sm:p-8 rounded-3xl border border-slate-700/70 shadow-lg space-y-5">
-          <h2 className="text-xl sm:text-2xl font-black text-amber-300 border-b border-slate-700/60 pb-3 flex items-center gap-2">
-            <span>🛡️</span> સામાન્ય ભૂલો અને સલામત ગેમિંગ (Responsible Gaming)
-          </h2>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
-            <div className="bg-[#0e131a] p-4 rounded-xl border border-slate-700 space-y-2">
-              <h4 className="text-white font-bold text-sm">સામાન્ય ભૂલોથી બચો</h4>
-              <ul className="list-disc pl-4 space-y-1.5 text-xs text-slate-300">
-                <li><strong className="text-white">ઇમોશનલ ગેમિંગ:</strong> ઉત્સાહ કે હતાશામાં લીધેલા નિર્ણયો હંમેશા ખોટા પડે છે. મગજ શાંત હોય ત્યારે જ રમો.</li>
-                <li><strong className="text-white">નિયમો જાણ્યા વગર રમવું:</strong> સાદી ટીન પટ્ટી આવડતી હોય એટલે Muflis કે AK47 પણ એ જ રીતે રમાય એવું ન માનો.</li>
-                <li><strong className="text-white">અતિશય બ્લફિંગ:</strong> સતત ખોટી ચાલ ચાલવાથી સામેવાળા ખેલાડી સમજી જશે અને મોટા હાથ વખતે તમને પકડી લેશે.</li>
-              </ul>
-            </div>
-
-            <div className="bg-[#0e131a] p-4 rounded-xl border border-slate-700 space-y-2">
-              <h4 className="text-white font-bold text-sm">સલામત અને જવાબદાર ગેમિંગ</h4>
-              <ul className="list-disc pl-4 space-y-1.5 text-xs text-slate-300">
-                <li>કાર્ડ ગેમ્સ મનોરંજન માટે છે, તેને ક્યારેય આવકનો મુખ્ય સ્ત્રોત ન ગણવો જોઈએ.</li>
-                <li>તમારા માટે દૈનિક રમવાનો સમય અને બજેટ મર્યાદા (Daily Limit) નક્કી કરો.</li>
-                <li>ડિજિટલ સિક્યોરિટીનું ધ્યાન રાખો; ક્યારેય પાસવર્ડ કે OTP શેર ન કરો. સહાય માટે ફક્ત ઓફિશિયલ <Link href="/blog/teen-patti-master-customer-care" className="text-amber-400 underline">Customer Support</Link> નો સંપર્ક કરો.</li>
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        {/* 6. Recommended Guides (Internal Linking Hub) */}
-        <section className="bg-gradient-to-br from-[#161d26] to-[#0a0d12] p-6 sm:p-8 rounded-3xl border border-slate-700 shadow-lg space-y-4">
-          <h2 className="text-xl sm:text-2xl font-black text-amber-300 border-b border-slate-700/60 pb-3 flex items-center gap-2">
-            <span>📚</span> Recommended Teen Patti Master Guides
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-            <Link
-              href="/blog/teen-patti-master-online"
-              className="p-3.5 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
-            >
-              <h4 className="font-bold text-amber-300 text-xs sm:text-sm group-hover:text-amber-200">
-                🎯 Live Online Table Strategies &rarr;
-              </h4>
-              <p className="text-[11px] text-slate-400 mt-1">
-                Explore table positioning, micro-packet sync, and live room mechanics.
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">9 tips that make a real difference</h2>
+        <div className="space-y-3">
+          {tips.map((t) => (
+            <div key={t.title} className="bg-slate-900/70 border border-slate-800 rounded-xl p-4">
+              <h3 className="font-semibold text-white">{t.title}</h3>
+              <p className="mt-1 text-sm sm:text-base">
+                {t.text}
+                {t.link && (
+                  <>
+                    {" "}Read more: <Link href={t.link.href} className="text-amber-400 underline">{t.link.label}</Link>.
+                  </>
+                )}
               </p>
-            </Link>
+            </div>
+          ))}
+        </div>
+      </section>
 
-            <Link
-              href="/blog/teen-patti-master-51-bonus"
-              className="p-3.5 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
-            >
-              <h4 className="font-bold text-amber-300 text-xs sm:text-sm group-hover:text-amber-200">
-                🎁 ₹51 Free Bonus Registration &rarr;
-              </h4>
-              <p className="text-[11px] text-slate-400 mt-1">
-                Bind your mobile number and claim verified welcome practice chips.
-              </p>
-            </Link>
-          </div>
-        </section>
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">How strong is your hand?</h2>
+        <div className="overflow-x-auto">
+          <table className="w-full text-left text-sm border border-slate-800 rounded-xl overflow-hidden">
+            <thead className="bg-slate-800 text-amber-300 text-xs uppercase">
+              <tr><th className="p-3">Hand</th><th className="p-3">Chance of being dealt</th><th className="p-3">Roughly</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800 bg-slate-900/60">
+              <tr><td className="p-3 text-white">Trail (three of a kind)</td><td className="p-3">0.24%</td><td className="p-3">1 in 425</td></tr>
+              <tr><td className="p-3 text-white">Pure Sequence</td><td className="p-3">0.22%</td><td className="p-3">1 in 460</td></tr>
+              <tr><td className="p-3 text-white">Sequence</td><td className="p-3">3.26%</td><td className="p-3">1 in 31</td></tr>
+              <tr><td className="p-3 text-white">Colour</td><td className="p-3">4.96%</td><td className="p-3">1 in 20</td></tr>
+              <tr><td className="p-3 text-white">Pair</td><td className="p-3">16.94%</td><td className="p-3">1 in 6</td></tr>
+              <tr><td className="p-3 text-white">High card</td><td className="p-3">74.39%</td><td className="p-3">3 in 4</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-slate-400">Based on 22,100 possible three-card hands from a 52-card deck.</p>
+      </section>
 
-        {/* 7. Collapsible FAQs for Google Search Snippets */}
-        <section className="bg-[#111720] p-6 sm:p-8 rounded-3xl border border-slate-700/70 shadow-lg space-y-4">
-          <h2 className="text-xl sm:text-2xl font-black text-amber-300 border-b border-slate-700/60 pb-3 flex items-center gap-2">
-            <span>❓</span> વારંવાર પૂછાતા પ્રશ્નો (FAQs)
-          </h2>
-          <div className="space-y-3">
-            <details className="group bg-[#0e131a] border border-slate-700 rounded-2xl overflow-hidden transition-all duration-200">
-              <summary className="p-4 font-bold text-white flex justify-between items-center cursor-pointer hover:text-amber-300 transition list-none">
-                <span className="text-sm">પ્રશ્ન: Teen Patti Master Pro માં સૌથી મોટી ભૂલ કઈ ગણાય?</span>
-                <span className="text-xl text-amber-400 font-mono ml-2 group-open:rotate-45 transition-transform duration-200">+</span>
-              </summary>
-              <div className="p-4 pt-0 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800 mt-1">
-                અંધાધૂંધ બ્લાઇન્ડ રમ્યા કરવું અને હાર્યા પછી ગુસ્સામાં મોટો દાવ (Revenge Playing) લગાવવો એ સૌથી મોટી ભૂલ છે. હંમેશા બેંકરોલ લિમિટ સાથે રમો.
-              </div>
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Myths that cost players money</h2>
+        <div className="space-y-3">
+          {myths.map(([m, t]) => (
+            <div key={m} className="bg-slate-900/70 border border-slate-800 rounded-xl p-4">
+              <p className="font-semibold text-white">❌ {m}</p>
+              <p className="mt-1 text-sm sm:text-base">{t}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Frequently asked questions</h2>
+        <div className="space-y-3">
+          {faqs.map((f) => (
+            <details key={f.q} className="bg-slate-900/70 border border-slate-800 rounded-xl p-4">
+              <summary className="font-semibold text-white cursor-pointer">{f.q}</summary>
+              <p className="mt-2">{f.a}</p>
             </details>
+          ))}
+        </div>
+        <p>
+          New to the game? Start with the <Link href="/blog/teen-patti-master-game" className="text-amber-400 underline">rules</Link>, or read the
+          Hindi guide <Link href="/blog/teen-patti-kaise-jeete" className="text-amber-400 underline">Teen Patti kaise jeete</Link>.
+        </p>
+      </section>
 
-            <details className="group bg-[#0e131a] border border-slate-700 rounded-2xl overflow-hidden transition-all duration-200">
-              <summary className="p-4 font-bold text-white flex justify-between items-center cursor-pointer hover:text-amber-300 transition list-none">
-                <span className="text-sm">પ્રશ્ન: શું Pure Sequence કરતાં Trail મોટો હોય છે?</span>
-                <span className="text-xl text-amber-400 font-mono ml-2 group-open:rotate-45 transition-transform duration-200">+</span>
-              </summary>
-              <div className="p-4 pt-0 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800 mt-1">
-                હા, ટીન પટ્ટીમાં Trail (Trio અથવા ત્રણ એક સરખા પત્તા) એ સૌથી મોટું અને સર્વોચ્ચ કોમ્બિનેશન છે, ત્યારબાદ Pure Sequence આવે છે.
-              </div>
-            </details>
-
-            <details className="group bg-[#0e131a] border border-slate-700 rounded-2xl overflow-hidden transition-all duration-200">
-              <summary className="p-4 font-bold text-white flex justify-between items-center cursor-pointer hover:text-amber-300 transition list-none">
-                <span className="text-sm">પ્રશ્ન: પ્રો પ્લેયર્સ પોતાના બેલેન્સનું રિસ્ક કઈ રીતે મેનેજ કરે છે?</span>
-                <span className="text-xl text-amber-400 font-mono ml-2 group-open:rotate-45 transition-transform duration-200">+</span>
-              </summary>
-              <div className="p-4 pt-0 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800 mt-1">
-                પ્રો પ્લેયર્સ પોતાના કુલ વોલેટ બેલેન્સના માત્ર ૨% થી ૫% હિસ્સાથી જ સિંગલ રાઉન્ડ શરૂ કરે છે અને ડેઇલી સ્ટોપ-લોસનું કડક પાલન કરે છે.
-              </div>
-            </details>
-          </div>
-        </section>
-
-        {/* Footer Summary */}
-        <footer className="pt-4 border-t border-slate-800 text-xs text-slate-400 space-y-2">
-          <p>
-            Authenticate your gaming setup through our verified{" "}
-            <Link href="/" className="text-amber-400 font-bold hover:underline">
-              Teen Patti Master Home Portal
-            </Link>{" "}
-            and experience structured, safe online card action.
-          </p>
-          <p className="text-[11px] text-slate-500">
-            Disclaimer: Online card games involve financial risk and may be habit-forming. Play responsibly, enforce your stop-loss boundaries, and participate only if you are 18+ and reside in eligible jurisdictions.
-          </p>
-        </footer>
-
-      </article>
-    </>
+      <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
+        <p>
+          <strong className="text-white">18+ only.</strong> Online money games, their advertising and payments for them are banned
+          in India under the 2025 Online Gaming Act. Practise with free chips or at home with points.
+        </p>
+      </div>
+    </article>
   );
 }

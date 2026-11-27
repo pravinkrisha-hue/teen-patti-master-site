@@ -3,11 +3,11 @@ import Link from "next/link";
 import InfoPage from "../components/InfoPage";
 
 export const metadata: Metadata = {
-  title: "Responsible Gaming - Teen Patti Master APK",
+  title: "Responsible Gaming | Techtonis",
   description:
-    "Play card games safely: 18+ only, state restrictions in India, warning signs of problem gaming, practical limits and free helplines.",
+    "Play card games safely: 18+ only, what the 2025 Online Gaming Act means, warning signs of problem gaming, practical limits and free helplines.",
   alternates: { canonical: "/responsible-gaming" },
-  openGraph: { type: "website", url: "/responsible-gaming", title: "Responsible Gaming - Teen Patti Master APK" },
+  openGraph: { type: "website", url: "/responsible-gaming", title: "Responsible Gaming | Techtonis" },
 };
 
 export default function ResponsibleGamingPage() {

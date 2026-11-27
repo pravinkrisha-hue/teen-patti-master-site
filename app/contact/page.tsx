@@ -4,18 +4,18 @@ import InfoPage from "../components/InfoPage";
 import { CONTACT_EMAIL, SITE_NAME, SITE_URL } from "../siteTeam";
 
 export const metadata: Metadata = {
-  title: "Contact Us - Teen Patti Master APK",
+  title: "Contact Us | Techtonis",
   description:
-    "Contact the Teen Patti Master APK editorial team to report an error in a guide, ask a question or send a business enquiry.",
+    "Contact the Techtonis editorial team to report an error in a guide, ask a question or send a business enquiry.",
   alternates: { canonical: "/contact" },
-  openGraph: { type: "website", url: "/contact", title: "Contact Us - Teen Patti Master APK" },
+  openGraph: { type: "website", url: "/contact", title: "Contact Us | Techtonis" },
 };
 
 const schema = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
   url: `${SITE_URL}/contact`,
-  name: "Contact Teen Patti Master APK",
+  name: "Contact Techtonis",
   mainEntity: {
     "@type": "Organization",
     name: SITE_NAME,

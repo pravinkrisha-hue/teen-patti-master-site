@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import QuickAnswer from "@/app/components/QuickAnswer";
 
 const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-variations";
 
@@ -83,8 +84,8 @@ export default function TeenPattiVariations() {
               image: "https://www.techtonis.com/teen-patti-master-casino.webp",
               datePublished: "2026-10-24",
               dateModified: "2026-10-24",
-              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/about#team" },
-              publisher: { "@type": "Organization", name: "Teen Patti Master APK", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
+              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
+              publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
             },
             {
               "@context": "https://schema.org",
@@ -102,6 +103,8 @@ export default function TeenPattiVariations() {
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
           Teen Patti Variations Explained: Muflis, AK47, Joker &amp; More
         </h1>
+
+        <QuickAnswer slug="teen-patti-variations" />
         <p className="text-base sm:text-lg text-slate-400">
           Open the lobby of any Teen Patti app and you&apos;ll find tables with names like Muflis, AK47 and Joker. They use the same
           three cards and the same betting — Blind, Chaal, Side Show — but one twist in the rules changes which hands are strong.
@@ -211,8 +214,8 @@ export default function TeenPattiVariations() {
 
       <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
         <p>
-          <strong className="text-white">18+ only.</strong> Wild-card variations make big hands common and swings large. Real-money card games
-          carry a risk of losing money and are restricted in India and some states. Read our{" "}
+          <strong className="text-white">18+ only.</strong> Wild-card variations make big hands common and swings large. Online money games, their advertising and payments for them are banned in India under the 2025
+          Online Gaming Act, and playing for money carries a real risk of losing it. Read our{" "}
           <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
         </p>
       </div>
