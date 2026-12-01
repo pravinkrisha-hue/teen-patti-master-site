@@ -23,6 +23,8 @@ function latinOnly(text: string) {
 
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  // Only real guides get an image, so visitors cannot create images from text in the URL.
+  if (!Object.hasOwn(myArticles, slug)) return new Response("Not found", { status: 404 });
   const isHindi = HINDI_SLUGS.has(slug);
   const title = latinOnly(blogTitle(slug)) || "Teen Patti Master Guide";
   const cluster = BLOG_CLUSTERS.find((c) => c.slugs.includes(slug))?.name ?? "Teen Patti Master Guides";
