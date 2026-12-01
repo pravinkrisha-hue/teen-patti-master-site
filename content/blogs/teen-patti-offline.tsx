@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import QuickAnswer from "@/app/components/QuickAnswer";
+import { updatedMonth } from "./pageInfo";
 
 
 export const metadata: Metadata = {
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     description:
       "Play Teen Patti Master offline with zero internet or mobile data. Sharpen 3-card skills against smart AI practice bots before entering real multiplayer cash tables.",
     url: "/blog/teen-patti-master-offline",
-    siteName: "Techtonis",
+    siteName: "Teen Patti Master Gaming App",
     images: [
       {
         url: "/teen-patti-master-offline.webp",
@@ -150,13 +150,11 @@ export default function OfflineModeArticle() {
 
           {/* H1 Heading */}
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight font-serif tracking-tight text-center sm:text-left">
-            Can You Play Teen Patti Master Offline?
+            Teen Patti Master Offline: Play Game Without Internet Using Smart AI
           </h1>
 
-          <QuickAnswer slug="teen-patti-master-offline" />
-
           <p className="text-amber-200/70 text-xs sm:text-sm text-center sm:text-left">
-            Updated on September 23, 2026 • 10 min read • In-Depth Practice &amp; Strategy Tutorial
+            Updated {updatedMonth("teen-patti-master-offline")} • 4 min read • Practice &amp; Strategy Tutorial
           </p>
 
           <div className="bg-[#0b0602]/90 border border-amber-500/30 p-4 sm:p-5 rounded-2xl mt-4">
@@ -164,6 +162,8 @@ export default function OfflineModeArticle() {
               ✨ <strong>Quick Take:</strong> Low cellular network or zero data pack? <strong className="text-amber-400">Teen Patti Master</strong> offers a built-in offline training simulator that lets players practice card moves, calculate pot odds, and challenge intelligent AI bots without requiring an active internet connection.
             </p>
           </div>
+
+          <p className="text-sm text-center sm:text-left">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-offline-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti Master offline (हिंदी गाइड)</Link></p>
         </header>
 
         {/* Overview Section */}
@@ -176,7 +176,7 @@ export default function OfflineModeArticle() {
           </p>
           <p>
             Before risking real money on live cash tables, this mode allows you to master card rankings like Trail (Trio), Pure Sequence, Normal Run, Color (Flush), and Pairs. Once you build confidence, you can grab the{" "}
-            <Link href="/blog/teen-patti-master-51-bonus" className="text-amber-400 font-bold underline hover:text-amber-300">
+            <Link href="/blog/teen-patti-master-welcome-bonus" className="text-amber-400 font-bold underline hover:text-amber-300">
               Teen Patti Master ₹51 bonus claim guide
             </Link>{" "}
             and enter real multiplayer battles completely free of cost.
@@ -276,7 +276,7 @@ export default function OfflineModeArticle() {
                 <tr>
                   <td className="p-3.5 font-bold text-white">Opponents</td>
                   <td className="p-3.5 text-slate-300">Intelligent AI Bots</td>
-                  <td className="p-3.5 text-amber-400 font-semibold">Real Verified Indian Players</td>
+                  <td className="p-3.5 text-amber-400 font-semibold">Real Indian Players</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Wallet Currency</td>
@@ -286,7 +286,7 @@ export default function OfflineModeArticle() {
                 <tr>
                   <td className="p-3.5 font-bold text-white">Withdrawal Feature</td>
                   <td className="p-3.5 text-slate-400">Not Applicable</td>
-                  <td className="p-3.5 text-emerald-400 font-semibold">2-Minute IMPS/UPI Payouts</td>
+                  <td className="p-3.5 text-emerald-400 font-semibold">Payouts via UPI / IMPS</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Best Usage</td>
@@ -318,7 +318,7 @@ export default function OfflineModeArticle() {
             </Link>
 
             <Link
-              href="/blog/teen-patti-master-51-bonus"
+              href="/blog/teen-patti-master-welcome-bonus"
               className="p-4 rounded-2xl bg-[#120a04] border border-amber-900/40 hover:border-amber-500/60 transition group block"
             >
               <h3 className="font-bold text-amber-300 text-sm group-hover:text-amber-200 flex items-center gap-1.5">
@@ -328,13 +328,13 @@ export default function OfflineModeArticle() {
             </Link>
 
             <Link
-              href="/blog/teen-patti-master-real-cash-game"
+              href="/blog/is-teen-patti-master-legal"
               className="p-4 rounded-2xl bg-[#120a04] border border-amber-900/40 hover:border-amber-500/60 transition group block"
             >
               <h3 className="font-bold text-amber-300 text-sm group-hover:text-amber-200 flex items-center gap-1.5">
-                <span>💰</span> Real Cash Table Strategies &rarr;
+                <span>⚖️</span> Real Cash Rules in India &rarr;
               </h3>
-              <p className="text-xs text-slate-400 mt-1">Turn your offline training into real bankroll profit on live card tables.</p>
+              <p className="text-xs text-slate-400 mt-1">What India&apos;s 2025 Online Gaming Act means before you play for money.</p>
             </Link>
 
             <Link
@@ -361,7 +361,7 @@ export default function OfflineModeArticle() {
                 <span className="text-xl text-amber-400 font-mono ml-2 group-open:rotate-45 transition-transform duration-200">+</span>
               </summary>
               <div className="p-4 pt-0 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-amber-900/40 mt-1">
-                Yes, Teen Patti Master includes an offline practice mode with smart AI bots. You can train, test hand rankings, and learn betting patterns without any mobile data or Wi-Fi.
+                Yes, Teen Patti Master includes an offline practice mode with smart AI bots. You can train, test <Link href="/blog/teen-patti-sequence-list-english" className="underline font-semibold">hand rankings</Link>, and learn betting patterns without any mobile data or Wi-Fi.
               </div>
             </details>
 

@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { SITE_URL } from "../siteTeam";
+import { SITE_NAME, SITE_URL } from "../siteTeam";
 
 type Crumb = { name: string; href: string };
 
 // Visible breadcrumb + BreadcrumbList schema. The first crumb always links home
 // with the site name as the home crumb.
 export default function Breadcrumbs({ items, className = "" }: { items: Crumb[]; className?: string }) {
-  const trail: Crumb[] = [{ name: "Techtonis", href: "/" }, ...items];
+  const trail: Crumb[] = [{ name: SITE_NAME, href: "/" }, ...items];
 
   return (
     <nav aria-label="Breadcrumb" className={`text-sm ${className}`}>

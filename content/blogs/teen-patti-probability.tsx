@@ -67,6 +67,7 @@ export default function TeenPattiProbability() {
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
           Teen Patti Probability and Odds: How Often Every Hand Appears
         </h1>
+        <p className="text-sm mt-2">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-probability-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti probability हिंदी में पढ़ें</Link></p>
         <p className="text-base sm:text-lg text-slate-400">
           Why does a sequence beat a colour? How rare is a Trail really? And how often will you be dealt nothing at all? Teen Patti
           uses one 52-card deck and three cards per player, so every one of these questions has an exact answer. Here are the

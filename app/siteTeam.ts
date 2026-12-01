@@ -86,3 +86,8 @@ export const publisherRef = {
   name: SITE_NAME,
   logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.png` },
 };
+
+// The brand's official profiles (YouTube, Pinterest, Facebook, X, Instagram, Telegram...). Add each full URL here
+// once the profile exists; the homepage Organization schema lists them as "sameAs" so Google and AI engines connect
+// them to this site. Leave empty until real profiles exist.
+export const SOCIAL_PROFILES: string[] = [];

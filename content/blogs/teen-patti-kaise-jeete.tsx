@@ -183,7 +183,7 @@ export default function TeenPattiKaiseJeete() {
           खत्म होते ही रुक जाएं। जीत को किस्मत समझें, कमाई नहीं। हार का सिलसिला चल रहा हो तो ब्रेक लें। इस पर पूरी गाइड:{" "}
           <Link href="/blog/teen-patti-master-loss-recover" className="text-amber-400 underline">लॉस कंट्रोल गाइड</Link>। और गहरी
           रणनीति के लिए{" "}
-          <Link href="/blog/teen-patti-master-secrets" className="text-amber-400 underline">Teen Patti Master Pro Secrets</Link> पढ़ें।
+          <Link href="/blog/teen-patti-master-game#strategy" className="text-amber-400 underline">Teen Patti Master Strategy Guide</Link> पढ़ें।
         </p>
       </section>
 

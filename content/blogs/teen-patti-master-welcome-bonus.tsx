@@ -2,12 +2,12 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import QuickAnswer from "@/app/components/QuickAnswer";
+import { updatedMonth } from "./pageInfo";
 
 
 // 1. Google SEO & Ranking Metadata
 export const metadata: Metadata = {
-  title: "Teen Patti Master Welcome Bonus: Claim ₹51 to ₹1500 Signup Cash (2026)",
+  title: "Teen Patti Master Welcome Bonus: ₹51 Claim Steps & Terms",
   description:
     "Master handbook on how to claim the authentic Teen Patti Master welcome bonus. Discover mobile number binding, turnover wagering math, VIP recharge rewards and UPI withdrawal rules.",
   keywords: [
@@ -22,19 +22,54 @@ export const metadata: Metadata = {
     canonical: "/blog/teen-patti-master-welcome-bonus",
   },
   openGraph: {
-    title: "Teen Patti Master Welcome Bonus: Claim ₹51 to ₹1500 Signup Cash (2026)",
+    title: "Teen Patti Master Welcome Bonus: ₹51 Claim Steps & Terms",
     description:
-      "Unlock up to ₹1500 sign-up cash with the Teen Patti Master welcome bonus. Step-by-step OTP registration, rollover tactics, and bank payout strategies.",
+      "How to claim the Teen Patti Master ₹51 welcome bonus: bind your mobile number, verify the OTP, and understand the wagering terms.",
     url: "/blog/teen-patti-master-welcome-bonus",
-    siteName: "Techtonis",
+    siteName: "Teen Patti Fan",
     locale: "en_IN",
     type: "article",
   },
 };
 
+// Visible FAQ text, reused for the FAQPage schema
+const PAGE_FAQS: { q: string; a: string }[] = [
+  {
+    "q": "Is it possible to get the ₹51 bonus without linking a mobile number?",
+    "a": "No. Guest accounts receive only a temporary ₹10 to ₹15 test balance. You must verify an active 10-digit mobile number via SMS OTP to unlock the full ₹51 bonus and secure your wallet."
+  },
+  {
+    "q": "What should I do if the SMS OTP does not arrive?",
+    "a": "Verify your cellular connection and ensure your number is not blocking promotional messages. If the code does not arrive within 60 seconds, toggle airplane mode on and off, then tap \"Resend OTP\"."
+  },
+  {
+    "q": "Do I need to submit ID cards to claim the welcome bonus?",
+    "a": "Identity documents are not required simply to register and receive the welcome bonus. Standard small cashouts process directly through UPI without paperwork. ID verification is requested only for exceptionally large transactions under financial compliance rules."
+  },
+  {
+    "q": "What is the quickest way to turn the bonus into withdrawable cash?",
+    "a": "Play low-variance games like Dragon vs Tiger or micro-boot Classic 3 Patti tables. Keep your bet sizes between 2% and 5% of your total balance to manage variance while steadily meeting turnover requirements."
+  },
+  {
+    "q": "Can I transfer the ₹51 bonus straight to my bank account?",
+    "a": "The ₹51 bonus is play credit for the tables. Use it to play matches, and once the app's wagering requirement is met, your winnings move to your withdrawable balance and can be sent to UPI or your bank."
+  }
+];
+
 export default function TeenPattiMasterWelcomeBonus() {
   return (
     <div className="min-h-screen bg-[#fdfaf3] text-[#2c332d] font-sans antialiased selection:bg-[#c99738] selection:text-white">
+      {/* FAQPage schema: same questions and answers as the visible FAQ section below */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: PAGE_FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          }),
+        }}
+      />
       
       {/* 1. Deep Forest Green Header & Hero Section */}
       <section className="bg-[#0b2416] text-[#e8f0eb] pt-10 pb-16 px-4 sm:px-8 md:px-16 border-b border-[#143a25]">
@@ -56,21 +91,19 @@ export default function TeenPattiMasterWelcomeBonus() {
 
           {/* Hero Main Heading */}
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-serif font-extrabold text-[#fdfaf3] tracking-tight leading-tight">
-            Teen Patti Master Welcome Bonus: Terms and Wagering
+            Teen Patti Master <span className="italic font-normal text-[#e4a834]">Welcome Bonus</span> &amp; ₹51 Sign-Up Bonus Guide
           </h1>
 
-          <QuickAnswer slug="teen-patti-master-welcome-bonus" />
-
           <p className="text-sm sm:text-lg text-[#b8d4c2] max-w-3xl leading-relaxed font-light">
-            How sign-up and deposit bonuses work, what wagering requirements mean, why bonus credit can&apos;t be withdrawn straight away, and the terms to read before you deposit.
+            Claim the ₹51 sign-up bonus, understand the wagering terms, bind your mobile number securely and learn how <Link href="/blog/teen-patti-master-withdrawal" className="underline font-semibold">withdrawals</Link> work. Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-bonus-hindi" hrefLang="hi-IN" className="underline font-semibold">₹51 bonus kaise le</Link>.
           </p>
 
           {/* Meta Badges Row */}
           <div className="flex flex-wrap items-center gap-y-2 gap-x-6 pt-4 text-xs sm:text-sm text-[#90b69e] border-t border-[#1a442c]">
             <div><strong className="text-[#e4a834]">Topic:</strong> Bonus &amp; Promotions</div>
             <div><strong className="text-[#e4a834]">Level:</strong> All Players</div>
-            <div><strong className="text-[#e4a834]">Updated:</strong> November 2026</div>
-            <div><strong className="text-[#e4a834]">Read:</strong> 18 min</div>
+            <div><strong className="text-[#e4a834]">Updated:</strong> {updatedMonth("teen-patti-master-welcome-bonus")}</div>
+            <div><strong className="text-[#e4a834]">Read:</strong> 9 min</div>
           </div>
 
         </div>
@@ -99,7 +132,7 @@ export default function TeenPattiMasterWelcomeBonus() {
                 <p className="font-bold text-[#1a2e21]">
                   Rohan Mehta <span className="font-normal text-slate-500">• Lead Gaming Editor</span>
                 </p>
-                <p>Updated October 2026 • Verified Player Knowledge Base</p>
+                <p>Updated {updatedMonth("teen-patti-master-welcome-bonus")} • Player Knowledge Base</p>
               </div>
             </div>
 
@@ -121,11 +154,11 @@ export default function TeenPattiMasterWelcomeBonus() {
                 The Teen Patti Master welcome bonus is a formal promotional benefit that newly registered users receive upon downloading the genuine app package and linking an Indian mobile number.
               </p>
               <p>
-                Instead of social gaming apps that offer useless virtual tokens, <Link href="/blog/teen-patti-master-real-cash-game" className="text-[#0b2416] font-bold underline decoration-[#c99738] hover:text-[#c99738]">Teen Patti Master real cash tables</Link> connect you directly to verified multiplayer lobbies. To maintain balance, the welcome bonus is split into three practical levels:
+                Unlike social apps that only offer virtual tokens, Teen Patti Master runs live multiplayer cash tables (see the <Link href="/blog/is-teen-patti-master-legal" className="text-[#0b2416] font-bold underline decoration-[#c99738] hover:text-[#c99738]">real cash rules in India</Link> before you play). The welcome bonus is split into three practical levels:
               </p>
               <ul className="list-disc pl-5 space-y-2 text-sm sm:text-base">
                 <li><strong>Instant No Deposit Welcome Cash (₹51 Bonus):</strong> Instant bankroll credit when you link your active 10-digit mobile number with SMS OTP verification. No advance deposit required.</li>
-                <li><strong>First Recharge Matching Booster:</strong> A 100% to 150% match on your first wallet recharge from ₹100 to ₹1,500 doubles your starting capital.</li>
+                <li><strong>First Recharge Offers:</strong> When an offer is running, extra chips are added to your first top-up; the Add Cash screen shows the current terms.</li>
                 <li><strong>VIP Daily Sign-In &amp; Spin Drops:</strong> A 7-day login streak that rewards consecutive daily check-ins with bonus chips, free spins, and VIP progression points.</li>
               </ul>
               <p>
@@ -136,17 +169,17 @@ export default function TeenPattiMasterWelcomeBonus() {
             {/* Section 2 */}
             <section id="section-2" className="space-y-4 pt-4">
               <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#0b2416] border-b border-[#e5decb] pb-2">
-                Technical Breakdown: Claiming the ₹51 Registration Bonus
+                How to Claim the Teen Patti Master ₹51 Bonus (Step by Step)
               </h2>
               <p>
-                Many players download the application but do not receive their free signup reward because they stay logged in as anonymous guest users. Follow these verified technical steps to ensure your balance updates immediately:
+                Many players download the app but miss their sign-up reward because they stay logged in as guest users. Follow these simple steps so your ₹51 bonus is added to your balance:
               </p>
               
               <div className="space-y-4 bg-[#f4eee0] p-6 rounded-2xl border border-[#e1d5be]">
                 <div>
                   <h4 className="font-bold text-[#0b2416]">Step 1: Download the Authentic App Build</h4>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
-                    Scan any APK file with Play Protect or VirusTotal before installing it. Check our complete <Link href="/" className="text-[#0b2416] font-bold underline hover:text-[#c99738]">Teen Patti Master APK Download Guide</Link> to avoid modified third-party files that strip bonus tracking cookies.
+                    Always download the clean APK package from trusted sources. Check our complete <Link href="/" className="text-[#0b2416] font-bold underline hover:text-[#c99738]">Teen Patti Master APK Download Guide</Link> to avoid modified third-party files that strip bonus tracking cookies.
                   </p>
                 </div>
                 <div>
@@ -170,7 +203,7 @@ export default function TeenPattiMasterWelcomeBonus() {
                 <div>
                   <h4 className="font-bold text-[#0b2416]">Step 5: Real-Time Balance Confirmation</h4>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
-                    Once verified, the server refreshes your profile status. Your wallet automatically upgrades to reflect the complete <Link href="/blog/teen-patti-master-51-bonus" className="text-[#0b2416] font-bold underline hover:text-[#c99738]">₹51 welcome bonus credit</Link>.
+                    Once verified, the server refreshes your profile status. Your wallet updates to show the complete ₹51 welcome bonus credit.
                   </p>
                 </div>
               </div>
@@ -210,62 +243,16 @@ export default function TeenPattiMasterWelcomeBonus() {
             {/* Section 4 */}
             <section id="section-4" className="space-y-4 pt-4">
               <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#0b2416] border-b border-[#e5decb] pb-2">
-                The First Deposit Match Pack
+                First Recharge Offers
               </h2>
               <p>
-                For players looking to step up from micro-stakes tables, the First Recharge Pack provides substantial value:
+                From time to time the app adds extra chips to a player&apos;s first recharge. Offers change often, so open the{" "}
+                <strong>Add Cash</strong> screen to see the current offer and its wagering terms before you top up.
               </p>
-
-              <div className="overflow-x-auto">
-                <table className="w-full text-left border border-[#dfd5bf] rounded-xl overflow-hidden text-xs sm:text-sm">
-                  <thead className="bg-[#0b2416] text-[#e4a834] uppercase font-bold text-[11px] tracking-wider">
-                    <tr>
-                      <th className="p-3">Deposit Tier</th>
-                      <th className="p-3">Cash Added</th>
-                      <th className="p-3">Match Bonus</th>
-                      <th className="p-3">Total Wallet</th>
-                      <th className="p-3">Recommendation</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-[#dfd5bf] bg-white text-[#2c332d]">
-                    <tr>
-                      <td className="p-3 font-bold">Starter Tier</td>
-                      <td className="p-3">₹100</td>
-                      <td className="p-3 text-emerald-700 font-semibold">+₹50 (50%)</td>
-                      <td className="p-3 font-bold">₹150</td>
-                      <td className="p-3 text-slate-500">Casual, low-risk testing</td>
-                    </tr>
-                    <tr>
-                      <td className="p-3 font-bold">Standard Tier</td>
-                      <td className="p-3">₹300</td>
-                      <td className="p-3 text-emerald-700 font-semibold">+₹200 (66%)</td>
-                      <td className="p-3 font-bold">₹500</td>
-                      <td className="p-3 text-slate-500">Standard 3 Patti tables</td>
-                    </tr>
-                    <tr>
-                      <td className="p-3 font-bold">Popular Tier</td>
-                      <td className="p-3">₹500</td>
-                      <td className="p-3 text-emerald-700 font-semibold">+₹500 (100%)</td>
-                      <td className="p-3 font-bold">₹1,000</td>
-                      <td className="p-3 text-amber-700 font-bold">Most cost-effective</td>
-                    </tr>
-                    <tr>
-                      <td className="p-3 font-bold">Master Tier</td>
-                      <td className="p-3">₹1,000</td>
-                      <td className="p-3 text-emerald-700 font-semibold">+₹1,200 (120%)</td>
-                      <td className="p-3 font-bold">₹2,200</td>
-                      <td className="p-3 text-emerald-700 font-bold">Recommended for card play</td>
-                    </tr>
-                    <tr>
-                      <td className="p-3 font-bold">High Roller</td>
-                      <td className="p-3">₹3,000</td>
-                      <td className="p-3 text-emerald-700 font-semibold">+₹4,500 (150%)</td>
-                      <td className="p-3 font-bold">₹7,500</td>
-                      <td className="p-3 text-amber-600 font-bold">Unlocks instant VIP 3 tier</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
+              <p>
+                You never need to recharge to enjoy Teen Patti Master: the ₹51 sign-up bonus, daily check-in rewards and free
+                practice tables are all there from day one.
+              </p>
             </section>
 
             {/* Section 5 */}
@@ -274,7 +261,7 @@ export default function TeenPattiMasterWelcomeBonus() {
                 Best Games to Meet Wagering Requirements Safely
               </h2>
               <p>
-                High-volatility arcade games can burn through a small starting bonus in minutes, while balanced card lobbies let you build up betting volume steadily. Learn more strategic tips in our <Link href="/blog/teen-patti-master-secrets" className="text-[#0b2416] font-bold underline hover:text-[#c99738]">Teen Patti Master Pro Secret Guide</Link>.
+                High-volatility arcade games can burn through a small starting bonus in minutes, while balanced card lobbies let you build up betting volume steadily. Learn more strategic tips in our <Link href="/blog/teen-patti-master-game#strategy" className="text-[#0b2416] font-bold underline hover:text-[#c99738]">Teen Patti Master strategy guide</Link>.
               </p>
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -293,7 +280,7 @@ export default function TeenPattiMasterWelcomeBonus() {
                 <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf] shadow-sm">
                   <h4 className="font-bold text-[#0b2416]">3. Classic 3 Patti Micro Tables</h4>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
-                    Stick strictly to ₹0.10 to ₹0.50 boot stakes. Fold weak holdings quickly and back strong combinations (pairs, sequences) only. Check our <Link href="/blog/teen-patti-master-faq" className="text-[#0b2416] font-bold underline hover:text-[#c99738]">Teen Patti Master FAQ Guide</Link> for hand rankings.
+                    Stick strictly to ₹0.10 to ₹0.50 boot stakes. Fold weak holdings quickly and back strong combinations (pairs, sequences) only. Check our <Link href="/" className="text-[#0b2416] font-bold underline hover:text-[#c99738]">Teen Patti Master hand rankings table</Link> for hand rankings.
                   </p>
                 </div>
                 <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf] shadow-sm">
@@ -358,6 +345,12 @@ export default function TeenPattiMasterWelcomeBonus() {
                     Play low-variance games like Dragon vs Tiger or micro-boot Classic 3 Patti tables. Keep your bet sizes between 2% and 5% of your total balance to manage variance while steadily meeting turnover requirements.
                   </p>
                 </div>
+                <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf]">
+                  <h4 className="font-bold text-[#0b2416]">Q5: Can I transfer the ₹51 bonus straight to my bank account?</h4>
+                  <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
+                    The ₹51 bonus is play credit for the tables. Use it to play matches, and once the app&apos;s wagering requirement is met, your winnings move to your withdrawable balance and can be sent to UPI or your bank.
+                  </p>
+                </div>
               </div>
             </section>
 
@@ -403,7 +396,7 @@ export default function TeenPattiMasterWelcomeBonus() {
                 <a href="#section-1" className="block text-[#b8d4c2] hover:text-[#e4a834] transition py-1 border-b border-[#143d25]">Welcome Bonus Overview</a>
                 <a href="#section-2" className="block text-[#b8d4c2] hover:text-[#e4a834] transition py-1 border-b border-[#143d25]">Claiming ₹51 Step-by-Step</a>
                 <a href="#section-3" className="block text-[#b8d4c2] hover:text-[#e4a834] transition py-1 border-b border-[#143d25]">Turnover Math Explained</a>
-                <a href="#section-4" className="block text-[#b8d4c2] hover:text-[#e4a834] transition py-1 border-b border-[#143d25]">First Deposit Booster Pack</a>
+                <a href="#section-4" className="block text-[#b8d4c2] hover:text-[#e4a834] transition py-1 border-b border-[#143d25]">First Recharge Offers</a>
                 <a href="#section-5" className="block text-[#b8d4c2] hover:text-[#e4a834] transition py-1 border-b border-[#143d25]">Best Games for Rollover</a>
                 <a href="#section-6" className="block text-[#b8d4c2] hover:text-[#e4a834] transition py-1 border-b border-[#143d25]">Critical Account Mistakes</a>
                 <a href="#section-9" className="block text-[#b8d4c2] hover:text-[#e4a834] transition py-1 border-b border-[#143d25]">Frequently Asked Questions</a>
@@ -442,7 +435,7 @@ export default function TeenPattiMasterWelcomeBonus() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
             
             <Link 
-              href="/blog/teen-patti-master-faq"
+              href="/#faq"
               className="p-5 rounded-2xl bg-white border border-[#dfd5bf] hover:border-[#c99738] shadow-sm hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">RULES &amp; FAQ</span>
@@ -452,12 +445,12 @@ export default function TeenPattiMasterWelcomeBonus() {
             </Link>
 
             <Link 
-              href="/blog/teen-patti-master-secrets"
+              href="/blog/teen-patti-master-game#strategy"
               className="p-5 rounded-2xl bg-white border border-[#dfd5bf] hover:border-[#c99738] shadow-sm hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">STRATEGY</span>
               <h4 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
-                Teen Patti Master Pro Secrets
+                Teen Patti Master Strategy Guide
               </h4>
             </Link>
 
@@ -482,12 +475,12 @@ export default function TeenPattiMasterWelcomeBonus() {
             </Link>
 
             <Link 
-              href="/blog/teen-patti-master-real-cash-game"
+              href="/blog/is-teen-patti-master-legal"
               className="p-5 rounded-2xl bg-white border border-[#dfd5bf] hover:border-[#c99738] shadow-sm hover:shadow-md transition group block"
             >
-              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">EARNINGS</span>
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">LEGAL</span>
               <h4 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
-                Teen Patti Master Real Cash Manual
+                Is Teen Patti Master Legal in India?
               </h4>
             </Link>
 

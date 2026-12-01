@@ -10,29 +10,46 @@ const legacyBlogRedirects: Record<string, string> = {
   "teen-patti-gold-rules": "/games/teen-patti-gold",
   "teen-patti-gold-withdraw": "/games/teen-patti-gold",
   "teen-patti-master-2026-edition": "/blog/teen-patti-master-old-vs-new",
+  "teen-patti-master-2027": "/blog/teen-patti-master-update-kaise-kare",
   "teen-patti-master-2027-roadmap": "/blog/teen-patti-master-update-kaise-kare",
   "teen-patti-master-app-download": "/",
   "teen-patti-master-2026": "/blog/teen-patti-master-old-vs-new",
   "teen-patti-master-app-download-free": "/",
-  "teen-patti-master-faq-vs-real-game": "/blog/teen-patti-master-faq",
-  "teen-patti-master-casino-game": "/blog/teen-patti-master-casino",
-  "teen-patti-master-online-tabal": "/blog/teen-patti-master-online",
-  "teen-patti-master-pro-secret": "/blog/teen-patti-master-secrets",
-  "teen-patti-master-real-cash": "/blog/teen-patti-master-real-cash-game",
+  "teen-patti-master-faq-vs-real-game": "/",
+  "teen-patti-master-casino-game": "/",
+  "teen-patti-master-online-tabal": "/blog/teen-patti-master-game",
+  "teen-patti-master-pro-secret": "/blog/teen-patti-master-game",
+  "teen-patti-master-real-cash": "/blog/is-teen-patti-master-legal",
   "teen-patti-master-rules": "/blog/teen-patti-master-game",
   "teen-patti-master-withdraw": "/blog/teen-patti-master-withdrawal",
   "teen-patti-offline": "/blog/teen-patti-master-offline",
-  "teen-patti-pro": "/blog/teen-patti-master-secrets",
-  "teen-patti-se-paise-kaise-kamaye": "/blog/teen-patti-master-real-cash-game",
+  "teen-patti-pro": "/blog/teen-patti-master-game",
+  "teen-patti-se-paise-kaise-kamaye": "/blog/is-teen-patti-master-legal",
   "teen-patti-vungo": "/blog/teen-patti-master-vungo",
   "teen-patti-vungo-download-safe-bonus": "/blog/teen-patti-master-vungo",
   "yono-game-guide": "/games/yono-games",
-  // Merged pages (Nov 2026 audit): one page per search intent
-  "teen-patti-android-game": "/blog/teen-patti-master-download-guide",
-  "teen-patti-master-new-version": "/blog/teen-patti-master-old-vs-new",
-  "teen-patti-gold-old-version": "/blog/teen-patti-gold-new-vs-old",
-  "teen-patti-gold-new-version": "/blog/teen-patti-gold-new-vs-old",
-  "teen-patti-master-2027": "/blog/teen-patti-master-update-kaise-kare",
+};
+
+// Pages merged into stronger pages (SEO consolidation, Nov 2026)
+const mergedPageRedirects: Record<string, string> = {
+  "/blog/teen-patti-master-faq": "/",
+  "/blog/teen-patti-master-explained": "/",
+  "/blog/teen-patti-master-secrets": "/blog/teen-patti-master-game",
+  "/blog/teen-patti-master-online": "/blog/teen-patti-master-game",
+  "/blog/teen-patti-master-king": "/blog/teen-patti-master-game",
+  "/blog/teen-patti-gold-old-version": "/blog/teen-patti-gold-new-vs-old",
+  "/blog/teen-patti-gold-new-version": "/blog/teen-patti-gold-new-vs-old",
+  "/games/teen-patti-old-version": "/blog/teen-patti-master-old-vs-new",
+  // Old tech-blog pages that have a matching page here
+  "/about-us": "/about",
+  "/about-techtonis": "/about",
+  "/about-us/contact-us": "/contact",
+  "/blog/teen-patti-master-new-version": "/blog/teen-patti-master-old-vs-new",
+  "/blog/teen-patti-android-game": "/blog/teen-patti-master-download-guide",
+  "/blog/teen-patti-master-yono-game-apk": "/blog/teen-patti-master-vs-yono-game",
+  "/blog/teen-patti-master-51-bonus": "/blog/teen-patti-master-welcome-bonus",
+  "/blog/teen-patti-master-casino": "/",
+  "/blog/teen-patti-master-real-cash-game": "/blog/is-teen-patti-master-legal",
 };
 
 const nextConfig: NextConfig = {
@@ -54,6 +71,11 @@ const nextConfig: NextConfig = {
         destination: "https://www.techtonis.com/:path",
         permanent: true,
       },
+      ...Object.entries(mergedPageRedirects).map(([source, destination]) => ({
+        source,
+        destination,
+        permanent: true,
+      })),
       ...Object.entries(legacyBlogRedirects).map(([slug, destination]) => ({
         source: `/blog/${slug}`,
         destination,
@@ -64,13 +86,31 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
-        source: "/:path*",
+        // Every page except /embed/ refuses to be framed by other sites.
+        source: "/:path((?!embed/).*)",
         headers: [
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
         ],
+      },
+      {
+        // Embeddable widgets (e.g. the hand rankings chart) may be shown in an iframe on any site.
+        source: "/embed/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Content-Security-Policy", value: "frame-ancestors *" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+        ],
+      },
+      {
+        // Test copies on *.vercel.app must not be indexed as duplicates of techtonis.com.
+        // Only matches vercel.app hosts, so www.techtonis.com is unaffected.
+        source: "/:path*",
+        has: [{ type: "host", value: "(?<sub>.*)\\.vercel\\.app" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
       },
     ];
   },

@@ -66,6 +66,7 @@ export default function TeenPattiHistory() {
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
           History of Teen Patti: From Three Card Brag to Diwali Tables and Apps
         </h1>
+        <p className="text-sm mt-2">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-history-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti का इतिहास हिंदी में</Link></p>
         <p className="text-base sm:text-lg text-slate-400">
           Ask anyone in India where Teen Patti comes from and you&apos;ll probably hear &quot;it&apos;s always been played at
           Diwali&quot;. That&apos;s true as far as living memory goes — but the game&apos;s roots go back centuries and halfway round

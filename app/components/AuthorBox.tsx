@@ -1,12 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { AUTHOR, REVIEWER, LAST_REVIEWED } from "../siteTeam";
+import { updatedDay } from "@/content/blogs/pageInfo";
 
-const formatDate = (iso: string) =>
-  new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
-
-// `reviewed` is the date this page's content last changed; pages without one use the site-wide date.
+// `reviewed` is the page's own last-change date (YYYY-MM-DD); falls back to the site-wide date.
 export default function AuthorBox({ reviewed = LAST_REVIEWED }: { reviewed?: string }) {
+  const reviewedDate = updatedDay(reviewed);
   return (
     <section
       aria-label="Author and reviewer"
@@ -36,7 +35,7 @@ export default function AuthorBox({ reviewed = LAST_REVIEWED }: { reviewed?: str
             <Link href={`/authors/${REVIEWER.slug}`} className="hover:text-emerald-300 transition">{REVIEWER.name}</Link>
           </p>
           <p className="text-xs text-emerald-300">
-            {REVIEWER.role} · Last updated <time dateTime={reviewed}>{formatDate(reviewed)}</time>
+            {REVIEWER.role} · Last reviewed <time dateTime={reviewed}>{reviewedDate}</time>
           </p>
           <p className="text-xs text-slate-400 leading-relaxed">{REVIEWER.bio}</p>
         </div>

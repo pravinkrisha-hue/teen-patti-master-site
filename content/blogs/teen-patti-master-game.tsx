@@ -1,7 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import QuickAnswer from "@/app/components/QuickAnswer";
 
 export const metadata: Metadata = {
   title: "Teen Patti Master Game – Full Review, Features, Gameplay Guide & Tips",
@@ -26,26 +25,71 @@ export const metadata: Metadata = {
   },
 };
 
+// Visible FAQ text, reused for the FAQPage schema
+const PAGE_FAQS: { q: string; a: string }[] = [
+  {
+    "q": "Is the Teen Patti Master game free?",
+    "a": "Yes, free guest access and regular daily rewards are available."
+  },
+  {
+    "q": "How do I download the latest version?",
+    "a": "Click the Download button at the top of this guide to visit the download portal directly."
+  },
+  {
+    "q": "How do I play Teen Patti Master online with other players?",
+    "a": "Open the lobby, choose Classic or a variation, and pick a boot value that suits your balance. You are seated at a live table with real players. To play with friends, create a Private Table and share its code."
+  },
+  {
+    "q": "What is Teen Patti Master King?",
+    "a": "It is the name players use for the high-stakes and VIP tables in Teen Patti Master, where experienced players compete with higher boot amounts. The strategy section above covers the habits that work there."
+  },
+  {
+    "q": "How does a side show work?",
+    "a": "A seen player can ask the seen player just before them for a side show. If they accept, the two compare cards privately; the weaker hand folds and the stronger hand stays in the round."
+  },
+  {
+    "q": "What happens when the pot limit is reached?",
+    "a": "Every table has a maximum pot set by its boot value. When the bets reach that limit, betting stops and all remaining players show their cards. The strongest hand wins the whole pot."
+  }
+];
+
 export default function TeenPattiMasterGameArticle() {
 
   return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6 py-10 text-slate-300 font-sans leading-relaxed">
+      {/* FAQPage schema: same questions and answers as the visible FAQ section below */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: PAGE_FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          }),
+        }}
+      />
       {/* Header Section */}
       <header className="space-y-6 mb-10 border-b border-slate-800 pb-8">
 
         {/* H1 Title */}
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
-          How to Play Teen Patti Master: Rules, Blind &amp; Chaal
+          How to Play Teen Patti Master: Rules, Blind &amp; Chaal, Strategy and Tips
         </h1>
 
-        <QuickAnswer slug="teen-patti-master-game" />
-
         <p className="text-base sm:text-lg text-slate-400">
-          An authoritative analysis covering installation setups, hand hierarchies, algorithmic security, and healthy bankroll principles for online card gaming enthusiasts. Visit the{" "}
-          <Link href="/" className="text-amber-400 underline hover:text-amber-300">
-            Teen Patti Master homepage
-          </Link>{" "}
-          for more details.
+          Everything you need to start playing: the rules, Blind and Chaal, the{" "}
+          <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline hover:text-amber-300">
+            Teen Patti hand rankings
+          </Link>
+          , table strategy and the{" "}
+          <Link href="/blog/teen-patti-variations" className="text-amber-400 underline hover:text-amber-300">
+            Muflis and AK47 variations
+          </Link>
+          . Curious how often each hand comes up? See the{" "}
+          <Link href="/blog/teen-patti-probability" className="text-amber-400 underline hover:text-amber-300">
+            Teen Patti probability guide
+          </Link>
+          .
         </p>
       </header>
 
@@ -225,16 +269,96 @@ export default function TeenPattiMasterGameArticle() {
           </div>
         </section>
 
-        {/* Section 6 */}
-        <section className="space-y-4">
+        {/* Section 6: Strategy (merged from the King, Online Table and Pro Secrets guides) */}
+        <section id="strategy" className="space-y-6">
           <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-            Strategic Advice: How To Play The Game Responsibly
+            Teen Patti Master Strategy: Blind vs Seen, Table Position and Winning Habits
           </h2>
-          <ul className="space-y-3 pl-2">
-            <li><strong>Leverage Blind Play:</strong> Playing without viewing cards halves your chaal requirement.</li>
-            <li><strong>Capitalise on Table Position:</strong> Acting later in the round yields free insights on your opponents&apos; hand strength.</li>
-            <li><strong>Muck Mediocre Pairs:</strong> Low pairs like 4-4-9 lose significant equity in 5-to-6 player tables.</li>
-          </ul>
+          <p>
+            Good cards win single hands, but good decisions win sessions. These are the habits strong players use at every
+            Teen Patti Master table, from free practice rooms to live online tables.
+          </p>
+
+          <div className="space-y-3">
+            <h3 className="text-xl font-bold text-white">Blind vs Seen: when to use each</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-sm border border-slate-800 rounded-xl overflow-hidden">
+                <thead className="bg-slate-900 text-amber-300">
+                  <tr>
+                    <th className="p-3">Blind (cards unseen)</th>
+                    <th className="p-3">Seen / Chaal (cards seen)</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-800">
+                  <tr>
+                    <td className="p-3">Costs half of a seen player&apos;s bet</td>
+                    <td className="p-3">Costs at least twice the blind bet</td>
+                  </tr>
+                  <tr>
+                    <td className="p-3">Keeps opponents guessing about your hand</td>
+                    <td className="p-3">You know exactly what you hold</td>
+                  </tr>
+                  <tr>
+                    <td className="p-3">Saves chips in the early rounds</td>
+                    <td className="p-3">Lets you fold weak hands before the pot grows</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-sm sm:text-base">
+              A simple plan: stay blind for the first one or two rounds at low boot tables, then look at your cards before the
+              pot gets large. Once you are seen, play only hands that can win a show.
+            </p>
+          </div>
+
+          <div className="space-y-3">
+            <h3 className="text-xl font-bold text-white">Use your table position</h3>
+            <ul className="space-y-3 pl-2 list-disc list-inside">
+              <li>
+                <strong>Early position, play tight:</strong> when four or five players still act after you, enter the pot only
+                with strong hands.
+              </li>
+              <li>
+                <strong>Late position, use the information:</strong> acting last shows you who folded and who is playing seen. If
+                the players before you only make normal calls, you can raise the pressure from a late blind.
+              </li>
+              <li>
+                <strong>Side show at the right time:</strong> when you and the player before you are both seen, ask for a side
+                show to remove one opponent for half the cost of raising the whole pot.
+              </li>
+            </ul>
+          </div>
+
+          <div className="space-y-3">
+            <h3 className="text-xl font-bold text-white">Play like a Teen Patti Master King</h3>
+            <p className="text-sm sm:text-base">
+              Players call the high-stakes and VIP rooms &quot;Teen Patti Master King&quot; tables. The habits that work there work
+              everywhere:
+            </p>
+            <ul className="space-y-3 pl-2 list-disc list-inside">
+              <li><strong>Bluff in small games:</strong> bluffs succeed far more often against one or two opponents than at a full table.</li>
+              <li><strong>Size your bets on purpose:</strong> keep each bet to a small share of your balance so one bad hand never ends your session.</li>
+              <li><strong>Watch habits, not just cards:</strong> notice who always raises blind and who only plays seen, then adjust.</li>
+            </ul>
+          </div>
+
+          <div className="space-y-3">
+            <h3 className="text-xl font-bold text-white">Common mistakes to avoid</h3>
+            <ul className="space-y-3 pl-2 list-disc list-inside">
+              <li><strong>Playing on emotion:</strong> decisions made in excitement or frustration are usually wrong. Play when you are calm.</li>
+              <li><strong>Assuming every table has the same rules:</strong> Muflis and AK47 change which hands win, so read the variation rules first.</li>
+              <li><strong>Bluffing too often:</strong> constant bluffs get noticed, and opponents will call you when it matters.</li>
+              <li><strong>Holding on to low pairs:</strong> pairs like 4-4-9 lose value quickly at five- and six-player tables.</li>
+            </ul>
+          </div>
+
+          <div className="space-y-3">
+            <h3 className="text-xl font-bold text-white">Keep it fun</h3>
+            <p className="text-sm sm:text-base">
+              Teen Patti is a game to enjoy. Set a daily time and budget limit before you start, take breaks between sessions,
+              and never share your password or OTP with anyone.
+            </p>
+          </div>
         </section>
 
 
@@ -255,6 +379,34 @@ export default function TeenPattiMasterGameArticle() {
               <h3 className="font-semibold text-white mb-1">Q2: How do I download the latest version?</h3>
               <p className="text-sm text-slate-400">
                 Click the Download button at the top of this guide to visit the download portal directly.
+              </p>
+            </div>
+            <div className="bg-slate-900/60 p-5 rounded-xl border border-slate-800">
+              <h3 className="font-semibold text-white mb-1">Q3: How do I play Teen Patti Master online with other players?</h3>
+              <p className="text-sm text-slate-400">
+                Open the lobby, choose Classic or a variation, and pick a boot value that suits your balance. You are seated at a
+                live table with real players. To play with friends, create a Private Table and share its code.
+              </p>
+            </div>
+            <div className="bg-slate-900/60 p-5 rounded-xl border border-slate-800">
+              <h3 className="font-semibold text-white mb-1">Q4: What is Teen Patti Master King?</h3>
+              <p className="text-sm text-slate-400">
+                It is the name players use for the high-stakes and VIP tables in Teen Patti Master, where experienced players
+                compete with higher boot amounts. The strategy section above covers the habits that work there.
+              </p>
+            </div>
+            <div className="bg-slate-900/60 p-5 rounded-xl border border-slate-800">
+              <h3 className="font-semibold text-white mb-1">Q5: How does a side show work?</h3>
+              <p className="text-sm text-slate-400">
+                A seen player can ask the seen player just before them for a side show. If they accept, the two compare cards
+                privately; the weaker hand folds and the stronger hand stays in the round.
+              </p>
+            </div>
+            <div className="bg-slate-900/60 p-5 rounded-xl border border-slate-800">
+              <h3 className="font-semibold text-white mb-1">Q6: What happens when the pot limit is reached?</h3>
+              <p className="text-sm text-slate-400">
+                Every table has a maximum pot set by its boot value. When the bets reach that limit, betting stops and all
+                remaining players show their cards. The strongest hand wins the whole pot.
               </p>
             </div>
           </div>

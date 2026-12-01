@@ -1,13 +1,13 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import QuickAnswer from "@/app/components/QuickAnswer";
 
 const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-variations";
 
 const variants = [
   {
     id: "muflis",
+    page: "/blog/muflis-teen-patti",
     name: "Muflis (Lowball)",
     rule: "Everything is reversed: the lowest hand wins. A Trail, normally the best hand, becomes the worst.",
     winner: "The best Muflis hand is usually 2-3-5 in mixed suits — the lowest cards that make no sequence, colour or pair.",
@@ -15,6 +15,7 @@ const variants = [
   },
   {
     id: "ak47",
+    page: "/blog/ak47-teen-patti",
     name: "AK47",
     rule: "Every Ace, King, 4 and 7 is a joker (wild card) that can stand in for any card.",
     winner: "With 16 wild cards in the deck, Trails and sequences appear far more often than in classic play.",
@@ -22,6 +23,7 @@ const variants = [
   },
   {
     id: "joker",
+    page: "/blog/joker-teen-patti",
     name: "Joker (Open Joker / Hukam)",
     rule: "One card is turned face up before the deal. Every card of that rank becomes wild for everyone.",
     winner: "If a 9 is the joker card, all four 9s are wild — two 9s plus any card is already a Trail.",
@@ -29,6 +31,7 @@ const variants = [
   },
   {
     id: "lowest-joker",
+    page: "/blog/joker-teen-patti",
     name: "Lowest Joker (Low Wild)",
     rule: "The lowest-ranked card in each player's own hand becomes their joker.",
     winner: "Every hand has a wild card, so pairs become very common and Trails much easier.",
@@ -36,6 +39,7 @@ const variants = [
   },
   {
     id: "highest-joker",
+    page: "/blog/joker-teen-patti",
     name: "Highest Joker (High Wild)",
     rule: "The same idea in reverse: the highest card in each player's hand is wild.",
     winner: "Low cards suddenly matter — a 2-3 with a high wild card can become a sequence.",
@@ -43,10 +47,19 @@ const variants = [
   },
   {
     id: "four-card",
+    page: "/blog/teen-patti-best-of-four",
     name: "4 Card (Best of Four)",
     rule: "Each player gets four cards and plays the best three of them.",
     winner: "Picking the right three is the whole skill — the extra card means stronger hands on average.",
     tip: "Check every combination of three before you bet; players often miss a hidden sequence.",
+  },
+  {
+    id: "999",
+    page: "/blog/999-teen-patti",
+    name: "999",
+    rule: "Make the three-digit number closest to 999. K, Q, J and 10 count as 0, an Ace counts as 1, and 2 to 9 count as their face value.",
+    winner: "The best hand is 9-9-9. A-K-9 makes 910 and beats 8-8-8 (888), even though 8-8-8 is a Trail in classic play.",
+    tip: "Put your biggest value first: the highest number you can make is always the one closest to 999.",
   },
 ];
 
@@ -103,13 +116,12 @@ export default function TeenPattiVariations() {
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
           Teen Patti Variations Explained: Muflis, AK47, Joker &amp; More
         </h1>
-
-        <QuickAnswer slug="teen-patti-variations" />
         <p className="text-base sm:text-lg text-slate-400">
           Open the lobby of any Teen Patti app and you&apos;ll find tables with names like Muflis, AK47 and Joker. They use the same
           three cards and the same betting — Blind, Chaal, Side Show — but one twist in the rules changes which hands are strong.
           Sitting down without knowing that twist is the quickest way to lose chips. Here&apos;s how each popular variation works.
         </p>
+        <p className="text-sm">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-variations-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti variations (हिंदी गाइड)</Link></p>
         <div className="flex justify-center">
           <Image
             src="/teen-patti-master-casino.webp"
@@ -151,6 +163,11 @@ export default function TeenPattiVariations() {
           <p><strong className="text-white">What it means:</strong> {v.winner}</p>
           <p className="bg-slate-900/70 border border-slate-800 rounded-xl p-4 text-sm sm:text-base">
             <strong className="text-amber-300">Tip:</strong> {v.tip}
+          </p>
+          <p className="text-sm">
+            <Link href={v.page} className="text-amber-400 underline">
+              Full {v.name.split(" (")[0]} rules with examples →
+            </Link>
           </p>
         </section>
       ))}
@@ -214,8 +231,8 @@ export default function TeenPattiVariations() {
 
       <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
         <p>
-          <strong className="text-white">18+ only.</strong> Wild-card variations make big hands common and swings large. Online money games, their advertising and payments for them are banned in India under the 2025
-          Online Gaming Act, and playing for money carries a real risk of losing it. Read our{" "}
+          <strong className="text-white">18+ only.</strong> Wild-card variations make big hands common and swings large. Real-money card games
+          carry a risk of losing money and are restricted in India and some states. Read our{" "}
           <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
         </p>
       </div>

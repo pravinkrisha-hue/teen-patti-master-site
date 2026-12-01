@@ -43,25 +43,11 @@ export default function TeenPattiGharParKaiseKhele() {
               headline: "घर पर और दिवाली पर Teen Patti कैसे खेलें — बिना पैसे के पूरी गाइड",
               inLanguage: "hi-IN",
               url: PAGE_URL,
-              image: "https://www.techtonis.com/teen-patti-master-features.webp",
+              image: "https://www.techtonis.com/teen-patti-master-game.webp",
               datePublished: "2026-11-01",
               dateModified: "2026-11-01",
               author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
               publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
-            },
-            {
-              "@context": "https://schema.org",
-              "@type": "HowTo",
-              name: "घर पर Teen Patti कैसे खेलें",
-              inLanguage: "hi-IN",
-              url: PAGE_URL,
-              step: [
-                { "@type": "HowToStep", name: "पॉइंट तय करें", text: "पैसे की जगह तीलियां, चिप्स या पॉइंट बांटें।" },
-                { "@type": "HowToStep", name: "डीलर चुनें", text: "ताश फेंटकर हर खिलाड़ी को 3-3 पत्ते उल्टे बांटें।" },
-                { "@type": "HowToStep", name: "Boot डालें", text: "हर खिलाड़ी शुरुआत में 1 पॉइंट बीच में रखता है।" },
-                { "@type": "HowToStep", name: "बारी-बारी से चलें", text: "Blind, Chaal या Pack करते हुए आगे बढ़ें।" },
-                { "@type": "HowToStep", name: "Show और विजेता", text: "आखिरी दो खिलाड़ी Show करते हैं, बड़ा हाथ बीच के सारे पॉइंट जीतता है।" },
-              ],
             },
             {
               "@context": "https://schema.org",
@@ -87,10 +73,10 @@ export default function TeenPattiGharParKaiseKhele() {
         </p>
         <div className="flex justify-center">
           <Image
-            src="/teen-patti-master-features.webp"
+            src="/teen-patti-master-game.webp"
             alt="घर पर और दिवाली पर परिवार के साथ Teen Patti"
             width={512}
-            height={648}
+            height={512}
             sizes="(max-width: 560px) 100vw, 512px"
             className="w-full max-w-[420px] h-auto rounded-2xl border border-slate-800 shadow-xl"
             priority

@@ -1,36 +1,146 @@
 # Techtonis (techtonis.com)
 
-> Techtonis is an independent guide to Indian card games, mainly Teen Patti. It explains rules, hand rankings and odds, how to check an APK file before installing it, how bonuses and withdrawals work, and what India's Promotion and Regulation of Online Gaming Act, 2025 means for players. Techtonis is not the publisher of any app it covers. 18+ only. Online money games, their advertising and payments for them are banned in India under the 2025 Act.
+> Independent guides to Teen Patti Master and Indian card games, in English and Hindi: how to play, hand rankings and odds, APK installation, the ₹51 welcome bonus, withdrawals, support, versions and comparisons with other apps. 18+ only. India's Promotion and Regulation of Online Gaming Act, 2025 bans online money games; free and social play is outside that ban.
 
-## Rules, odds and strategy
-- [How to Play Teen Patti Master](https://www.techtonis.com/blog/teen-patti-master-game): Boot, Blind and Chaal, Side Show, Show and hand rankings
-- [Teen Patti Probability & Odds](https://www.techtonis.com/blog/teen-patti-probability): Exact chances of every hand out of 22,100
-- [Teen Patti Variations](https://www.techtonis.com/blog/teen-patti-variations): Muflis, AK47, Joker, Lowest/Highest Joker, 4 Card
-- [Teen Patti Strategy Tips](https://www.techtonis.com/blog/teen-patti-master-secrets): Blind play, folding, Side Show, bluffing, limits
-- [Teen Patti vs Poker](https://www.techtonis.com/blog/teen-patti-vs-poker): Key differences between the games
-- [History of Teen Patti](https://www.techtonis.com/blog/teen-patti-history): From Brag to Diwali tables
+## App reviews in Hindi
+- [Teen Patti Master review (Hindi)](https://www.techtonis.com/games/teen-patti-master-hindi): Hindi version of the teen patti master review
+- [Teen Patti Gold review (Hindi)](https://www.techtonis.com/games/teen-patti-gold-hindi): Hindi version of the teen patti gold review
+- [Rummy Circle review (Hindi)](https://www.techtonis.com/games/rummy-circle-hindi): Hindi version of the rummy circle review
+- [Junglee Rummy गाइड (Hindi)](https://www.techtonis.com/games/junglee-rummy-hindi): Hindi version of the junglee rummy review
+- [PokerStars India गाइड (Hindi)](https://www.techtonis.com/games/poker-stars-india-hindi): Hindi version of the poker stars india review
+- [WinZO Games गाइड (Hindi)](https://www.techtonis.com/games/winzo-games-hindi): Hindi version of the winzo games review
+- [Teen Patti Star review (Hindi)](https://www.techtonis.com/games/teen-patti-star-hindi): Hindi version of the teen patti star review
+- [Yono Games review (Hindi)](https://www.techtonis.com/games/yono-games-hindi): Hindi version of the yono games review
 
-## Hindi guides
-- [Teen Patti Master Kaise Khele](https://www.techtonis.com/blog/teen-patti-master-kaise-khele): Rules in Hindi
-- [Teen Patti Sequence List](https://www.techtonis.com/blog/teen-patti-sequence-list): Hand rankings in Hindi
-- [Teen Patti Kaise Jeete](https://www.techtonis.com/blog/teen-patti-kaise-jeete): Strategy tips in Hindi
-- [Ghar Par Teen Patti Kaise Khele](https://www.techtonis.com/blog/teen-patti-ghar-par-kaise-khele): Home games without money, in Hindi
-- [Hindi guide hub](https://www.techtonis.com/hi)
+## Free tools
+- [Teen Patti Odds Calculator](https://www.techtonis.com/tools/teen-patti-calculator): Pick 3 cards to see the hand, the chance of beating one opponent and its rank among all 22,100 hands
+- [Teen Patti Hand Rankings Chart](https://www.techtonis.com/tools/hand-rankings-chart): All six hands with odds, free to embed
 
-## Safety, legal status and money
-- [Is Teen Patti Master Legal in India?](https://www.techtonis.com/blog/is-teen-patti-master-legal): The 2025 Online Gaming Act explained
-- [Teen Patti Master APK: Safe or Fake?](https://www.techtonis.com/blog/teen-patti-master-apk-download): Checks to run before installing
-- [Teen Patti Master Real Cash Games](https://www.techtonis.com/blog/teen-patti-master-real-cash-game): How cash tables work and their risks
-- [Teen Patti Master Withdrawal](https://www.techtonis.com/blog/teen-patti-master-withdrawal): Steps, KYC and fixes
-- [Teen Patti Master Customer Care](https://www.techtonis.com/blog/teen-patti-master-customer-care): Getting help and avoiding fake helplines
-- [Teen Patti Master FAQ](https://www.techtonis.com/blog/teen-patti-master-faq)
+## Key facts
+- Teen Patti hand ranking, highest to lowest: Trail (three of a kind) > Pure Sequence > Sequence > Colour > Pair > High Card.
+- Highest sequence is A-K-Q, then A-2-3 on most tables, then K-Q-J down to 4-3-2 (the lowest).
+- There are 22,100 possible three-card hands; a Trail appears about once in 425 hands and three hands in four are High Card.
+- Blind players bet half of what Seen (Chaal) players bet; a Seen player can ask the previous Seen player for a side show.
+- Teen Patti Master is an Android app installed from an APK file; it runs on Android 5.0 or newer. iPhones cannot install APK files, so iPhone users play on an Android phone or tablet.
+- The ₹51 welcome bonus is claimed by binding a 10-digit mobile number and verifying the OTP; winnings from it become withdrawable after the app's wagering requirement.
+- Teen Patti Master support works through the in-app chat; there is no public phone or WhatsApp helpline.
+
+## Start here
+- [Teen Patti Master guide (home)](https://www.techtonis.com/): What the app is, game modes, install steps, hand rankings and FAQs
+- [Teen Patti Master Hindi guide](https://www.techtonis.com/hi): The same guide in Hindi
+- [Teen Patti Master Review](https://www.techtonis.com/games/teen-patti-master): Features, game modes, hand rankings, install steps, the ₹51 bonus and support
+
+## How to play and strategy
+- [How to Play Teen Patti Master](https://www.techtonis.com/blog/teen-patti-master-game): Rules, Blind vs Seen, table position, side shows and tips
+- [Teen Patti Sequence List (English)](https://www.techtonis.com/blog/teen-patti-sequence-list-english): All hands ranked, every sequence in order, tie rules
+- [Teen Patti Sequence List (Hindi)](https://www.techtonis.com/blog/teen-patti-sequence-list): The same ranking in Hindi
+- [Teen Patti Probability and Odds](https://www.techtonis.com/blog/teen-patti-probability): Exact odds of every hand out of 22,100
+- [Teen Patti probability: हर हाथ के chances (Hindi)](https://www.techtonis.com/blog/teen-patti-probability-hindi): Exact odds of every hand out of 22,100, in Hindi
+- [Teen Patti Variations](https://www.techtonis.com/blog/teen-patti-variations): Muflis, AK47, Joker and other tables
+- [Teen Patti Terms: Boot, Blind, Chaal, Pack and Hand Ranks](https://www.techtonis.com/blog/teen-patti-terms): Glossary of Teen Patti terms
+- [Teen Patti Terms: Boot, Blind, Chaal, Pack and Hand Ranks (Hindi)](https://www.techtonis.com/blog/teen-patti-terms-hindi): Glossary of Teen Patti terms, in Hindi
+- [Teen Patti Side Show Rules: Who Can Ask and Refuse](https://www.techtonis.com/blog/teen-patti-side-show): Side show rules and how it differs from a show
+- [Teen Patti Side Show Rules: Who Can Ask and Refuse (Hindi)](https://www.techtonis.com/blog/teen-patti-side-show-hindi): Side show rules and how it differs from a show, in Hindi
+- [Teen Patti Blind vs Seen (Chaal): Rules and Costs](https://www.techtonis.com/blog/teen-patti-blind-vs-seen): Blind vs seen stakes and when to use each
+- [Teen Patti Blind vs Seen (Chaal): Rules and Costs (Hindi)](https://www.techtonis.com/blog/teen-patti-blind-vs-seen-hindi): Blind vs seen stakes and when to use each, in Hindi
+- [Teen Patti Bluffing Tips: When to Bluff Well](https://www.techtonis.com/blog/teen-patti-bluffing-tips): Practical bluffing tips and common mistakes
+- [Teen Patti Bluffing Tips: When to Bluff Well (Hindi)](https://www.techtonis.com/blog/teen-patti-bluffing-tips-hindi): Practical bluffing tips and common mistakes, in Hindi
+- [Teen Patti Faceoff, Potluck and Revolving Joker Guide](https://www.techtonis.com/blog/teen-patti-faceoff-potluck-revolving-joker): Faceoff, Potluck and Revolving Joker variation rules
+- [Teen Patti Faceoff, Potluck and Revolving Joker Guide (Hindi)](https://www.techtonis.com/blog/teen-patti-faceoff-potluck-revolving-joker-hindi): Faceoff, Potluck and Revolving Joker variation rules, in Hindi
+- [Muflis Teen Patti](https://www.techtonis.com/blog/muflis-teen-patti): Reversed ranking where the lowest hand wins, with examples
+- [Muflis Teen Patti (Hindi)](https://www.techtonis.com/blog/muflis-teen-patti-hindi): Muflis rules, reversed ranking and showdown examples, in Hindi
+- [AK47 Teen Patti](https://www.techtonis.com/blog/ak47-teen-patti): Aces, Kings, 4s and 7s as jokers, with worked hands
+- [AK47 Teen Patti (Hindi)](https://www.techtonis.com/blog/ak47-teen-patti-hindi): The 16 jokers (A, K, 4, 7) and worked hands, in Hindi
+- [Joker Teen Patti](https://www.techtonis.com/blog/joker-teen-patti): Open joker (hukam), Lowest Joker and Highest Joker rules
+- [Joker Teen Patti (Hindi)](https://www.techtonis.com/blog/joker-teen-patti-hindi): Open joker (hukam), Lowest and Highest Joker rules, in Hindi
+- [999 Teen Patti](https://www.techtonis.com/blog/999-teen-patti): Card values and how to make the number closest to 999
+- [999 Teen Patti (Hindi)](https://www.techtonis.com/blog/999-teen-patti-hindi): Card values and how to make the number closest to 999, in Hindi
+- [Teen Patti Best of Four](https://www.techtonis.com/blog/teen-patti-best-of-four): Four cards dealt, best three played, with examples
+- [Teen Patti Best of Four (Hindi)](https://www.techtonis.com/blog/teen-patti-best-of-four-hindi): Four cards dealt, best three played, with examples, in Hindi
+- [Teen Patti Variations (Hindi)](https://www.techtonis.com/blog/teen-patti-variations-hindi): Muflis, AK47, Joker and other tables, in Hindi
+- [Teen Patti Master Kaise Khele (Hindi)](https://www.techtonis.com/blog/teen-patti-master-kaise-khele): Rules and tips in Hindi
+- [Teen Patti Kaise Jeete (Hindi)](https://www.techtonis.com/blog/teen-patti-kaise-jeete): 7 practical tips to play better, in Hindi
+- [How to Play Rummy](https://www.techtonis.com/blog/how-to-play-rummy): 13 card rummy rules, sequences, sets, jokers and points
+- [Points Rummy Rules: One Deal and Point Value](https://www.techtonis.com/blog/points-rummy): One-deal points rummy with a worked example
+- [Points Rummy Rules: One Deal and Point Value (Hindi)](https://www.techtonis.com/blog/points-rummy-hindi): One-deal points rummy with a worked example, in Hindi
+- [Deals Rummy Rules: Chips, Deals and Winners](https://www.techtonis.com/blog/deals-rummy): Fixed-deal rummy with chips and a worked example
+- [Deals Rummy Rules: Chips, Deals and Winners (Hindi)](https://www.techtonis.com/blog/deals-rummy-hindi): Fixed-deal rummy with chips and a worked example, in Hindi
+- [Rummy Joker Rules: Wild vs Printed Joker Explained](https://www.techtonis.com/blog/rummy-joker-rules): Wild and printed joker rules with valid and invalid groups
+- [Rummy Joker Rules: Wild vs Printed Joker Explained (Hindi)](https://www.techtonis.com/blog/rummy-joker-rules-hindi): Wild and printed joker rules with valid and invalid groups, in Hindi
+- [Rummy Points Calculation: Card Values and 80 Cap](https://www.techtonis.com/blog/rummy-points-calculation): Card values, the 80 cap and worked point totals
+- [Rummy Points Calculation: Card Values and 80 Cap (Hindi)](https://www.techtonis.com/blog/rummy-points-calculation-hindi): Card values, the 80 cap and worked point totals, in Hindi
+- [Rummy Terms Glossary: Sequence, Set, Drop and More](https://www.techtonis.com/blog/rummy-terms): Glossary of rummy terms
+- [Rummy Terms Glossary: Sequence, Set, Drop and More (Hindi)](https://www.techtonis.com/blog/rummy-terms-hindi): Glossary of rummy terms, in Hindi
+- [Pure Sequence in Rummy](https://www.techtonis.com/blog/pure-sequence-rummy): Pure vs impure sequences, joker and Ace rules, a winning 13-card hand
+- [Pure Sequence in Rummy (Hindi)](https://www.techtonis.com/blog/pure-sequence-rummy-hindi): Pure vs impure sequences, joker and Ace rules, in Hindi
+- [Pool Rummy (101 and 201)](https://www.techtonis.com/blog/pool-rummy): Pool limits, drop costs, scoring and a worked elimination example
+- [Pool Rummy (101 and 201) (Hindi)](https://www.techtonis.com/blog/pool-rummy-hindi): Pool limits, drop costs and a worked example, in Hindi
+- [How to Win Rummy](https://www.techtonis.com/blog/how-to-win-rummy): 12 practical tips with worked discard examples
+- [How to Win Rummy (Hindi)](https://www.techtonis.com/blog/how-to-win-rummy-hindi): 12 tips with worked discard examples, in Hindi
+- [Rummy Kaise Khele (Hindi)](https://www.techtonis.com/blog/rummy-kaise-khele): 13 card rummy rules in Hindi
+- [Loss Recovery and Bankroll](https://www.techtonis.com/blog/teen-patti-master-loss-recover): Limits, breaks and tilt control
+- [Teen Patti Master में बजट और limits (Hindi)](https://www.techtonis.com/blog/teen-patti-master-loss-recover-hindi): Budget limits, breaks and tilt control, in Hindi
+
+## Install, update and account
+- [Teen Patti Master APK Download](https://www.techtonis.com/blog/teen-patti-master-apk-download): Spotting the real app, system requirements and permissions
+- [APK Download (Hindi)](https://www.techtonis.com/blog/teen-patti-master-apk-download-hindi): Spotting the real app, install steps and permissions in Hindi
+- [App Not Installed? Install Fixes](https://www.techtonis.com/blog/teen-patti-master-download-guide): Every install error and its fix
+- [App Not Installed (Hindi)](https://www.techtonis.com/blog/teen-patti-master-download-guide-hindi): Every install error and its fix, in Hindi
+- [Teen Patti Master Update Kaise Kare (Hindi)](https://www.techtonis.com/blog/teen-patti-master-update-kaise-kare): Updating without losing your balance, and what the new version adds
+- [Teen Patti Vungo](https://www.techtonis.com/blog/teen-patti-master-vungo): The Vungo edition of Teen Patti Master: download, game modes and bonus
+- [Teen Patti Vungo क्या है: APK और bonus (Hindi)](https://www.techtonis.com/blog/teen-patti-master-vungo-hindi): Teen Patti Vungo: APK, mobile binding and bonus, in Hindi
+- [New Version 2026 vs Old Version](https://www.techtonis.com/blog/teen-patti-master-old-vs-new): What the new APK version adds and which version suits your phone
+- [Teen Patti Master old vs new version तुलना (Hindi)](https://www.techtonis.com/blog/teen-patti-master-old-vs-new-hindi): Teen Patti Master old vs new version comparison, in Hindi
+- [Teen Patti Master on iPhone (iOS)](https://www.techtonis.com/blog/teen-patti-master-iphone): Why the APK is for Android and how iPhone users can play
+- [Teen Patti Master iPhone में कैसे खेलें (Hindi)](https://www.techtonis.com/blog/teen-patti-master-iphone-hindi): How iPhone users can play the Android APK, in Hindi
+- [Login Problems](https://www.techtonis.com/blog/teen-patti-master-login): OTP, blocked account and lost guest ID fixes
+- [Login Problem (Hindi)](https://www.techtonis.com/blog/teen-patti-master-login-hindi): The same login fixes in Hindi
+- [Offline Mode](https://www.techtonis.com/blog/teen-patti-master-offline): Practising without internet
+- [Offline Mode (Hindi)](https://www.techtonis.com/blog/teen-patti-master-offline-hindi): Practising with AI bots without internet, in Hindi
+
+## Bonus, payments and support
+- [Welcome Bonus and ₹51 Bonus](https://www.techtonis.com/blog/teen-patti-master-welcome-bonus): Claim steps and wagering terms
+- [₹51 Bonus Kaise Le (Hindi)](https://www.techtonis.com/blog/teen-patti-master-bonus-hindi): Bonus claim steps and wagering in Hindi
+- [Withdrawal Guide](https://www.techtonis.com/blog/teen-patti-master-withdrawal): UPI and bank steps, KYC, limits and pending payouts
+- [Withdrawal Kaise Kare (Hindi)](https://www.techtonis.com/blog/teen-patti-master-withdrawal-hindi): UPI and bank withdrawal steps in Hindi
+- [Customer Care](https://www.techtonis.com/blog/teen-patti-master-customer-care): Contacting support inside the app
+- [Customer Care (Hindi)](https://www.techtonis.com/blog/teen-patti-master-customer-care-hindi): Contacting support inside the app, in Hindi
+- [Withdrawal Pending or Failed](https://www.techtonis.com/blog/teen-patti-master-withdrawal-pending): Withdrawal statuses, wait times, failed payouts and the UTR
+- [Withdrawal Pending (Hindi)](https://www.techtonis.com/blog/teen-patti-master-withdrawal-pending-hindi): Withdrawal statuses, wait times and the UTR, in Hindi
+- [Add Cash Problem](https://www.techtonis.com/blog/teen-patti-master-add-cash-problem): Payment deducted but chips not added, failed UPI payments and the UTR
+- [Add Cash Problem (Hindi)](https://www.techtonis.com/blog/teen-patti-master-add-cash-problem-hindi): Payment deducted but chips not added, UPI limits and the UTR, in Hindi
+- [Account Blocked](https://www.techtonis.com/blog/teen-patti-master-account-blocked): Why accounts get blocked and how to restore access
+- [Account Blocked (Hindi)](https://www.techtonis.com/blog/teen-patti-master-account-blocked-hindi): Why accounts get blocked and how to restore access, in Hindi
+- [Is Teen Patti Master Legal in India?](https://www.techtonis.com/blog/is-teen-patti-master-legal): PROGA 2025 explained, state rules before 2025, skill vs chance, and the 30% tax on online game winnings
+- [Kya Teen Patti Master Legal Hai (Hindi)](https://www.techtonis.com/blog/is-teen-patti-master-legal-hindi): PROGA 2025 and the 30% tax on winnings in Hindi
+
+## Comparisons and other apps
+- [Teen Patti Master vs Teen Patti Gold](https://www.techtonis.com/blog/teen-patti-master-vs-gold)
+- [Teen Patti Master vs Gold: पूरी तुलना (Hindi)](https://www.techtonis.com/blog/teen-patti-master-vs-gold-hindi): Teen Patti Master vs Teen Patti Gold comparison, in Hindi
+- [Teen Patti Master vs Teen Patti Star](https://www.techtonis.com/blog/teen-patti-master-vs-teen-patti-star)
+- [Teen Patti Master vs Teen Patti Star तुलना (Hindi)](https://www.techtonis.com/blog/teen-patti-master-vs-teen-patti-star-hindi): Teen Patti Master vs Teen Patti Star comparison, in Hindi
+- [Teen Patti Master vs Yono Games](https://www.techtonis.com/blog/teen-patti-master-vs-yono-game)
+- [Teen Patti Master vs Yono Game तुलना (Hindi)](https://www.techtonis.com/blog/teen-patti-master-vs-yono-game-hindi): Teen Patti Master vs Yono Games comparison, in Hindi
+- [Teen Patti vs Rummy](https://www.techtonis.com/blog/teen-patti-master-vs-rummy)
+- [Teen Patti vs Rummy: कौन सा गेम चुनें (Hindi)](https://www.techtonis.com/blog/teen-patti-master-vs-rummy-hindi): Teen Patti vs 13 card rummy compared, in Hindi
+- [Teen Patti vs Poker](https://www.techtonis.com/blog/teen-patti-vs-poker)
+- [Teen Patti vs Poker: क्या फ़र्क है? (Hindi)](https://www.techtonis.com/blog/teen-patti-vs-poker-hindi): Teen Patti vs Poker: cards, rankings, Blind and Side Show, in Hindi
+- [Teen Patti Gold Old vs New Version](https://www.techtonis.com/blog/teen-patti-gold-new-vs-old)
+- [Teen Patti Gold new vs old version तुलना (Hindi)](https://www.techtonis.com/blog/teen-patti-gold-new-vs-old-hindi): Teen Patti Gold old vs new version compared, in Hindi
+- [App guides](https://www.techtonis.com/games/teen-patti-gold): Teen Patti Gold, Teen Patti Star, Rummy Circle, Junglee Rummy, PokerStars India, WinZO and Yono Games
+
+## Learn Teen Patti
+- [History of Teen Patti](https://www.techtonis.com/blog/teen-patti-history): From Three Card Brag to Diwali tables
+- [Teen Patti का इतिहास: Brag से दिवाली तक (Hindi)](https://www.techtonis.com/blog/teen-patti-history-hindi): History of Teen Patti from Brag to Diwali and mobile apps, in Hindi
+- [Ghar Par Teen Patti Kaise Khele (Hindi)](https://www.techtonis.com/blog/teen-patti-ghar-par-kaise-khele): Hosting a family game without money
 
 ## About this site
-- [About Techtonis](https://www.techtonis.com/about): Who runs the site, editorial policy, how it makes money (affiliate links)
+- [About Us](https://www.techtonis.com/about): Independent guide; editor Rohan Mehta, QA tester Sunil Sharma; affiliate disclosure
 - [Rohan Mehta, Lead Gaming Editor](https://www.techtonis.com/authors/rohan-mehta)
 - [Sunil Sharma, QA Tester](https://www.techtonis.com/authors/sunil-sharma)
-- [Responsible Gaming](https://www.techtonis.com/responsible-gaming)
+- [Responsible Gaming](https://www.techtonis.com/responsible-gaming): 18+, limits and helplines
 - [Contact](https://www.techtonis.com/contact)
+- [Privacy Policy](https://www.techtonis.com/privacy-policy)
 
 ## Sitemap
 - [XML sitemap](https://www.techtonis.com/sitemap.xml)

@@ -3,7 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import Breadcrumbs from "../components/Breadcrumbs";
 import AuthorBox from "../components/AuthorBox";
-import { AUTHOR, REVIEWER, LAST_REVIEWED, SITE_URL } from "../siteTeam";
+import { AUTHOR, REVIEWER, LAST_REVIEWED, SITE_URL, personSchema, publisherRef } from "../siteTeam";
+import { SHARE_IMAGE } from "../shareImage";
 
 const DOWNLOAD_URL = "https://www.earntp.com/m/ya5rcx?scene=&f=w&p=wa&l=en&tp=m173";
 const TITLE = "टीन पट्टी मास्टर (Teen Patti Master): डाउनलोड, बोनस, नियम";
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
     canonical: "/hi",
     languages: { "en-IN": "/", "hi-IN": "/hi", "x-default": "/" },
   },
-  openGraph: { type: "article", url: "/hi", locale: "hi_IN", title: TITLE, description: DESCRIPTION, images: ["/teen-patti-master.webp"] },
+  openGraph: { type: "article", url: "/hi", locale: "hi_IN", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
 };
 
 const features = [
@@ -59,10 +60,10 @@ export default function HindiPillarPage() {
       image: `${SITE_URL}/teen-patti-master.webp`,
       datePublished: "2026-10-24",
       dateModified: "2026-10-24",
-      author: { "@type": "Person", name: AUTHOR.name, url: `${SITE_URL}/about#team` },
-      reviewedBy: { "@type": "Person", name: REVIEWER.name, jobTitle: REVIEWER.role },
+      author: personSchema(AUTHOR),
+      reviewedBy: personSchema(REVIEWER),
       lastReviewed: LAST_REVIEWED,
-      publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.png` } },
+      publisher: publisherRef,
     },
     {
       "@context": "https://schema.org",
@@ -152,7 +153,7 @@ export default function HindiPillarPage() {
             &quot;App not installed&quot; या कोई और गलती आए, तो हमारी{" "}
             <Link href="/blog/teen-patti-master-download-guide" className="text-amber-400 underline">इंस्टॉल समस्या गाइड</Link> देखें।
             फाइल असली है या नकली, यह जांचने के लिए{" "}
-            <Link href="/blog/teen-patti-master-apk-download" className="text-amber-400 underline">APK safe or fake</Link> पढ़ें, और
+            <Link href="/blog/teen-patti-master-apk-download-hindi" className="text-amber-400 underline">असली APK कैसे पहचानें</Link> पढ़ें, और
             पुराना वर्ज़न अपडेट करना हो तो{" "}
             <Link href="/blog/teen-patti-master-update-kaise-kare" className="text-amber-400 underline">Teen Patti Master update kaise kare</Link>।
           </p>
@@ -176,7 +177,7 @@ export default function HindiPillarPage() {
             जांच में यह ₹51 था — और पहली बार पैसे जमा करने पर अलग से ऑफर आते हैं। ये रकम बदलती रहती है। दो बातें याद रखें: बोनस
             को आम तौर पर सीधे निकाला नहीं जा सकता, उसे पहले कुछ बार खेलना पड़ता है; और जो ऐप हज़ारों रुपये &quot;मुफ्त&quot; देने का
             दावा करे, वह अक्सर नकली होता है। पूरी जानकारी:{" "}
-            <Link href="/blog/teen-patti-master-51-bonus" className="text-amber-400 underline">₹51 बोनस गाइड</Link> और{" "}
+            <Link href="/blog/teen-patti-master-welcome-bonus" className="text-amber-400 underline">₹51 बोनस गाइड</Link> और{" "}
             <Link href="/blog/teen-patti-master-welcome-bonus" className="text-amber-400 underline">वेलकम बोनस गाइड</Link>।
           </p>
         </section>
@@ -241,7 +242,52 @@ export default function HindiPillarPage() {
           <ul className="space-y-1 text-sm">
             <li><Link href="/blog/teen-patti-master-kaise-khele" className="text-amber-300 hover:underline">Teen Patti Master Kaise Khele? नियम और टिप्स</Link></li>
             <li><Link href="/blog/teen-patti-master-update-kaise-kare" className="text-amber-300 hover:underline">Teen Patti Master Update Kaise Kare?</Link></li>
-            <li><Link href="/blog/teen-patti-master-old-vs-new" className="text-amber-300 hover:underline">Teen Patti Master New Version</Link></li>
+            <li><Link href="/blog/teen-patti-master-apk-download-hindi" className="text-amber-300 hover:underline">Teen Patti Master APK Download: असली ऐप पहचानें</Link></li>
+            <li><Link href="/blog/teen-patti-master-customer-care-hindi" className="text-amber-300 hover:underline">Teen Patti Master Customer Care: Support कैसे पाएँ</Link></li>
+            <li><Link href="/blog/teen-patti-master-download-guide-hindi" className="text-amber-300 hover:underline">App Not Installed? हर install error का हल</Link></li>
+            <li><Link href="/blog/teen-patti-master-withdrawal-pending-hindi" className="text-amber-300 hover:underline">Withdrawal Pending? हर status का मतलब और हल</Link></li>
+            <li><Link href="/blog/teen-patti-master-add-cash-problem-hindi" className="text-amber-300 hover:underline">Add Cash Problem? पैसे कटे पर chips नहीं आए</Link></li>
+            <li><Link href="/blog/teen-patti-master-account-blocked-hindi" className="text-amber-300 hover:underline">Account Blocked? Unblock कैसे करें</Link></li>
+            <li><Link href="/blog/teen-patti-variations-hindi" className="text-amber-300 hover:underline">Teen Patti Variations: Muflis, AK47, Joker नियम</Link></li>
+            <li><Link href="/blog/teen-patti-master-offline-hindi" className="text-amber-300 hover:underline">Teen Patti Master Offline Kaise Khele?</Link></li>
+            <li><Link href="/blog/muflis-teen-patti-hindi" className="text-amber-300 hover:underline">Muflis Teen Patti के नियम</Link></li>
+            <li><Link href="/blog/ak47-teen-patti-hindi" className="text-amber-300 hover:underline">AK47 Teen Patti के नियम और joker</Link></li>
+            <li><Link href="/blog/joker-teen-patti-hindi" className="text-amber-300 hover:underline">Joker Teen Patti के नियम (Hukam, Low/High)</Link></li>
+            <li><Link href="/blog/999-teen-patti-hindi" className="text-amber-300 hover:underline">999 Teen Patti के नियम</Link></li>
+            <li><Link href="/blog/teen-patti-best-of-four-hindi" className="text-amber-300 hover:underline">4 Card Teen Patti (Best of Four) के नियम</Link></li>
+            <li><Link href="/blog/pure-sequence-rummy-hindi" className="text-amber-300 hover:underline">Rummy में pure sequence क्या है</Link></li>
+            <li><Link href="/blog/pool-rummy-hindi" className="text-amber-300 hover:underline">Pool rummy के नियम: 101 और 201 pool</Link></li>
+            <li><Link href="/blog/how-to-win-rummy-hindi" className="text-amber-300 hover:underline">Rummy कैसे जीतें: 12 आसान टिप्स</Link></li>
+            <li><Link href="/blog/teen-patti-probability-hindi" className="text-amber-300 hover:underline">Teen Patti probability: हर हाथ के chances</Link></li>
+            <li><Link href="/blog/teen-patti-history-hindi" className="text-amber-300 hover:underline">Teen Patti का इतिहास: Brag से दिवाली तक</Link></li>
+            <li><Link href="/blog/teen-patti-vs-poker-hindi" className="text-amber-300 hover:underline">Teen Patti vs Poker: क्या फ़र्क है?</Link></li>
+            <li><Link href="/blog/teen-patti-master-iphone-hindi" className="text-amber-300 hover:underline">Teen Patti Master iPhone में कैसे खेलें</Link></li>
+            <li><Link href="/blog/teen-patti-master-loss-recover-hindi" className="text-amber-300 hover:underline">Teen Patti Master में बजट और limits</Link></li>
+            <li><Link href="/blog/teen-patti-master-vs-gold-hindi" className="text-amber-300 hover:underline">Teen Patti Master vs Gold: पूरी तुलना</Link></li>
+            <li><Link href="/blog/teen-patti-master-vs-teen-patti-star-hindi" className="text-amber-300 hover:underline">Teen Patti Master vs Teen Patti Star तुलना</Link></li>
+            <li><Link href="/blog/teen-patti-master-vs-yono-game-hindi" className="text-amber-300 hover:underline">Teen Patti Master vs Yono Game तुलना</Link></li>
+            <li><Link href="/blog/teen-patti-master-vs-rummy-hindi" className="text-amber-300 hover:underline">Teen Patti vs Rummy: कौन सा गेम चुनें</Link></li>
+            <li><Link href="/blog/teen-patti-gold-new-vs-old-hindi" className="text-amber-300 hover:underline">Teen Patti Gold new vs old version तुलना</Link></li>
+            <li><Link href="/blog/teen-patti-master-old-vs-new-hindi" className="text-amber-300 hover:underline">Teen Patti Master old vs new version तुलना</Link></li>
+            <li><Link href="/blog/teen-patti-master-vungo-hindi" className="text-amber-300 hover:underline">Teen Patti Vungo क्या है: APK और bonus</Link></li>
+            <li><Link href="/blog/teen-patti-terms-hindi" className="text-amber-300 hover:underline">Teen Patti के शब्द और मतलब</Link></li>
+            <li><Link href="/blog/teen-patti-side-show-hindi" className="text-amber-300 hover:underline">Teen Patti Side Show के नियम</Link></li>
+            <li><Link href="/blog/teen-patti-blind-vs-seen-hindi" className="text-amber-300 hover:underline">Teen Patti Blind vs Seen (Chaal)</Link></li>
+            <li><Link href="/blog/teen-patti-bluffing-tips-hindi" className="text-amber-300 hover:underline">Teen Patti में Bluff के टिप्स</Link></li>
+            <li><Link href="/blog/teen-patti-faceoff-potluck-revolving-joker-hindi" className="text-amber-300 hover:underline">Faceoff, Potluck और Revolving Joker</Link></li>
+            <li><Link href="/blog/points-rummy-hindi" className="text-amber-300 hover:underline">Points Rummy कैसे खेलें: नियम और उदाहरण</Link></li>
+            <li><Link href="/blog/deals-rummy-hindi" className="text-amber-300 hover:underline">Deals rummy के नियम</Link></li>
+            <li><Link href="/blog/rummy-joker-rules-hindi" className="text-amber-300 hover:underline">Rummy joker के नियम: wild और printed</Link></li>
+            <li><Link href="/blog/rummy-points-calculation-hindi" className="text-amber-300 hover:underline">Rummy points की गिनती</Link></li>
+            <li><Link href="/blog/rummy-terms-hindi" className="text-amber-300 hover:underline">Rummy के शब्द और मतलब</Link></li>
+            <li><Link href="/games/teen-patti-master-hindi" className="text-amber-300 hover:underline">Teen Patti Master review (हिंदी)</Link></li>
+            <li><Link href="/games/teen-patti-gold-hindi" className="text-amber-300 hover:underline">Teen Patti Gold review (हिंदी)</Link></li>
+            <li><Link href="/games/rummy-circle-hindi" className="text-amber-300 hover:underline">Rummy Circle review (हिंदी)</Link></li>
+            <li><Link href="/games/junglee-rummy-hindi" className="text-amber-300 hover:underline">Junglee Rummy गाइड (हिंदी)</Link></li>
+            <li><Link href="/games/poker-stars-india-hindi" className="text-amber-300 hover:underline">PokerStars India गाइड (हिंदी)</Link></li>
+            <li><Link href="/games/winzo-games-hindi" className="text-amber-300 hover:underline">WinZO Games गाइड (हिंदी)</Link></li>
+            <li><Link href="/games/teen-patti-star-hindi" className="text-amber-300 hover:underline">Teen Patti Star review (हिंदी)</Link></li>
+            <li><Link href="/games/yono-games-hindi" className="text-amber-300 hover:underline">Yono Games review (हिंदी)</Link></li>
             <li><Link href="/blog" className="text-amber-300 hover:underline">सभी गाइड देखें →</Link></li>
           </ul>
         </nav>

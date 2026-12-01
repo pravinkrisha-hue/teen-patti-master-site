@@ -35,6 +35,14 @@ const faqs = [
     q: "Can I install Teen Patti Master on an iPhone?",
     a: "No. APK files only work on Android. iPhones cannot install APK files, and any site offering an \"iOS APK\" is not genuine.",
   },
+  {
+    q: "How do I fix a \"Parse error\" when installing?",
+    a: "A parse error means the APK did not finish downloading or your Android version is too old. Delete the file, download it again on a stable Wi-Fi connection, and check that your phone runs Android 5.0 or newer.",
+  },
+  {
+    q: "Why does the game screen go black or lag after installing?",
+    a: "Usually the phone is short of free memory. Close background apps, turn on your phone's Game Mode if it has one, and clear the app cache in Settings → Apps → Teen Patti Master → Storage.",
+  },
 ];
 
 export default function TeenPattiMasterInstallProblems() {
@@ -78,6 +86,7 @@ export default function TeenPattiMasterInstallProblems() {
           app yet, start with our{" "}
           <Link href="/" className="text-amber-400 underline hover:text-amber-300">Teen Patti Master APK download guide</Link>.
         </p>
+        <p className="text-sm">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-download-guide-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti Master app not installed (हिंदी गाइड)</Link></p>
         <div className="flex justify-center">
           <Image
             src="/teen-patti-master-download.webp"
@@ -279,8 +288,8 @@ export default function TeenPattiMasterInstallProblems() {
         </p>
         <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
           <p>
-            <strong className="text-white">18+ only.</strong> Online money games, their advertising and payments for them are banned in India under the 2025
-          Online Gaming Act, and playing for money carries a real risk of losing it. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
+            <strong className="text-white">18+ only.</strong> Online money games are restricted under India&apos;s 2025
+            Online Gaming Act. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
           </p>
         </div>
       </section>

@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import HowToPlaySteps from "@/app/components/HowToPlaySteps";
 
 const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-master-kaise-khele";
 
@@ -64,21 +65,6 @@ export default function TeenPattiMasterKaiseKhele() {
               dateModified: "2026-10-16",
               author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
               publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
-            },
-            {
-              "@context": "https://schema.org",
-              "@type": "HowTo",
-              name: "Teen Patti Master कैसे खेलें",
-              inLanguage: "hi-IN",
-              url: PAGE_URL,
-              image: "https://www.techtonis.com/teen-patti-master-game.webp",
-              step: [
-                { "@type": "HowToStep", name: "कम boot वाली टेबल चुनें", text: "लॉबी में Classic Teen Patti खोलें और सबसे कम boot वाली टेबल पर बैठें।" },
-                { "@type": "HowToStep", name: "Boot पॉट में जाता है", text: "हर खिलाड़ी का boot अपने आप पॉट में चला जाता है और 3-3 पत्ते बंट जाते हैं।" },
-                { "@type": "HowToStep", name: "Blind या Seen तय करें", text: "पत्ते देखे बिना Blind खेलें, या पत्ते देखकर Chaal चलें।" },
-                { "@type": "HowToStep", name: "Chaal, Pack या Side Show", text: "हर बारी में हाथ के हिसाब से Chaal, Pack या Side Show चुनें।" },
-                { "@type": "HowToStep", name: "Show और जीत", text: "आखिर में दो खिलाड़ी बचें तो Show होता है, और बड़ा हाथ पूरा पॉट जीतता है।" },
-              ],
             },
             {
               "@context": "https://schema.org",
@@ -155,6 +141,7 @@ export default function TeenPattiMasterKaiseKhele() {
       {/* Steps */}
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Teen Patti Master कैसे खेलें: पहली बाज़ी, कदम-दर-कदम</h2>
+        <HowToPlaySteps />
         <ol className="space-y-4 list-decimal pl-6">
           <li>
             <strong className="text-white">सही टेबल चुनें।</strong> लॉबी में Classic Teen Patti खोलिए और सबसे कम boot वाली
@@ -263,7 +250,7 @@ export default function TeenPattiMasterKaiseKhele() {
         </ul>
         <p>
           और गहरी रणनीति के लिए पढ़ें{" "}
-          <Link href="/blog/teen-patti-master-secrets" className="text-amber-400 underline">Teen Patti Master Pro Secrets</Link>, और पैसे
+          <Link href="/blog/teen-patti-master-game#strategy" className="text-amber-400 underline">Teen Patti Master Strategy Guide</Link>, और पैसे
           पर काबू रखने के लिए हमारी{" "}
           <Link href="/blog/teen-patti-master-loss-recover" className="text-amber-400 underline">लॉस कंट्रोल गाइड</Link>।
         </p>

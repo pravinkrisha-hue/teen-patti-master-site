@@ -48,6 +48,14 @@ const faqs = [
     q: "My withdrawal failed and the money is gone. What should I do?",
     a: "Collect the order ID, date, amount and screenshots, raise a ticket in the app, and ask for the UTR. If the app stops responding or you were tricked into paying, report it on the cyber crime helpline 1930 or cybercrime.gov.in and tell your bank.",
   },
+  {
+    q: "Which payment methods does Teen Patti Master support?",
+    a: "Deposits and withdrawals use Indian payment networks: UPI apps such as Google Pay, PhonePe, Paytm and BHIM, and IMPS bank transfers to an account in your own name.",
+  },
+  {
+    q: "Money left my bank but the chips were not added. What now?",
+    a: "Wait 10 to 15 minutes, as banks can be slow at busy times. If the chips still have not arrived, copy the 12-digit UTR number from your UPI receipt, open Support inside the app, choose the recharge issue option, and submit the UTR with a screenshot.",
+  },
 ];
 
 export default function TeenPattiMasterWithdrawal() {
@@ -70,18 +78,6 @@ export default function TeenPattiMasterWithdrawal() {
             },
             {
               "@context": "https://schema.org",
-              "@type": "HowTo",
-              name: "How to withdraw money from Teen Patti Master",
-              url: PAGE_URL,
-              step: [
-                { "@type": "HowToStep", name: "Check your withdrawable balance", text: "Open the wallet and see how much is withdrawable, separate from bonus credit." },
-                { "@type": "HowToStep", name: "Add a payout method in your own name", text: "Add a UPI ID or bank account whose name matches your KYC details." },
-                { "@type": "HowToStep", name: "Enter the amount and confirm", text: "Enter an amount within your withdrawable balance and confirm the request." },
-                { "@type": "HowToStep", name: "Save the order ID", text: "Take a screenshot of the order ID and wait for the status to change to completed." },
-              ],
-            },
-            {
-              "@context": "https://schema.org",
               "@type": "FAQPage",
               mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
             },
@@ -100,7 +96,7 @@ export default function TeenPattiMasterWithdrawal() {
           Winning chips is the easy part. Getting money from the app into your bank account is where most questions — and
           most scams — happen. This guide explains how a Teen Patti Master withdrawal works, why one gets delayed or
           rejected, and exactly what to do when it does. New to the app? Start with our{" "}
-          <Link href="/" className="text-amber-400 underline hover:text-amber-300">Teen Patti Master APK download guide</Link>.
+          <Link href="/" className="text-amber-400 underline hover:text-amber-300">Teen Patti Master APK download guide</Link>. Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-withdrawal-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti Master withdrawal kaise kare</Link>.
         </p>
         <div className="flex justify-center">
           <Image
@@ -120,9 +116,8 @@ export default function TeenPattiMasterWithdrawal() {
         <p>
           Open the Withdraw section, add a UPI ID or bank account <strong>in your own name</strong>, enter an amount within
           your <strong>withdrawable</strong> balance (not bonus credit), confirm, and save the order ID. Most problems come from
-          a name mismatch, unfinished KYC, or trying to withdraw bonus money. Since India&apos;s 2025 Online Gaming Act, banks and
-          payment apps may also block money-game payouts, so some failures can&apos;t be fixed by the app. And remember: a genuine
-          app never asks you to pay anything to release a withdrawal.
+          a name mismatch, unfinished KYC, or trying to withdraw bonus money. And remember: a genuine app never asks you to pay
+          anything to release a withdrawal.
         </p>
       </section>
 
@@ -157,7 +152,7 @@ export default function TeenPattiMasterWithdrawal() {
           usually comes with a wagering requirement — you have to bet a multiple of it before it turns into real, withdrawable money.
           Until then it sits in your wallet but can&apos;t be cashed out. Our{" "}
           <Link href="/blog/teen-patti-master-welcome-bonus" className="text-amber-400 underline">welcome bonus guide</Link> explains
-          how wagering works, and the <Link href="/blog/teen-patti-master-51-bonus" className="text-amber-400 underline">₹51 bonus guide</Link>{" "}
+          how wagering works, and the <Link href="/blog/teen-patti-master-welcome-bonus" className="text-amber-400 underline">₹51 bonus guide</Link>{" "}
           covers the sign-up credit.
         </p>
       </section>
@@ -186,6 +181,12 @@ export default function TeenPattiMasterWithdrawal() {
 
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Withdrawal problems and how to fix them</h2>
+        <p>
+          Payout showing pending or failed? Our{" "}
+          <Link href="/blog/teen-patti-master-withdrawal-pending" className="text-amber-400 underline">withdrawal pending or failed guide</Link>{" "}
+          explains each status and how long to wait. For deposits that haven&apos;t arrived, see the{" "}
+          <Link href="/blog/teen-patti-master-add-cash-problem" className="text-amber-400 underline">add cash problem guide</Link>.
+        </p>
         <div className="space-y-3">
           {problems.map((p) => (
             <div key={p.issue} className="bg-slate-900/70 border border-slate-800 rounded-xl p-4">
@@ -234,8 +235,8 @@ export default function TeenPattiMasterWithdrawal() {
         </p>
         <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
           <p>
-            <strong className="text-white">18+ only.</strong> Online money games, their advertising and payments for them are banned in India under the 2025
-          Online Gaming Act, and playing for money carries a real risk of losing it. Read our{" "}
+            <strong className="text-white">18+ only.</strong> Real-money card games carry a risk of losing money, and India passed a central
+            law on online money games in 2025, with some states restricting them further. Check the current position where you live. Read our{" "}
             <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
           </p>
         </div>

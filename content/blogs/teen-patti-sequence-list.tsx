@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import QuickAnswer from "@/app/components/QuickAnswer";
+import HandRankingVisual from "@/app/components/HandRankingVisual";
 
 const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-sequence-list";
 
@@ -77,8 +77,6 @@ export default function TeenPattiSequenceList() {
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
           Teen Patti Sequence List: सभी हाथों की पूरी रैंकिंग (हिंदी में)
         </h1>
-
-        <QuickAnswer slug="teen-patti-sequence-list" />
         <p className="text-base sm:text-lg text-slate-400">
           तीन पत्ती में आधी लड़ाई इस बात की होती है कि आपको पता हो कि आपका हाथ कितना मज़बूत है। कई नए खिलाड़ी कलर को सीक्वेंस से
           बड़ा समझ लेते हैं, या A-2-3 को छोटा मान बैठते हैं — और बेवजह पैसा गंवा देते हैं। इस पेज पर हर हाथ की रैंकिंग, पूरी
@@ -108,6 +106,7 @@ export default function TeenPattiSequenceList() {
 
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">छह हाथ, बड़े से छोटे क्रम में</h2>
+        <HandRankingVisual lang="hi" />
         <p>
           52 पत्तों की गड्डी से तीन पत्तों के कुल <strong className="text-white">22,100</strong> अलग-अलग हाथ बन सकते हैं। नीचे की टेबल
           बताती है कि हर तरह का हाथ इनमें से कितनी बार बनता है — यही वजह है कि ऊपर के हाथ इतने कीमती हैं।
@@ -220,7 +219,7 @@ export default function TeenPattiSequenceList() {
         <p>
           इन मोड्स और रणनीति के बारे में ज़्यादा जानने के लिए{" "}
           <Link href="/blog/teen-patti-master-game" className="text-amber-400 underline">How to Play Teen Patti Master</Link> और{" "}
-          <Link href="/blog/teen-patti-master-secrets" className="text-amber-400 underline">Pro Secrets</Link> पढ़ें।
+          <Link href="/blog/teen-patti-master-game#strategy" className="text-amber-400 underline">Strategy Guide</Link> पढ़ें।
         </p>
       </section>
 

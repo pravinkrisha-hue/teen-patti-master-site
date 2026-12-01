@@ -26,14 +26,14 @@ export default function Footer() {
             </div>
 
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed pr-2">
-              An independent guide to Indian card games: Teen Patti rules, hand odds, APK safety checks and responsible play. We are not the publisher of any app we cover.
+              An independent guide to Indian card games: Teen Patti Master rules, hand rankings, safe APK installation, bonuses and responsible play. We are not the app publisher.
             </p>
 
             <Link
               href="/"
               className="inline-flex items-center gap-2 text-xs font-semibold px-4 py-2 rounded-xl bg-stone-900/90 border border-stone-800 hover:border-amber-400/50 hover:text-white transition"
             >
-              📘 Teen Patti Master Guide
+              📥 Teen Patti Master APK Download Guide
             </Link>
           </div>
 
@@ -43,7 +43,7 @@ export default function Footer() {
               GAMES
             </h3>
             <ul className="space-y-2.5 text-xs text-stone-400 font-medium">
-              <li><Link href="/games/teen-patti-master" className="hover:text-amber-400 transition">Teen Patti</Link></li>
+              <li><Link href="/" className="hover:text-amber-400 transition">Teen Patti</Link></li>
               <li><Link href="/games/rummy-circle" className="hover:text-amber-400 transition">Rummy</Link></li>
               <li><Link href="/games/yono-games" className="hover:text-amber-400 transition">Yono</Link></li>
               <li><Link href="/games/teen-patti-gold" className="hover:text-amber-400 transition">Teen Patti Gold</Link></li>
@@ -61,6 +61,10 @@ export default function Footer() {
               <li><Link href="/hi" hrefLang="hi-IN" className="hover:text-amber-400 transition">टीन पट्टी मास्टर (हिंदी)</Link></li>
               <li><Link href="/blog/teen-patti-master-kaise-khele" className="hover:text-amber-400 transition">Teen Patti Kaise Khele (हिंदी)</Link></li>
               <li><Link href="/blog/teen-patti-master-game" className="hover:text-amber-400 transition">Hand Rankings &amp; Rules</Link></li>
+              <li><Link href="/tools/teen-patti-calculator" className="hover:text-amber-400 transition">Odds Calculator (free)</Link></li>
+              <li><Link href="/tools/hand-rankings-chart" className="hover:text-amber-400 transition">Hand Rankings Chart</Link></li>
+              <li><Link href="/blog/teen-patti-variations" className="hover:text-amber-400 transition">Muflis, AK47 &amp; Joker Rules</Link></li>
+              <li><Link href="/blog/how-to-play-rummy" className="hover:text-amber-400 transition">Rummy Rules</Link></li>
               <li><Link href="/blog/teen-patti-master-vs-rummy" className="hover:text-amber-400 transition">Rummy Sequences</Link></li>
               <li><Link href="/blog/teen-patti-master-offline" className="hover:text-amber-400 transition">Offline Practice</Link></li>
               <li><Link href="/blog/teen-patti-master-loss-recover" className="hover:text-amber-400 transition">Bankroll Rules</Link></li>
@@ -78,7 +82,7 @@ export default function Footer() {
               <li><Link href="/responsible-gaming" className="hover:text-amber-400 transition">Responsible Gaming</Link></li>
               <li><Link href="/privacy-policy" className="hover:text-amber-400 transition">Privacy Policy</Link></li>
               <li><Link href="/blog/teen-patti-master-customer-care" className="hover:text-amber-400 transition">Customer Care</Link></li>
-              <li><Link href="/blog/teen-patti-master-faq" className="hover:text-amber-400 transition">Help &amp; Support</Link></li>
+              <li><Link href="/#faq" className="hover:text-amber-400 transition">Help &amp; FAQ</Link></li>
             </ul>
           </div>
 

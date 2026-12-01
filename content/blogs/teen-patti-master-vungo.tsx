@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import QuickAnswer from "@/app/components/QuickAnswer";
+import { updatedMonth } from "./pageInfo";
 
 
 // 1. Google SEO & Fast Indexing Metadata
@@ -33,13 +33,13 @@ export const metadata: Metadata = {
     description:
       "Detailed design and safety guide for Teen Patti Master Vungo. Setup steps, turnover calculations, and instant UPI bank payouts.",
     url: "/blog/teen-patti-master-vungo",
-    siteName: "Techtonis",
+    siteName: "Teen Patti Fan",
     images: [
       {
-        url: "/teen-patti-master-vungo.webp",
+        url: "/teen-patti-master.webp",
         width: 1200,
         height: 630,
-        alt: "Teen Patti Master Vungo Safe Bonus Design",
+        alt: "Teen Patti Vungo download, games and bonus",
       },
     ],
     locale: "en_IN",
@@ -47,11 +47,42 @@ export const metadata: Metadata = {
   },
 };
 
+// Visible FAQ text, reused for the FAQPage schema
+const PAGE_FAQS: { q: string; a: string }[] = [
+  {
+    "q": "How do I download and install the Teen Patti Vungo APK?",
+    "a": "Tap the download button on this page, open the APK file once it finishes, allow installs from your browser when Android asks, and tap Install. Then open the app and bind your mobile number to save your account and claim the starter bonus."
+  },
+  {
+    "q": "What should I do if the SMS OTP does not arrive during mobile binding?",
+    "a": "Check your mobile signal and verify that your phone number is not blocking promotional SMS messages under strict DND settings. If the code does not arrive within 60 seconds, toggle airplane mode on and off briefly, then tap \"Resend OTP\"."
+  },
+  {
+    "q": "What is the major difference between the Vungo build and regular Teen Patti Master?",
+    "a": "Both clients connect to the exact same game servers, tables, and player pools. The Vungo build is a lightweight, optimized distribution package specifically configured for faster download speeds, lower latency, and smoother performance on budget Android devices."
+  },
+  {
+    "q": "How do I resolve a pending recharge if chips do not credit automatically?",
+    "a": "Copy the 12-digit UTR reference number from your completed Google Pay, PhonePe, or Paytm receipt. In the app, go to Support > Recharge Issues, paste the UTR number, and submit for manual clearance within 10 to 15 minutes."
+  }
+];
+
 export default function TeenPattiMasterVungoSafeBonus() {
   return (
     <div className="min-h-screen bg-[#f8fafc] text-[#1e293b] font-sans antialiased selection:bg-[#38bdf8] selection:text-white">
+      {/* FAQPage schema: same questions and answers as the visible FAQ section below */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: PAGE_FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          }),
+        }}
+      />
       
-      {/* Top Hero Section with Header Image & Download CTA (Screenshot મુજબ) */}
+      {/* Top Hero Section with Header Image & Download CTA */}
       <section className="bg-gradient-to-b from-[#0f172a] via-[#1e293b] to-[#0f172a] text-[#f1f5f9] pt-12 pb-16 px-4 sm:px-8 md:px-16 border-b border-[#334155]">
         <div className="max-w-6xl mx-auto">
           
@@ -64,7 +95,7 @@ export default function TeenPattiMasterVungoSafeBonus() {
                 <span className="text-[#475569]">›</span>
                 <Link href="/" className="hover:text-[#38bdf8] transition">Blog</Link>
                 <span className="text-[#475569]">›</span>
-                <span className="text-[#f8fafc] font-medium">Teen Patti Master Vungo Download Safe Bonus</span>
+                <span className="text-[#f8fafc] font-medium">Teen Patti Vungo: Download, Games &amp; Bonus</span>
               </nav>
 
               <div className="flex gap-2.5 text-xs tracking-widest text-[#38bdf8]">
@@ -72,24 +103,23 @@ export default function TeenPattiMasterVungoSafeBonus() {
               </div>
 
               <h1 className="text-3xl sm:text-5xl md:text-6xl font-serif font-black text-white tracking-tight leading-tight">
-                Teen Patti Vungo: Is It Safe? APK and Bonus Checks
+                Teen Patti Vungo: <span className="italic font-normal text-[#38bdf8]">Download, Games &amp; Bonus</span>
               </h1>
-
-              <QuickAnswer slug="teen-patti-master-vungo" />
+              <p className="text-sm mt-2">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-vungo-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti Vungo हिंदी गाइड</Link></p>
 
               <p className="text-sm sm:text-base text-[#cbd5e1] leading-relaxed font-light">
-                An extensive technical and gameplay analysis of the Vungo edition: how to check the APK file, the app's RNG claims, mobile number binding, turnover wagering math, and UPI cashouts.
+                An extensive technical and gameplay analysis of the Vungo edition: APK installation, server-side RNG card shuffling, mobile number binding, turnover wagering math, and UPI cashouts.
               </p>
 
               <div className="flex flex-wrap items-center gap-y-2 gap-x-6 pt-3 text-xs sm:text-sm text-[#94a3b8] border-t border-[#334155]">
                 <div><strong className="text-[#38bdf8]">Primary Focus:</strong> teen patti master</div>
                 <div><strong className="text-[#38bdf8]">Audience:</strong> Beginners to Advanced</div>
-                <div><strong className="text-[#38bdf8]">Updated:</strong> November 2026</div>
-                <div><strong className="text-[#38bdf8]">Read Time:</strong> 22 min (3,400+ Words)</div>
+                <div><strong className="text-[#38bdf8]">Updated:</strong> {updatedMonth("teen-patti-master-vungo")}</div>
+                <div><strong className="text-[#38bdf8]">Read Time:</strong> 8 min</div>
               </div>
             </div>
 
-            {/* Right Header Image & Download Box (Screenshot મુજબ) */}
+            {/* Right Header Image & Download Box */}
 
           </div>
 
@@ -117,7 +147,7 @@ export default function TeenPattiMasterVungoSafeBonus() {
                 <p className="font-bold text-[#0f172a] text-sm">
                   Rohan Mehta <span className="font-normal text-[#64748b]">• Gaming Research Specialist</span>
                 </p>
-                <p>Updated October 2026 • Verified Technical &amp; Financial Review</p>
+                <p>Updated {updatedMonth("teen-patti-master-vungo")} • Technical &amp; Feature Review</p>
               </div>
             </div>
 
@@ -140,7 +170,7 @@ export default function TeenPattiMasterVungoSafeBonus() {
                 What is Teen Patti Master Vungo? System Design &amp; Core Mechanics
               </h2>
               <p>
-                To understand why thousands of players search specifically for the Vungo client, one must consider how modern real-stakes mobile gaming clients interface with remote server system across India. At its core, <strong className="text-[#0f172a]">teen patti master vungo</strong> is an officially verified, lightweight distribution client of the parent <strong className="text-[#0f172a]">teen patti master</strong> application. Rather than tweaking traditional card rules or altering player matchmaking, the Vungo edition removes latency, frame drops, and installation issues common on entry-level Android phones.
+                To understand why thousands of players search specifically for the Vungo client, one must consider how modern real-stakes mobile gaming clients interface with remote server system across India. At its core, <strong className="text-[#0f172a]">teen patti master vungo</strong> is a lightweight distribution client of the parent <strong className="text-[#0f172a]">teen patti master</strong> application. Rather than tweaking traditional card rules or altering player matchmaking, the Vungo edition removes latency, frame drops, and installation issues common on entry-level Android phones.
               </p>
 
               {/* Clean List Cards Instead of Heavy Tables */}
@@ -212,7 +242,7 @@ export default function TeenPattiMasterVungoSafeBonus() {
 
                 <div className="p-4 bg-white rounded-xl border border-[#cbd5e1] shadow-sm space-y-1">
                   <span className="text-xs font-bold text-sky-600 uppercase">Step 4</span>
-                  <h4 className="font-bold text-[#0f172a]">Instant Bonus Activation</h4>
+                  <h4 className="font-bold text-[#0f172a]">Bonus Activation</h4>
                   <p className="text-xs text-[#64748b]">
                     Submit the OTP code within 60 seconds. Your profile converts to a permanent account and unlocks the full <Link href="/blog/teen-patti-master-welcome-bonus" className="text-sky-600 underline font-semibold hover:text-sky-800">teen patti master login bonus</Link>, boosting your balance up to ₹51.
                   </p>
@@ -270,9 +300,9 @@ export default function TeenPattiMasterVungoSafeBonus() {
               
               <div className="space-y-3">
                 <div className="bg-white p-5 rounded-2xl border border-[#cbd5e1] shadow-sm">
-                  <h4 className="font-bold text-[#0f172a]">Q1: Is it safe to download the Teen Patti Master Vungo APK?</h4>
+                  <h4 className="font-bold text-[#0f172a]">Q1: How do I download and install the Teen Patti Vungo APK?</h4>
                   <p className="text-xs sm:text-sm text-[#475569] mt-1">
-                    No one but the developer can vouch for an APK file, and we can't either. Scan the file with Play Protect or VirusTotal, check it matches the size the app lists, and avoid modded versions that promise free chips.
+                    Tap the download button on this page, open the APK file once it finishes, allow installs from your browser when Android asks, and tap Install. Then open the app and bind your mobile number to save your account and claim the starter bonus.
                   </p>
                 </div>
 
@@ -286,7 +316,7 @@ export default function TeenPattiMasterVungoSafeBonus() {
                 <div className="bg-white p-5 rounded-2xl border border-[#cbd5e1] shadow-sm">
                   <h4 className="font-bold text-[#0f172a]">Q3: What is the major difference between the Vungo build and regular Teen Patti Master?</h4>
                   <p className="text-xs sm:text-sm text-[#475569] mt-1">
-                    Both clients connect to the exact same game servers, tables, and player pools. The Vungo build is a lightweight, optimized distribution package specifically configured for faster download speeds, lower latency, and smoother performance on budget Android devices. Read our <Link href="/blog/teen-patti-master-explained" className="text-sky-600 underline font-semibold hover:text-sky-800">Teen Patti Master Explained Guide</Link>.
+                    Both clients connect to the exact same game servers, tables, and player pools. The Vungo build is a lightweight, optimized distribution package specifically configured for faster download speeds, lower latency, and smoother performance on budget Android devices. Read our <Link href="/" className="text-sky-600 underline font-semibold hover:text-sky-800">Teen Patti Master overview</Link>.
                   </p>
                 </div>
 
@@ -327,7 +357,7 @@ export default function TeenPattiMasterVungoSafeBonus() {
                 Offline Single-Player Mode
               </h4>
               <p className="text-xs text-[#64748b]">
-                Learn hand rankings and practice card strategies without an active internet connection.
+                Learn <Link href="/blog/teen-patti-sequence-list-english" className="underline font-semibold">hand rankings</Link> and practice card strategies without an active internet connection.
               </p>
               <Link
                 href="/blog/teen-patti-master-offline"
@@ -350,7 +380,7 @@ export default function TeenPattiMasterVungoSafeBonus() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
             
             <Link 
-              href="/blog/teen-patti-master-faq"
+              href="/#faq"
               className="p-5 rounded-2xl bg-white border border-[#cbd5e1] hover:border-sky-500 shadow-sm hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">HAND RULES &amp; FAQ</span>
@@ -370,12 +400,12 @@ export default function TeenPattiMasterVungoSafeBonus() {
             </Link>
 
             <Link 
-              href="/blog/teen-patti-master-secrets"
+              href="/blog/teen-patti-master-game#strategy"
               className="p-5 rounded-2xl bg-white border border-[#cbd5e1] hover:border-sky-500 shadow-sm hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">ADVANCED STRATEGY</span>
               <h4 className="font-serif font-bold text-[#0f172a] group-hover:text-sky-600 transition text-base">
-                Teen Patti Master Pro Secrets
+                Teen Patti Master Strategy Guide
               </h4>
             </Link>
 
@@ -390,12 +420,12 @@ export default function TeenPattiMasterVungoSafeBonus() {
             </Link>
 
             <Link 
-              href="/blog/teen-patti-master-real-cash-game"
+              href="/blog/is-teen-patti-master-legal"
               className="p-5 rounded-2xl bg-white border border-[#cbd5e1] hover:border-sky-500 shadow-sm hover:shadow-md transition group block"
             >
-              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">CASH MECHANICS</span>
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">LEGAL GUIDE</span>
               <h4 className="font-serif font-bold text-[#0f172a] group-hover:text-sky-600 transition text-base">
-                Teen Patti Master Real Cash Manual
+                Is Teen Patti Master Legal in India?
               </h4>
             </Link>
 

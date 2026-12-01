@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { updatedMonth } from "./pageInfo";
 
 const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-master-vs-teen-patti-star";
 
@@ -60,13 +61,14 @@ export default function TeenPattiMasterVsStar() {
 
       <header className="space-y-5 border-b border-slate-800 pb-8">
         <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">
-          Comparison • Updated October 2026
+          Comparison • Updated {updatedMonth("teen-patti-master-vs-teen-patti-star")}
         </span>
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
           Teen Patti Master vs Teen Patti Star: Which One Should You Play?
         </h1>
+        <p className="text-sm mt-2">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-vs-teen-patti-star-hindi" hrefLang="hi-IN" className="text-amber-400 underline">यह तुलना हिंदी में पढ़ें</Link></p>
         <p className="text-base sm:text-lg text-slate-400">
-          Both apps deal the same three cards and use the same hand rankings, so on the surface they look almost identical.
+          Both apps deal the same three cards and use the same <Link href="/blog/teen-patti-sequence-list-english" className="underline font-semibold">hand rankings</Link>, so on the surface they look almost identical.
           The real differences are in what else the app offers, how money moves in and out, and how much you can trust what
           you&apos;re installing. This comparison walks through those points honestly — including the things we can&apos;t
           verify for you.
@@ -118,7 +120,7 @@ export default function TeenPattiMasterVsStar() {
         <p className="text-sm text-slate-400">
           App sizes, bonuses and modes change with every update, so treat these as a snapshot, not a promise. Our{" "}
           <Link href="/games/teen-patti-star" className="text-amber-400 underline">Teen Patti Star review</Link> and{" "}
-          <Link href="/games/teen-patti-master" className="text-amber-400 underline">Teen Patti Master review</Link> go deeper on each.
+          <Link href="/" className="text-amber-400 underline">Teen Patti Master guide</Link> go deeper on each.
         </p>
       </section>
 
@@ -131,7 +133,7 @@ export default function TeenPattiMasterVsStar() {
           or the full <Link href="/blog/teen-patti-sequence-list" className="text-amber-400 underline">sequence list in Hindi</Link>.
         </p>
         <p>
-          The difference is what surrounds those tables. Teen Patti Master builds a bigger lobby, with variants such as Muflis
+          The difference is what surrounds those tables. Teen Patti Master builds a bigger lobby, with variants such as <Link href="/blog/teen-patti-variations" className="underline font-semibold">Muflis</Link>
           and AK47 alongside Rummy and fast casino-style rounds. Teen Patti Star leans into the Teen Patti experience itself, with
           VIP lounges and frequent chip rewards. If you get bored of one format quickly, a bigger lobby helps; if you only ever
           play classic Teen Patti, it makes little difference.
@@ -172,7 +174,7 @@ export default function TeenPattiMasterVsStar() {
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Safety: the checks that matter more than the name</h2>
         <ul className="space-y-2 list-disc pl-6">
-          <li>Scan every APK file before installing it, and update through the app itself rather than new download links.</li>
+          <li>Download from one trusted source and stay with it for updates.</li>
           <li>Check the app&apos;s permissions — a card game doesn&apos;t need to read your SMS or control your screen.</li>
           <li>Never pay a &quot;fee&quot; or &quot;tax&quot; to release a withdrawal.</li>
           <li>Ignore &quot;mod&quot;, &quot;hack&quot; or &quot;winning trick&quot; versions of either app.</li>
@@ -210,8 +212,8 @@ export default function TeenPattiMasterVsStar() {
 
       <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
         <p>
-          <strong className="text-white">18+ only.</strong> Online money games, their advertising and payments for them are banned in India under the 2025
-          Online Gaming Act, and playing for money carries a real risk of losing it. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
+          <strong className="text-white">18+ only.</strong> Real-money card games carry a risk of losing money and are restricted in India
+          and some states. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
         </p>
       </div>
     </article>

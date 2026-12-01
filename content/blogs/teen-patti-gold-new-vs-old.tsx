@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import QuickAnswer from "@/app/components/QuickAnswer";
+import { updatedMonth } from "./pageInfo";
 
 
 // 1. SEO-Friendly Metadata for Google Search Console & Fast Indexing
@@ -20,7 +20,6 @@ export const metadata: Metadata = {
     "Teen Patti Master real cash games",
     "Teen Patti Gold legacy build",
     "Teen Patti Gold UI performance",
-    "Teen Patti Master instant withdrawal",
     "Teen Patti Gold RNG fairness",
     "Teen Patti Master card variants",
     "Teen Patti Gold battery consumption",
@@ -37,7 +36,7 @@ export const metadata: Metadata = {
     description:
       "Compare teen patti gold old version vs new version deeply. Discover game-play differences, UI changes, speed tests, safety and a comparison with Teen Patti Master.",
     url: "/blog/teen-patti-gold-new-vs-old",
-    siteName: "Techtonis",
+    siteName: "Teen Patti Gaming Hub",
     images: [
       {
         url: "/teen-patti-gold-old-vs-new.webp",
@@ -82,7 +81,7 @@ const articleSchema = {
       "dateModified": "2026-10-04T00:00:00+05:30",
       "author": {
         "@type": "Person",
-        "name": "Rohan Mehta",
+        "name": "Card Gaming Technical Team",
       },
       "publisher": {
         "@type": "Organization",
@@ -113,7 +112,7 @@ const articleSchema = {
           "name": "Teen Patti Master vs. Teen Patti Gold: Which Is Better?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Depends on your gaming style. The new edition of Teen Patti Gold offers a vast app of entertainment through casual variants. But for players looking for pure card action, lightning-fast hand turnaround, ultra-low data usage and quick Teen Patti Master instant withdrawal processing, Teen Patti Master has a distinct performance edge.",
+            "text": "Depends on your gaming style. The new edition of Teen Patti Gold offers a vast app of entertainment through casual variants. But for players looking for pure card action, lightning-fast hand turnaround, ultra-low data usage and quick Teen Patti Master UPI withdrawals, Teen Patti Master has a distinct performance edge.",
           },
         },
         {
@@ -142,7 +141,7 @@ const articleSchema = {
         },
         {
           "@type": "Question",
-          "name": "Can a novice win real cash tables?",
+          "name": "Can a beginner do well at Teen Patti tables?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes, but in the long run winning is about good bankroll management, knowing your position at the table, and folding the weak hands. Beginners should always try their hands on low stakes tables before trying their luck on higher boot values.",
@@ -191,10 +190,12 @@ export default function TeenPattiGoldOldVsNewPage() {
             <div className="text-sky-400 text-sm tracking-widest">&spades; &hearts; &diams; &clubs;</div>
 
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight font-serif break-words">
-              Teen Patti Gold New vs Old Version: What Changed
+              Teen Patti Gold Old Version <br />
+              <span className="italic font-serif text-sky-400 font-normal text-xl sm:text-3xl block mt-1">
+                vs New Version: Full Comparison 2026
+              </span>
             </h1>
-
-            <QuickAnswer slug="teen-patti-gold-new-vs-old" />
+            <p className="text-sm mt-2">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-gold-new-vs-old-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti Gold new vs old हिंदी में</Link></p>
 
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
               Compare <strong>teen patti gold old version vs new version</strong> deeply. Discover game-play differences, UI changes, speed tests, safety protocols, and a technical comparison with <strong>Teen Patti Master</strong>.
@@ -208,10 +209,10 @@ export default function TeenPattiGoldOldVsNewPage() {
                 <strong className="text-sky-400">Secondary:</strong> Teen Patti Master12
               </span>
               <span className="bg-[#111d33] px-2.5 py-1 rounded-md border border-slate-700/80">
-                <strong className="text-sky-400">Updated:</strong> October 2026
+                <strong className="text-sky-400">Updated:</strong> {updatedMonth("teen-patti-gold-new-vs-old")}
               </span>
               <span className="bg-[#111d33] px-2.5 py-1 rounded-md border border-slate-700/80">
-                <strong className="text-sky-400">Read Time:</strong> 24 min
+                <strong className="text-sky-400">Read Time:</strong> 14 min
               </span>
             </div>
           </div>
@@ -297,7 +298,7 @@ export default function TeenPattiGoldOldVsNewPage() {
                   <td className="p-3.5 font-bold text-white">Withdrawal &amp; Banking</td>
                   <td className="p-3.5 text-slate-300">Manual queues, legacy banking</td>
                   <td className="p-3.5 text-slate-200">Automated UPI and IMPS gateway rails</td>
-                  <td className="p-3.5 text-emerald-400 font-semibold">Teen Patti Master instant withdrawal (5–15 mins)</td>
+                  <td className="p-3.5 text-emerald-400 font-semibold">Teen Patti Master UPI withdrawals</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Anti-Bot &amp; Fair Play</td>
@@ -602,7 +603,7 @@ export default function TeenPattiGoldOldVsNewPage() {
 
           <div className="bg-[#050a12] border border-slate-800 rounded-xl p-3 sm:p-5 overflow-x-auto text-slate-200 font-mono text-[11px] sm:text-sm leading-relaxed shadow-inner">
             <pre className="whitespace-pre-wrap">{`SAFE APK INSTALLATION WORKFLOW:
-1. Scan any APK file with Play Protect or VirusTotal before installing it.
+1. Download the APK from the official link.
 2. Grant 'Install Unknown Apps' only for your browser in Android Security.
 3. Verify permissions: Network only, strictly block SMS/Contacts.
 4. Complete OTP mobile registration to bind cloud wallet balance.`}</pre>
@@ -610,6 +611,36 @@ export default function TeenPattiGoldOldVsNewPage() {
 
           <div className="bg-amber-950/40 border border-amber-500/40 p-3.5 rounded-xl text-amber-200 text-xs sm:text-sm">
             ⚠️ <strong>Critical Security Alert:</strong> Never download unverified &quot;modded,&quot; &quot;cracked,&quot; or &quot;unlimited chips&quot; APK files from third-party social media channels or file-hosting forums. These fake files are usually infected with spyware that can capture banking credentials, read OTPs or compromise device storage.
+          </div>
+        </section>
+
+        {/* Section 10b: Old version checklist (merged from the old-version guide) */}
+        <section id="old-version" className="bg-[#111d33] p-4 sm:p-8 rounded-2xl sm:rounded-3xl border border-slate-800 shadow-xl space-y-3">
+          <h2 className="text-lg sm:text-2xl font-black text-white border-l-4 border-sky-400 pl-3">
+            Teen Patti Gold Old Version: What to Check Before You Install It
+          </h2>
+          <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+            Many players love the classic Teen Patti Gold layout, and older builds still feel fast on low-end phones. To enjoy the old version without surprises, check these three things first:
+          </p>
+          <div className="space-y-3 pt-1">
+            <div className="bg-[#0b1424] p-3.5 rounded-xl border border-slate-800">
+              <strong className="text-white block mb-1 text-sm sm:text-base">1. It still connects to the game servers</strong>
+              <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                Game servers are updated over time, and very old builds may stop loading tables. If you see endless loading or &quot;Server Under Maintenance&quot;, switch to the current version and your account carries over.
+              </p>
+            </div>
+            <div className="bg-[#0b1424] p-3.5 rounded-xl border border-slate-800">
+              <strong className="text-white block mb-1 text-sm sm:text-base">2. Your account is linked to your mobile number</strong>
+              <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                Bind your 10-digit mobile number before switching versions. Your chips and progress then stay safe in your account, whichever build you use.
+              </p>
+            </div>
+            <div className="bg-[#0b1424] p-3.5 rounded-xl border border-slate-800">
+              <strong className="text-white block mb-1 text-sm sm:text-base">3. Buy chips only in the current version</strong>
+              <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                Payment links inside old builds can be out of date. Make purchases in the latest version so every payment lands in your wallet straight away.
+              </p>
+            </div>
           </div>
         </section>
 
@@ -668,7 +699,7 @@ export default function TeenPattiGoldOldVsNewPage() {
                 <span className="text-lg text-sky-400 font-mono ml-2 group-open:rotate-45 transition-transform duration-200">+</span>
               </summary>
               <div className="p-3.5 pt-0 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/60 mt-1">
-                Depends on your gaming style. The new edition of Teen Patti Gold offers a vast app of entertainment through casual variants. But for players looking for pure card action, lightning-fast hand turnaround, ultra-low data usage and quick Teen Patti Master instant withdrawal processing, Teen Patti Master has a distinct performance edge.
+                Depends on your gaming style. The new edition of Teen Patti Gold offers a vast app of entertainment through casual variants. But for players looking for pure card action, lightning-fast hand turnaround, ultra-low data usage and quick Teen Patti Master UPI <Link href="/blog/teen-patti-master-withdrawal" className="underline font-semibold">withdrawals</Link>, Teen Patti Master has a distinct performance edge.
               </div>
             </details>
 
@@ -708,7 +739,7 @@ export default function TeenPattiGoldOldVsNewPage() {
             {/* Q6 */}
             <details className="group bg-[#0b1424] border border-slate-800 rounded-xl overflow-hidden transition-all duration-200">
               <summary className="p-3.5 font-bold text-white flex justify-between items-center cursor-pointer hover:text-sky-400 transition list-none text-xs sm:text-base">
-                <span>Q6. Can a novice win real cash tables?</span>
+                <span>Q6. Can a beginner do well at Teen Patti tables?</span>
                 <span className="text-lg text-sky-400 font-mono ml-2 group-open:rotate-45 transition-transform duration-200">+</span>
               </summary>
               <div className="p-3.5 pt-0 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/60 mt-1">
@@ -745,7 +776,7 @@ export default function TeenPattiGoldOldVsNewPage() {
               <strong>Upgrade to the New Version (2026) if:</strong> You have a modern smartphone, care about high-definition visual polish, demand RNG security, love exciting card variants like Muflis and AK47, and want fast direct UPI/IMPS cashouts.
             </li>
             <li>
-              <strong>Choose Teen Patti Master if:</strong> You want the best of both worlds. <Link href="/" className="text-sky-400 underline font-bold hover:text-sky-300">Teen Patti Master</Link> offers a VIP cardroom look with more game modes. Read our <Link href="/blog/is-teen-patti-master-legal" className="text-sky-400 underline">legal explainer</Link> before playing for money.
+              <strong>Choose Teen Patti Master if:</strong> You want the best of both worlds. <Link href="/" className="text-sky-400 underline font-bold hover:text-sky-300">Teen Patti Master</Link> offers a VIP cardroom look and feel, with a high contrast, low latency and data usage optimised experience, strong player traffic and simple UPI withdrawals.
             </li>
           </ul>
         </section>
@@ -785,7 +816,7 @@ export default function TeenPattiGoldOldVsNewPage() {
                 />
               </div>
               <span className="font-bold text-white text-xs sm:text-base">Teen Patti Gold</span>
-              <Link href="/blog/teen-patti-gold-new-vs-old" className="text-amber-400 hover:text-amber-300 text-xs font-semibold">
+              <Link href="/games/teen-patti-gold" className="text-amber-400 hover:text-amber-300 text-xs font-semibold">
                 Read guide &rarr;
               </Link>
             </div>

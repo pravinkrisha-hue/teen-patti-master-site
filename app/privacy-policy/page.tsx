@@ -2,13 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import InfoPage from "../components/InfoPage";
 import { CONTACT_EMAIL } from "../siteTeam";
+import { SHARE_IMAGE } from "../shareImage";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | Techtonis",
   description:
     "How Techtonis (techtonis.com) handles visitor data, cookies, affiliate links and third-party services.",
   alternates: { canonical: "/privacy-policy" },
-  openGraph: { type: "website", url: "/privacy-policy", title: "Privacy Policy | Techtonis" },
+  openGraph: { type: "website", url: "/privacy-policy", siteName: "Techtonis", locale: "en_IN", title: "Privacy Policy | Techtonis", description: "How Techtonis (techtonis.com) handles visitor data, cookies, affiliate links and third-party services.", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: "Privacy Policy | Techtonis", description: "How Techtonis (techtonis.com) handles visitor data, cookies, affiliate links and third-party services.", images: [SHARE_IMAGE] },
 };
 
 export default function PrivacyPolicyPage() {
@@ -16,8 +18,9 @@ export default function PrivacyPolicyPage() {
     <InfoPage
       title="Privacy Policy"
       intro="This policy explains what information is collected when you visit techtonis.com (Techtonis) and how it is used."
-      updated="16 October 2026"
+      updated="1 December 2026"
     >
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy Policy | Techtonis", "url": "https://www.techtonis.com/privacy-policy", "description": "How Techtonis (techtonis.com) handles visitor data, cookies, affiliate links and third-party services.", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "@id": "https://www.techtonis.com/#website", "name": "Techtonis", "url": "https://www.techtonis.com"}}) }} />
       <section>
         <h2>Information we collect</h2>
         <ul>
@@ -30,8 +33,21 @@ export default function PrivacyPolicyPage() {
       <section>
         <h2>Cookies</h2>
         <p>
-          This site does not set advertising or tracking cookies of its own. Third-party sites you visit through our
-          links may set their own cookies under their own policies.
+          This site does not set advertising cookies. We use Google Analytics to understand which guides are most
+          helpful, so we can keep improving them. Google Analytics sets cookies (named <code>_ga</code>) that count
+          visits, pages viewed and the general region and device type, without telling us who you are. You can learn
+          more in{" "}
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+            how Google uses information from sites that use its services
+          </a>
+          , and you can opt out with the{" "}
+          <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">
+            Google Analytics opt-out browser add-on
+          </a>
+          .
+        </p>
+        <p>
+          Third-party sites you visit through our links may set their own cookies under their own policies.
         </p>
       </section>
 

@@ -17,7 +17,7 @@ const redFlags = [
 const faqs = [
   {
     q: "Is Teen Patti Master APK safe or not?",
-    a: "No one outside the developer can guarantee an APK file. A file that passes the checks below is less risky to install, but it is still an app from outside the Play Store, so Google has not checked it. Copycat and \"mod\" versions are not safe. Beyond the file itself, remember that real-money play carries a financial risk no app check can remove.",
+    a: "The genuine file from a trusted source is generally safe to install as software, but it is still an app from outside the Play Store, so Google has not checked it. Copycat and \"mod\" versions are not safe. Beyond the file itself, remember that real-money play carries a financial risk no app check can remove.",
   },
   {
     q: "How can I tell if Teen Patti Master is real or fake?",
@@ -76,6 +76,12 @@ export default function TeenPattiMasterApkSafeOrFake() {
           YouTube videos promising the &quot;latest&quot; or &quot;VIP&quot; version. Some are the real app. Many are not. This guide shows
           you, step by step, how to tell the difference — and what &quot;safe&quot; really means for an app that handles real money.
         </p>
+        <p className="text-sm">
+          Hindi में पढ़ें:{" "}
+          <Link href="/blog/teen-patti-master-apk-download-hindi" hrefLang="hi-IN" className="text-amber-400 underline">
+            Teen Patti Master APK download (हिंदी गाइड)
+          </Link>
+        </p>
         <div className="flex justify-center">
           <Image
             src="/teen-patti-faq-real.webp"
@@ -92,8 +98,8 @@ export default function TeenPattiMasterApkSafeOrFake() {
       <section className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6 space-y-2">
         <h2 className="text-xl font-bold text-amber-300">The honest short answer</h2>
         <p>
-          No website, including this one, can guarantee an APK file: only the developer can. A file that passes the checks below is lower risk. Copies from
-          random channels and anything labelled &quot;mod&quot; or &quot;hack&quot; are high risk. And even the real app comes with
+          The genuine Teen Patti Master file, from a source you trust, is generally safe to install as software. Copies from
+          random channels and anything labelled &quot;mod&quot; or &quot;hack&quot; are not. And even the real app comes with
           a risk no virus scan can remove: you can lose money. &quot;Safe to install&quot; and &quot;safe with your money&quot; are two
           different questions, and this guide covers both.
         </p>
@@ -126,7 +132,7 @@ export default function TeenPattiMasterApkSafeOrFake() {
           </div>
           <div className="bg-slate-900/70 border border-slate-800 rounded-xl p-4">
             <p className="font-bold text-white">4. The law</p>
-            <p className="text-sm mt-1">India&apos;s 2025 Online Gaming Act bans online money games, their advertising and payments for them, across the country. Read our <Link href="/blog/is-teen-patti-master-legal" className="underline">legal explainer</Link>.</p>
+            <p className="text-sm mt-1">India&apos;s 2025 Online Gaming Act restricts online money games. Check the current position before playing for money.</p>
           </div>
         </div>
       </section>
@@ -135,7 +141,7 @@ export default function TeenPattiMasterApkSafeOrFake() {
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Safe is not the same as legal</h2>
         <p>
           A file can pass every check in this guide and still be a problem where you live. In 2025 India passed a central law,
-          the Promotion and Regulation of Online Gaming Act, which targets online games played for real money, and several
+          the Promotion and Regulation of <Link href="/blog/is-teen-patti-master-legal" className="underline font-semibold">Online Gaming Act</Link>, which targets online games played for real money, and several
           states had their own restrictions before that. The rules and how they are enforced can change, so check the current
           position for your state before you deposit anything. Playing free or practice modes is a different matter from
           staking money.
@@ -220,6 +226,53 @@ export default function TeenPattiMasterApkSafeOrFake() {
         </ul>
       </section>
 
+      <section id="system-requirements" className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Teen Patti Master system requirements and app permissions</h2>
+        <p>
+          Teen Patti Master is a light Android app, so most phones from the last few years run it smoothly. Check these
+          basics before you install:
+        </p>
+        <div className="overflow-x-auto">
+          <table className="w-full text-left text-sm border border-slate-800 rounded-xl overflow-hidden">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr>
+                <th className="p-3">Item</th>
+                <th className="p-3">Minimum</th>
+                <th className="p-3">For the smoothest play</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              <tr>
+                <td className="p-3 font-semibold text-white">Android version</td>
+                <td className="p-3">Android 5.0 or newer</td>
+                <td className="p-3">Android 11 or newer</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-semibold text-white">RAM</td>
+                <td className="p-3">2 GB</td>
+                <td className="p-3">4 GB or more</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-semibold text-white">Free storage</td>
+                <td className="p-3">About 300 MB</td>
+                <td className="p-3">1 GB, so updates install without errors</td>
+              </tr>
+              <tr>
+                <td className="p-3 font-semibold text-white">Internet</td>
+                <td className="p-3">Stable 4G</td>
+                <td className="p-3">5G or Wi-Fi</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          <strong className="text-white">Permissions a card game needs:</strong> internet access, plus notifications and
+          vibration if you want table alerts. Storage access is only needed while the APK file downloads. A card game has no
+          reason to read your SMS, contacts, microphone or camera, so you can leave those switched off in
+          <em> Settings → Apps → Teen Patti Master → Permissions</em>.
+        </p>
+      </section>
+
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">How to protect your money on the real app</h2>
         <ul className="space-y-3 list-disc pl-6">
@@ -284,8 +337,8 @@ export default function TeenPattiMasterApkSafeOrFake() {
 
       <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
         <p>
-          <strong className="text-white">18+ only.</strong> Online money games, their advertising and payments for them are banned in India under the 2025
-          Online Gaming Act, and playing for money carries a real risk of losing it. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
+          <strong className="text-white">18+ only.</strong> Online money games are restricted under India&apos;s 2025
+          Online Gaming Act. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
         </p>
       </div>
     </article>

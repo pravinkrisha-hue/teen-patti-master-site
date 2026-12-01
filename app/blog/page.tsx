@@ -4,10 +4,10 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import DownloadBar from "../components/DownloadBar";
 import { BLOG_CLUSTERS, BLOG_DESCRIPTIONS, blogTitle } from "@/content/blogs/blogMeta";
 import { SITE_URL } from "../siteTeam";
+import { SHARE_IMAGE } from "../shareImage";
 
 const APP_REVIEWS: [string, string][] = [
   ["teen-patti-master", "Teen Patti Master"],
-  ["teen-patti-old-version", "Teen Patti Master Old Version"],
   ["teen-patti-gold", "Teen Patti Gold"],
   ["teen-patti-star", "Teen Patti Star"],
   ["rummy-circle", "Rummy Circle"],
@@ -17,15 +17,15 @@ const APP_REVIEWS: [string, string][] = [
   ["yono-games", "Yono Games"],
 ];
 
-const TITLE = "Teen Patti Guides: Rules, Odds, APK Safety & Legal Status";
+const TITLE = "Teen Patti Master Guides: Download, Bonus, Rules & Tips";
 const DESCRIPTION =
-  "All Techtonis guides to Teen Patti in one place: rules and odds in English and Hindi, APK safety checks, install fixes, bonus terms, withdrawals and the 2025 law.";
+  "All Teen Patti Master guides in one place: safe APK download, install fixes, bonus and withdrawals, rules and strategy in English and Hindi, and comparisons.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/blog" },
-  openGraph: { type: "website", url: "/blog", title: TITLE, description: DESCRIPTION, images: ["/teen-patti-master.webp"] },
+  openGraph: { type: "website", url: "/blog", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
 };
 
 export default function BlogHubPage() {
@@ -51,12 +51,13 @@ export default function BlogHubPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <div className="max-w-5xl mx-auto space-y-10">
         <Breadcrumbs items={[{ name: "Guides", href: "/blog" }]} />
+        <DownloadBar />
 
         <header className="space-y-4 border-b border-slate-800 pb-8">
-          <h1 className="text-3xl sm:text-5xl font-black text-amber-400 leading-tight">Teen Patti Guides</h1>
+          <h1 className="text-3xl sm:text-5xl font-black text-amber-400 leading-tight">Teen Patti Master Guides</h1>
           <p className="text-slate-300 text-base sm:text-lg max-w-3xl">
             Everything we&apos;ve written about Teen Patti Master, grouped by what you&apos;re trying to do. New here? Start
-            with our <Link href="/" className="text-amber-400 underline">Teen Patti Master guide</Link>, then
+            with our <Link href="/" className="text-amber-400 underline">Teen Patti Master APK download guide</Link>, then
             learn the rules in <Link href="/blog/teen-patti-master-game" className="text-amber-400 underline">English</Link>{" "}
             or <Link href="/blog/teen-patti-master-kaise-khele" className="text-amber-400 underline">हिंदी</Link>. Prefer Hindi?
             Read the full <Link href="/hi" hrefLang="hi-IN" className="text-amber-400 underline">टीन पट्टी मास्टर हिंदी गाइड</Link>.
@@ -114,7 +115,6 @@ export default function BlogHubPage() {
             ))}
           </ul>
         </section>
-        <DownloadBar />
       </div>
     </div>
   );

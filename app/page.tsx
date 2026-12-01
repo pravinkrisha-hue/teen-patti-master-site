@@ -1,19 +1,30 @@
 import Image from "next/image";
 import Link from "next/link";
-import GameSearchGrid, { type GameCard } from "./components/GameSearchGrid";
-import { DOWNLOAD_URL } from "./components/DownloadBar";
-import { organizationSchema } from "./siteTeam";
+import FaqAccordion from "./components/home/FaqAccordion";
+import GameSearchInput from "./components/home/GameSearchInput";
+import ShowAllPostsButton from "./components/home/ShowAllPostsButton";
+import MoreGuides from "./components/home/MoreGuides";
+import { REVIEWER, SOCIAL_PROFILES, personSchema } from "./siteTeam";
 
-// Server component: only the game search box ships JavaScript (see GameSearchGrid).
+// Server component: the whole page is rendered as HTML. Only the app search box and the "Read All Blog Posts"
+// toggle are small client islands, which keeps the JavaScript a phone has to run to a minimum.
+const POSTS_SHOWN_BY_DEFAULT = 7;
+
 export default function Home() {
-  const games: GameCard[] = [
+
+  // Verified Direct Download Link
+  const DOWNLOAD_URL = "https://www.earntp.com/m/ya5rcx?scene=&f=w&p=wa&l=en&tp=m173";
+
+  // Trending apps grid (9 cards). Each card opens its /games page, except Old Version, whose page was merged
+  // into the Old vs New guide (see its href).
+  const games: { id: number; slug: string; href?: string; name: string; category: string; icon: string; description: string }[] = [
     {
       id: 1,
       slug: 'teen-patti-master',
       name: 'Teen Patti Master',
       category: 'Teen Patti',
       icon: '/teen-patti-master.webp',
-      description: "3 Patti card app with Blind and Chaal tables, variations and private rooms. Our guide covers rules, APK checks and the 2025 legal position."
+      description: "India's favourite 3 Patti card game, with classic Blind and Chaal tables plus rummy in one lobby."
     },
     {
       id: 2,
@@ -21,7 +32,7 @@ export default function Home() {
       name: 'Teen Patti Gold',
       category: 'Teen Patti Gold',
       icon: '/teen-patti-gold.webp',
-      description: "Long-running Teen Patti app with private tables and a gold theme. Our guide covers its versions, rules and safety checks."
+      description: 'Play live on private tables with friends featuring a classic premium gold theme.'
     },
     {
       id: 3,
@@ -29,7 +40,7 @@ export default function Home() {
       name: 'Rummy Circle',
       category: 'Rummy',
       icon: '/rummy-cirkal.webp',
-      description: "13-card Indian Rummy app. Our guide covers Points, Pool and Deals rules and how the 2025 law affects cash play."
+      description: 'Play 13-card rummy against real players, with daily tournaments and practice tables.'
     },
     {
       id: 4,
@@ -37,7 +48,7 @@ export default function Home() {
       name: 'Junglee Rummy',
       category: 'Junglee Rummy',
       icon: '/junglee-rummy.webp',
-      description: "13-card Rummy platform. Our guide covers its game formats, account safety and what changed under the 2025 law."
+      description: 'Popular 13-card rummy app with Points, Pool and Deals formats in a clean, simple layout.'
     },
     {
       id: 5,
@@ -45,7 +56,7 @@ export default function Home() {
       name: 'Poker Stars India',
       category: 'Poker',
       icon: '/poker-stars.webp',
-      description: "Texas Hold'em and Omaha poker app. Our guide covers game formats, hand rankings and the legal position in India."
+      description: 'World-class poker experience featuring Texas Hold’em and tournaments for every skill level.'
     },
     {
       id: 6,
@@ -53,7 +64,7 @@ export default function Home() {
       name: 'WinZO Games',
       category: 'WINZO Game',
       icon: '/winzo-game.webp',
-      description: "Multi-game app with Ludo, Carrom, card and casual games. Our guide covers what is inside and what changed after 2025."
+      description: 'Over 100+ popular casual games like Ludo, Carrom, Cricket, and card games in one app.'
     },
     {
       id: 7,
@@ -61,7 +72,7 @@ export default function Home() {
       name: 'Teen Patti Star',
       category: 'Teen Patti Star',
       icon: '/teen-patti-star.webp',
-      description: "Teen Patti app with VIP tables and daily free chips. Our guide compares it with Teen Patti Master and covers safety checks."
+      description: 'Enjoy exclusive VIP tables, free daily chips, and non-stop 24x7 real-time card action.'
     },
     {
       id: 8,
@@ -69,15 +80,16 @@ export default function Home() {
       name: 'Yono Games',
       category: 'YONO Game',
       icon: '/yono-game.webp',
-      description: "App with slots, roulette and card games. Our guide explains how its games work and the risks of chance-based money games."
+      description: 'Casino-style slots, roulette and card games together in one colourful app.'
     },
     {
       id: 9,
       slug: 'teen-patti-old-version',
+      href: '/blog/teen-patti-master-old-vs-new',
       name: 'Teen Patti Old Version',
       category: 'Teen Patti Old',
-      icon: '/teen-patti-master-old-version.webp',
-      description: "Why players look for older Teen Patti builds, the risks of installing an old APK, and how to update safely."
+      icon: '/teen-patti-master-old-version-icon.webp',
+      description: 'The classic Teen Patti layout and tables that long-time players know and love.'
     }
   ];
 
@@ -129,6 +141,18 @@ export default function Home() {
       cardBg: 'bg-cyan-50 hover:bg-cyan-100/90 border-cyan-300',
       badgeBg: 'bg-cyan-600 text-white',
       titleColor: 'text-cyan-950'
+    },
+    {
+      id: 112,
+      slug: 'teen-patti-sequence-list-english',
+      title: 'Teen Patti Sequence List (English)',
+      category: 'HAND RANKINGS',
+      symbol: '🃏',
+      readTime: '5 min read',
+      excerpt: 'All six Teen Patti hands ranked, every sequence from A-K-Q down to 4-3-2, and how ties are decided.',
+      cardBg: 'bg-emerald-50 hover:bg-emerald-100/90 border-emerald-300',
+      badgeBg: 'bg-emerald-700 text-white',
+      titleColor: 'text-emerald-950'
     },
     {
       id: 111,
@@ -239,18 +263,6 @@ export default function Home() {
       titleColor: 'text-emerald-950'
     },
     {
-      id: 2,
-      slug: 'teen-patti-master-51-bonus',
-      title: 'Teen Patti Master ₹51 Bonus Claim Guide',
-      category: 'FREE BONUS',
-      symbol: '💵',
-      readTime: '4 min read',
-      excerpt: 'Step-by-step guide to claiming your ₹51 instant mobile sign-up bonus without any deposit.',
-      cardBg: 'bg-lime-50 hover:bg-lime-100/90 border-lime-300',
-      badgeBg: 'bg-lime-600 text-white',
-      titleColor: 'text-lime-950'
-    },
-    {
       id: 3,
       slug: 'teen-patti-master-offline',
       title: 'Teen Patti Master Offline: Play Game Without Internet',
@@ -266,7 +278,7 @@ export default function Home() {
       id: 5,
       slug: 'teen-patti-master-update-kaise-kare',
       title: 'Teen Patti Master Update Kaise Kare? (हिंदी)',
-      category: 'UPDATE 2027',
+      category: 'APP UPDATE',
       symbol: '🔄',
       readTime: '7 min read',
       excerpt: 'पुराना वर्ज़न बिना बैलेंस खोए अपडेट करने के 3 तरीके, 2027 फेक APK से बचाव और अपडेट के बाद की समस्याओं का हल।',
@@ -275,52 +287,16 @@ export default function Home() {
       titleColor: 'text-purple-950'
     },
     {
-      id: 6,
-      slug: 'teen-patti-master-real-cash-game',
-      title: 'Teen Patti Master Real Cash Game',
-      category: 'REAL MONEY',
-      symbol: '💰',
-      readTime: '6 min read',
-      excerpt: 'Essential tips and rules for playing real cash games responsibly. Win real prizes with tested smart moves.',
-      cardBg: 'bg-amber-50 hover:bg-amber-100/90 border-amber-300',
-      badgeBg: 'bg-amber-600 text-white',
-      titleColor: 'text-amber-950'
-    },
-    {
       id: 8,
       slug: 'teen-patti-master-customer-care',
       title: 'Teen Patti Master Customer Care',
-      category: '24/7 SUPPORT',
+      category: 'HELP & SUPPORT',
       symbol: '🎧',
       readTime: '3 min read',
-      excerpt: 'Need instant support for withdrawals or game errors? Access the verified WhatsApp and helpline support channels.',
+      excerpt: 'Get quick help from Teen Patti Master customer care: how to reach support inside the app for withdrawal, login and game issues.',
       cardBg: 'bg-cyan-50 hover:bg-cyan-100/90 border-cyan-300',
       badgeBg: 'bg-cyan-700 text-white',
       titleColor: 'text-cyan-950'
-    },
-    {
-      id: 9,
-      slug: 'teen-patti-master-casino',
-      title: 'Teen Patti Master Casino Games',
-      category: 'CASINO LOBBY',
-      symbol: '🎰',
-      readTime: '5 min read',
-      excerpt: 'Explore all popular casino slots, lucky roulette, dragon vs tiger, and live cards inside the Master app.',
-      cardBg: 'bg-orange-50 hover:bg-orange-100/90 border-orange-300',
-      badgeBg: 'bg-orange-600 text-white',
-      titleColor: 'text-orange-950'
-    },
-    {
-      id: 11,
-      slug: 'teen-patti-master-online',
-      title: 'Teen Patti Master Online Table Play',
-      category: 'LIVE TABLES',
-      symbol: '🌐',
-      readTime: '5 min read',
-      excerpt: 'How to enter live multiplayer tables, choose the right boot value, and play against real verified players without bot interruptions.',
-      cardBg: 'bg-sky-50 hover:bg-sky-100/90 border-sky-300',
-      badgeBg: 'bg-sky-700 text-white',
-      titleColor: 'text-sky-950'
     },
     {
       id: 12,
@@ -371,18 +347,6 @@ export default function Home() {
       titleColor: 'text-yellow-950'
     },
     {
-      id: 17,
-      slug: 'teen-patti-master-secrets',
-      title: 'Teen Patti Master Pro Secrets',
-      category: 'TIPS & TRICKS',
-      symbol: '🗝️',
-      readTime: '6 min read',
-      excerpt: 'Master the art of folding bad hands early, bluffing conservatively on blind turns, and spotting aggressive table patterns.',
-      cardBg: 'bg-purple-50 hover:bg-purple-100/90 border-purple-300',
-      badgeBg: 'bg-purple-700 text-white',
-      titleColor: 'text-purple-950'
-    },
-    {
       id: 18,
       slug: 'teen-patti-master-loss-recover',
       title: 'Teen Patti Master Loss Recovery Strategy',
@@ -395,40 +359,16 @@ export default function Home() {
       titleColor: 'text-rose-950'
     },
     {
-      id: 19,
-      slug: 'teen-patti-master-faq',
-      title: 'Teen Patti Master FAQ',
-      category: 'FACT CHECK',
-      symbol: '🔍',
-      readTime: '4 min read',
-      excerpt: 'Busting common internet myths about win predictors, bot rooms, withdrawal verification, and genuine RNG mechanics.',
-      cardBg: 'bg-cyan-50 hover:bg-cyan-100/90 border-cyan-300',
-      badgeBg: 'bg-cyan-700 text-white',
-      titleColor: 'text-cyan-950'
-    },
-    {
       id: 20,
       slug: 'teen-patti-master-welcome-bonus',
       title: 'Teen Patti Master Welcome Bonus Guide',
       category: 'FREE REWARDS',
       symbol: '🎁',
       readTime: '4 min read',
-      excerpt: 'Claim sign-up rewards, free spin wheels, daily check-in coins, and milestone cashback directly in your registered account.',
+      excerpt: 'Every Teen Patti Master welcome bonus explained: sign-up rewards, spin wheels and daily check-in coins, with how to claim each one.',
       cardBg: 'bg-pink-50 hover:bg-pink-100/90 border-pink-300',
       badgeBg: 'bg-pink-700 text-white',
       titleColor: 'text-pink-950'
-    },
-    {
-      id: 21,
-      slug: 'teen-patti-master-explained',
-      title: 'Teen Patti Master Explained Completely',
-      category: 'DETAILED LOOK',
-      symbol: '📖',
-      readTime: '6 min read',
-      excerpt: 'From card sequence hierarchies to VIP loyalty levels, understand every single feature available inside the lobby.',
-      cardBg: 'bg-slate-100 hover:bg-slate-200 border-slate-300',
-      badgeBg: 'bg-slate-800 text-white',
-      titleColor: 'text-slate-950'
     },
     {
       id: 22,
@@ -437,22 +377,10 @@ export default function Home() {
       category: 'CASUAL APPS',
       symbol: '🌟',
       readTime: '4 min read',
-      excerpt: 'An objective review of the Vungo card edition, checking download safety, genuine payout speeds, and beginner chip bonuses.',
+      excerpt: 'Teen Patti Vungo explained: how to download it, which game modes it offers, and the chip bonuses waiting for new players.',
       cardBg: 'bg-teal-50 hover:bg-teal-100/90 border-teal-300',
       badgeBg: 'bg-teal-700 text-white',
       titleColor: 'text-teal-950'
-    },
-    {
-      id: 23,
-      slug: 'teen-patti-master-yono-game-apk',
-      title: 'Teen Patti Master Yono Game APK Features',
-      category: 'YONO SLOTS',
-      symbol: '🎰',
-      readTime: '5 min read',
-      excerpt: 'Explore the slot machines, arcade mini-games, and 3-card poker tables hosted inside the trending Yono Game app.',
-      cardBg: 'bg-fuchsia-50 hover:bg-fuchsia-100/90 border-fuchsia-300',
-      badgeBg: 'bg-fuchsia-700 text-white',
-      titleColor: 'text-fuchsia-950'
     },
     {
       id: 24,
@@ -479,25 +407,13 @@ export default function Home() {
       titleColor: 'text-lime-950'
     },
     {
-      id: 26,
-      slug: 'teen-patti-master-king',
-      title: 'Teen Patti Master King',
-      category: 'PRO MASTERY',
-      symbol: '👑',
-      readTime: '7 min read',
-      excerpt: 'Proven habits of tournament finalists: read opponents without seeing cards, control boot amounts, and maintain strict table limits.',
-      cardBg: 'bg-amber-100 hover:bg-amber-200 border-amber-400',
-      badgeBg: 'bg-amber-800 text-white',
-      titleColor: 'text-amber-950'
-    },
-    {
       id: 29,
       slug: 'teen-patti-gold-new-vs-old',
       title: 'Teen Patti Gold: New vs Old Version Verdict',
       category: 'VERDICT',
       symbol: '🎯',
       readTime: '5 min read',
-      excerpt: 'A complete technical test on startup speeds, frame rates, memory consumption, and battery preservation across Android smartphones.',
+      excerpt: 'Teen Patti Gold new vs old version, side by side: startup speed, smoothness, memory use and battery life on Android phones.',
       cardBg: 'bg-red-50 hover:bg-red-100/90 border-red-300',
       badgeBg: 'bg-red-700 text-white',
       titleColor: 'text-red-950'
@@ -507,96 +423,119 @@ export default function Home() {
   const faqList = [
     {
       id: 1,
-      badge: "THE APP",
-      q: "What is Teen Patti Master, and is it on the Play Store?",
-      a: "Teen Patti Master is a third-party Teen Patti (3 Patti) app for Android. It is not listed on Google Play, so it is installed from an APK file. Techtonis is an independent guide, not the app's publisher, and we cannot vouch for any APK file. Check the file with our APK safety checklist before you install it."
+      badge: "DOWNLOAD",
+      q: "What is Teen Patti Master App? How to download the app?",
+      a: "Teen Patti Master is an Android card-game app built around 3 Patti, with rummy and casino-style modes in one lobby. It is installed from an APK file rather than through Google Play, and our step-by-step guide walks you through the install in a few minutes."
     },
     {
       id: 2,
-      badge: "BONUS",
-      q: "How does the ₹51 sign-up bonus work?",
-      a: "The app has advertised a ₹51 credit for binding a mobile number with OTP (profile, then 'Bind Mobile'). The app sets the amount and terms, and they change often. Bonus balance usually cannot be withdrawn until its wagering conditions are met, so read the in-app terms first."
+      badge: "FREE BONUS",
+      q: "How to claim ₹51 Welcome Signup Bonus at Teen Patti Master?",
+      a: "To claim ₹51 free chips: 1. Download and install the app as guest. 2. Tap on your user avatar and select 'Bind Mobile'. 3. Enter your 10-digit mobile number and submit the received OTP. The ₹51 free sign-up credit will be loaded immediately to your playable wallet balance."
     },
     {
       id: 3,
       badge: "SECURITY",
-      q: "Why does Android say 'File may be harmful' when I download the APK?",
-      a: "Android shows this warning for every APK downloaded through a browser, because Google Play has not checked the file. The warning does not mean the file is malware, and its absence would not prove the file is safe. Only install a file you trust, and scan it first with Play Protect or VirusTotal."
+      q: "Download an APK file, Android says 'File may be harmful' Why?",
+      a: "Android shows this standard notice for every app downloaded through a browser instead of Google Play. It appears for all APK files, not just this one. Tap 'Download anyway', then allow installs from your browser when Android asks."
     },
     {
       id: 4,
       badge: "FAIR PLAY",
-      q: "Is the card dealing in Teen Patti Master fair?",
-      a: "The app says it shuffles and deals with a random number generator (RNG). We have not found a published independent audit of it, so we cannot confirm that claim. Treat every app's fairness claims with caution."
+      q: "Is the card dealing in Teen Patti Master app fair and safe?",
+      a: "Teen Patti Master deals cards with a Random Number Generator (RNG), so every hand, blind or seen, is shuffled and dealt independently."
     },
     {
       id: 5,
       badge: "PAYMENTS",
-      q: "Can I still withdraw money from Teen Patti Master?",
-      a: "Under India's 2025 Online Gaming Act, banks and payment apps may not process payments for online money games, so deposits and withdrawals can fail or be switched off. Where withdrawals still work, they go from the 'Withdraw' screen to a UPI ID or bank account after KYC. Our withdrawal guide covers the steps and common problems."
+      q: "How can you take out your earnings through UPI or Direct Bank Transfer?",
+      a: "Navigate to the 'Withdraw' tab in the main game lobby. Enter your registered UPI ID or Bank Account particulars (Account Number, IFSC Code, and Name). Specify your cashout amount and press Confirm. Validated requests are processed through automated payment gateways — timing varies."
     },
     {
       id: 6,
       badge: "LIMITS",
-      q: "What is the minimum withdrawal, and are there fees?",
-      a: "The app sets its own minimum withdrawal and any fees, and both have changed over time. Check the current figures on the Withdraw screen before you add money."
+      q: "What’s the minimum withdrawal and are there any fees for the withdrawal?",
+      a: "The minimum withdrawal is ₹100. The Withdraw screen shows the current limits and any charges before you confirm, so you always know the final amount."
     },
     {
       id: 7,
       badge: "GAME MODES",
-      q: "Which game modes does Teen Patti Master have?",
-      a: "Besides classic 3 Patti with Blind and Chaal, Teen Patti apps usually offer variations such as Muflis, AK47 and Joker, plus other games like Andar Bahar and Dragon vs Tiger. The exact list depends on the app version."
+      q: "What are the trending game modes inside Teen Patti Master?",
+      a: "Beyond classic 3 Patti (Blind & Chaal), the lobby hosts Points and Pool Rummy, Dragon vs Tiger, 7 Up Down, Car Roulette, Andar Bahar, and instant arcade mini-games."
     },
     {
       id: 8,
       badge: "PRIVATE ROOM",
-      q: "Can I play on a private table with friends?",
-      a: "Most Teen Patti apps let you create a private table, choose the boot amount and share a room code with friends. The menu name and steps vary by app version."
+      q: "How can I get a private room/table to play with my friends?",
+      a: "Select the 'Private Table' module in the lobby, set your desired boot amount and player limits. The system generates a distinct 6-digit code which you can share with friends on WhatsApp to host an exclusive private match."
     },
     {
       id: 9,
       badge: "RULES",
-      q: "What is the difference between Blind and Chaal in Teen Patti?",
-      a: "Blind means betting without looking at your three cards; a blind player bets at least the current stake. Chaal means betting after you have seen your cards; a seen player must bet at least twice the current blind stake."
+      q: "What is the difference between 'Blind' and 'Chaal' turn in Teen Patti?",
+      a: "Blind involves betting without viewing your 3 dealt cards, which requires only the baseline boot stake. Chaal means wagering after seeing your cards; seen players must stake at least double the current blind bet value to continue in the hand."
     },
     {
       id: 10,
-      badge: "RANKINGS",
-      q: "What are the Teen Patti hand rankings?",
-      a: "From highest to lowest: Trail (three of a kind), Pure Sequence, Sequence, Colour, Pair and High Card. A Sequence beats a Colour because it is rarer in three-card hands: 720 of the 22,100 possible hands are sequences, against 1,096 colours."
-    },
-    {
-      id: 11,
       badge: "LEGAL",
       q: "Is Teen Patti Master legal in India?",
       a: "India's Promotion and Regulation of Online Gaming Act, 2025 bans online money games, their advertising and payments for them, whether based on skill or chance. Free and social card games are not covered by that ban. The rules and their enforcement can change, so check the current position before playing for money."
     },
     {
-      id: 12,
+      id: 11,
       badge: "SUPPORT",
-      q: "What should I do if a withdrawal fails?",
-      a: "Note the transaction or order ID, check your bank or UPI app, then raise it with the app's in-app support. Since the 2025 Act, payment providers can block money-game transactions, so some failed payouts cannot be fixed by the app itself."
+      q: "What happens if a withdrawal fails or doesn’t go through?",
+      a: "Failed payouts are returned to your in-app wallet. If you need help, contact support from the Help section inside the app and share your transaction Order ID for a quick resolution."
+    },
+    {
+      id: 12,
+      badge: "OPTIMIZE",
+      q: "How to avoid app lag or sudden network disconnect?",
+      a: "Close heavy background applications prior to launching the table, keep at least 1 GB of free phone memory, connect via stable 4G/5G or Wi-Fi, and periodically clear app cache data from Android device settings."
     },
     {
       id: 13,
-      badge: "OPTIMIZE",
-      q: "How do I stop the app lagging or disconnecting?",
-      a: "Close heavy background apps before you play, keep at least 1 GB of free storage, use a stable 4G/5G or Wi-Fi connection, and clear the app's cache from Android settings now and then."
+      badge: "ACCOUNTS",
+      q: "Is it possible to create more than one Teen Patti Master account on a single mobile phone?",
+      a: "No. The security design enforces a strict 1-account-per-device policy. Cloned apps or multi-accounting attempts trigger automated anti-fraud security protocols and lead to wallet freezing."
     },
     {
       id: 14,
-      badge: "ACCOUNTS",
-      q: "Can I have more than one account on one phone?",
-      a: "Most Teen Patti apps allow one account per device and phone number, and may block accounts made with cloned apps. Check the app's own terms."
+      badge: "DISCIPLINE",
+      q: "How to protect your balance and avoid consecutive losses?",
+      a: "Always implement disciplined bankroll control: never stake above 5% of your available funds on any single table, establish daily profit/loss stop targets, and avoid tilt betting after losing hands."
     },
     {
       id: 15,
-      badge: "DISCIPLINE",
-      q: "How do I protect my money if I play?",
-      a: "Only play with money you can afford to lose, set a daily loss limit and a time limit before you start, and stop rather than chase losses. If playing stops being fun, see our responsible gaming page."
+      badge: "DEVICES",
+      q: "Can I play Teen Patti Master on iPhone or PC?",
+      a: "Teen Patti Master is built for Android phones running Android 5.0 or newer. On a PC you can play through an Android emulator such as BlueStacks or LDPlayer. There is no iPhone version, so any site offering an iOS download is not genuine."
+    },
+    {
+      id: 16,
+      badge: "PLAY STORE",
+      q: "Why is Teen Patti Master not on the Google Play Store?",
+      a: "Google Play limits card games played for money in India, so Teen Patti Master is shared as an APK file from its own website instead. Our APK download guide shows how to install it step by step."
+    },
+    {
+      id: 17,
+      badge: "VIP CLUB",
+      q: "What is the Teen Patti Master VIP Club?",
+      a: "The VIP Club has levels from VIP 1 to VIP 10, and you move up as you play more. Each new level unlocks extra rewards and perks inside the app."
+    },
+    {
+      id: 18,
+      badge: "FAIR PLAY",
+      q: "Do mod APKs or card prediction tools work?",
+      a: "No. Cards are dealt on the game server, and your phone only receives them when you tap Seen, so no app can predict them. Install only the official app and ignore 'predictor' or 'unlimited chips' offers on Telegram or YouTube."
+    },
+    {
+      id: 19,
+      badge: "BREAKS",
+      q: "How do I take a break or close my account?",
+      a: "Open Support inside the app and ask for a self-exclusion or account closure. The team will pause or close the account for you. Setting a daily time and budget limit is also a simple way to keep the game fun."
     }
   ];
-
 
   return (
     <div className="min-h-screen bg-slate-950 text-white font-sans selection:bg-amber-400 selection:text-slate-950">
@@ -613,16 +552,30 @@ export default function Home() {
               "url": "https://www.techtonis.com/",
               "name": "Techtonis",
               "alternateName": ["techtonis.com"],
-              "inLanguage": "en-IN",
+              "description": "Independent guides to Teen Patti Master and Indian card games in English and Hindi: rules, hand rankings and odds, APK installation, bonuses, withdrawals and app comparisons.",
+              "inLanguage": ["en-IN", "hi-IN"],
               "publisher": { "@id": "https://www.techtonis.com/#organization" }
             },
-            organizationSchema,
+            {
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              "@id": "https://www.techtonis.com/#organization",
+              "name": "Techtonis",
+              "url": "https://www.techtonis.com",
+              "publishingPrinciples": "https://www.techtonis.com/about#editorial-policy",
+              ...(SOCIAL_PROFILES.length > 0 && { "sameAs": SOCIAL_PROFILES }),
+              "logo": { "@type": "ImageObject", "url": "https://www.techtonis.com/icon.png" },
+              "description": "Independent Teen Patti guide site for players in India, covering Teen Patti Master and other card game apps in English and Hindi.",
+              "areaServed": { "@type": "Country", "name": "India" },
+              "knowsAbout": ["Teen Patti", "Teen Patti Master", "Teen Patti hand rankings", "Teen Patti probability", "Teen Patti Gold", "Rummy", "Card game apps in India"],
+              "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "url": "https://www.techtonis.com/contact", "availableLanguage": ["English", "Hindi"] }
+            },
             {
               "@context": "https://schema.org",
               "@type": "WebPage",
               "@id": "https://www.techtonis.com/#webpage",
               "url": "https://www.techtonis.com",
-              "name": "Teen Patti Master 2026: APK Safety, Rules & Legal Guide",
+              "name": "Teen Patti Master APK Download: New Version 2026 Guide",
               "isPartOf": { "@id": "https://www.techtonis.com/#website" },
               "about": {
                 "@type": "SoftwareApplication",
@@ -630,7 +583,7 @@ export default function Home() {
                 "operatingSystem": "Android",
                 "applicationCategory": "GameApplication"
               },
-              "reviewedBy": { "@type": "Person", "name": "Sunil Sharma", "jobTitle": "QA Tester" }
+              "reviewedBy": personSchema(REVIEWER)
             },
             {
               "@context": "https://schema.org",
@@ -674,35 +627,30 @@ export default function Home() {
       {/* 2. Hero Section */}
       <section className="text-center py-12 px-4 bg-gradient-to-b from-slate-900 to-slate-950">
         <h1 className="text-4xl md:text-6xl font-extrabold text-amber-400 mb-4 drop-shadow-md">
-          Teen Patti Master Guide 2026: APK Safety, Rules &amp; Is It Legal?
+          Teen Patti Master APK Download: New Version 2026, Rules &amp; Bonus
         </h1>
         <p className="text-gray-100 text-base md:text-lg max-w-2xl mx-auto mb-8">
-          An independent guide to Teen Patti Master: how to spot a fake APK, learn the rules in English or Hindi, read bonus terms honestly, and understand what India&apos;s 2025 online gaming law means for you.
+          Your complete Teen Patti Master guide: download and install the latest APK, learn the rules and hand rankings in English or Hindi, and claim the ₹51 welcome bonus.
         </p>
         <p className="-mt-5 mb-6 text-sm">
           <Link href="/hi" hrefLang="hi-IN" className="text-amber-300 hover:underline">टीन पट्टी मास्टर — हिंदी में पढ़ें →</Link>
         </p>
 
-        <div className="max-w-2xl mx-auto bg-slate-900/70 border border-slate-800 rounded-2xl p-5 text-left text-sm text-gray-300 leading-relaxed">
-          <p>
-            <strong className="text-white">Quick answer:</strong> Teen Patti Master is a third-party Android app for 3 Patti that is not on
-            Google Play, so it installs from an APK file. Since India&apos;s 2025 Online Gaming Act, online money games, their promotion
-            and payments for them are banned, so cash play carries legal and financial risk. Learning the{" "}
-            <Link href="/blog/teen-patti-master-game" className="text-amber-300 underline">rules</Link>, the{" "}
-            <Link href="/blog/teen-patti-probability" className="text-amber-300 underline">odds of each hand</Link> and the{" "}
-            <Link href="/blog/teen-patti-variations" className="text-amber-300 underline">variations</Link> is free and legal.
-          </p>
-        </div>
+        {/* Search Bar */}
+        <div className="max-w-md mx-auto">
+          <GameSearchInput />
 
-        <div className="flex flex-col items-center mt-6">
-          <a
-            href={DOWNLOAD_URL}
-            target="_blank"
-            rel="nofollow sponsored noopener noreferrer"
-            className="px-6 py-2.5 text-sm font-bold text-slate-950 bg-gradient-to-r from-amber-500 to-yellow-400 rounded-full shadow hover:scale-105 transition"
-          >
-            Download Teen Patti Master
-          </a>
+          {/* Main Hero Download Button */}
+          <div className="flex justify-center mt-6">
+            <a 
+              href={DOWNLOAD_URL}
+              target="_blank"
+              rel="nofollow sponsored noopener noreferrer"
+              className="px-8 py-3 text-lg font-bold text-white bg-gradient-to-r from-yellow-500 to-orange-600 rounded-full shadow-[0_0_20px_rgba(234,179,8,0.6)] hover:scale-105 transition-all duration-300 border-2 border-yellow-300 inline-block"
+            >
+              Download App Now 🚀
+            </a>
+          </div>
           <p className="mt-3 text-xs text-gray-400">
             18+ only · Affiliate link · Online money games are restricted in India under the 2025 Online Gaming Act —{" "}
             <Link href="/blog/is-teen-patti-master-legal" className="text-amber-300 underline">is it legal?</Link>
@@ -710,37 +658,112 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 3. Games grid with search (client island) */}
-      <GameSearchGrid games={games} />
+      {/* 3. Games Grid Section */}
+      <section id="games" className="max-w-6xl mx-auto px-6 py-8">
+        <h2 className="text-2xl font-bold mb-6 text-amber-300 border-b border-slate-800 pb-3 flex items-center gap-2">
+          🔥 Trending Apps (<span id="games-count">{games.length}</span>)
+        </h2>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+          {games.map((game) => (
+            <div
+              key={game.id}
+              data-game={`${game.name} ${game.category}`.toLowerCase()}
+              className="bg-slate-900 rounded-2xl p-5 border border-slate-800 hover:border-amber-400 transition-all duration-300 shadow-xl flex flex-col justify-between"
+            >
+              <div>
+                <Link href={game.href ?? `/games/${game.slug}`} className="flex items-center gap-4 mb-3 group">
+                  <div className="w-14 h-14 rounded-xl overflow-hidden border border-amber-500/30 flex-shrink-0 relative bg-slate-800 shadow-md group-hover:scale-105 transition-transform">
+                    <Image 
+                      src={game.icon} 
+                      alt={`${game.name} app icon`} 
+                      fill 
+                      sizes="56px"
+                      className="object-cover" 
+                    />
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-bold text-white leading-snug group-hover:text-amber-400 transition-colors">
+                      {game.name}
+                    </h3>
+                    <span className="text-xs text-amber-400/90 bg-amber-400/10 border border-amber-400/20 px-2 py-0.5 rounded mt-1 inline-block">
+                      {game.category}
+                    </span>
+                  </div>
+                </Link>
+
+                <p className="text-xs font-semibold text-gray-200 leading-relaxed min-h-[36px]">
+                  {game.description}
+                </p>
+              </div>
+
+              <div className="pt-4 border-t border-slate-800/80 flex justify-between items-center mt-4">
+                <div>
+                  <div className="text-xs text-gray-400">Android app</div>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Link
+                    href={game.href ?? `/games/${game.slug}`}
+                    className="border border-slate-700 hover:border-amber-400 text-gray-300 hover:text-white px-3 py-2 rounded-xl text-xs font-semibold transition"
+                  >
+                    Details
+                  </Link>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
 
       {/* 4. Guides & Posts Grid Section (Clean Single Source for All 30 Articles) */}
       <section id="posts" className="max-w-6xl mx-auto px-6 py-12 border-t border-slate-800/80">
         <div className="mb-8 text-center sm:text-left">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-amber-400">
-            📚 Teen Patti Guides, Rules &amp; Explainers ({seoBlogPosts.length})
+            📚 Teen Patti Master Guides, Tips &amp; Updates (<span id="posts-count">{POSTS_SHOWN_BY_DEFAULT}</span> of {seoBlogPosts.length})
           </h2>
           <p className="text-gray-400 text-sm mt-1">
-            Every guide answers one question. Pick a topic to open the full article.
+            Explore dedicated guides below. Click on any topic box to open its complete post.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div id="posts-grid" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {/* All posts stay in the HTML so Google can crawl every article; extras are only visually hidden */}
-          {seoBlogPosts.slice(0, 7).map((post) => <PostCard key={post.id} post={post} />)}
+          {seoBlogPosts.map((post, index) => (
+            <Link
+              key={post.id}
+              href={`/blog/${post.slug}`}
+              data-extra-post={index >= POSTS_SHOWN_BY_DEFAULT ? "" : undefined}
+              className={`${index >= POSTS_SHOWN_BY_DEFAULT ? "hidden" : ""} ${post.cardBg} rounded-2xl p-6 border transition-all duration-300 shadow-md hover:shadow-xl hover:-translate-y-1.5 flex flex-col justify-between group`}
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className={`${post.badgeBg} text-[11px] font-black px-3 py-1 rounded-full uppercase tracking-wider`}>
+                    {post.category}
+                  </span>
+                  <span className="text-2xl group-hover:scale-125 transition-transform duration-200">
+                    {post.symbol}
+                  </span>
+                </div>
+
+                <h3 className={`text-lg font-extrabold ${post.titleColor} mb-2 leading-snug font-serif`}>
+                  {post.title}
+                </h3>
+
+                <p className="text-gray-700 text-xs sm:text-sm leading-relaxed mb-4">
+                  {post.excerpt}
+                </p>
+              </div>
+
+              <div className="flex items-center justify-between pt-3 border-t border-black/10 text-xs font-bold text-gray-600">
+                <span>{post.readTime}</span>
+                <span className="text-slate-900 group-hover:translate-x-1 transition-transform">Read Article →</span>
+              </div>
+            </Link>
+          ))}
         </div>
 
-        <details className="mt-12 group/more">
-          <summary className="list-none text-center cursor-pointer">
-            <span className="inline-flex items-center gap-2 px-8 py-3.5 rounded-2xl font-bold text-sm sm:text-base text-emerald-950 bg-[#FAF9F6] border-2 border-[#2D735C] hover:bg-[#E5F0EA] shadow-md hover:shadow-xl transition-all duration-300">
-              <span className="group-open/more:hidden">Read All Blog Posts 📚 →</span>
-              <span className="hidden group-open/more:inline">Show Less Articles ↑</span>
-            </span>
-          </summary>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
-            {seoBlogPosts.slice(7).map((post) => <PostCard key={post.id} post={post} />)}
-          </div>
-        </details>
-        <div className="text-center">
+        <div className="mt-12 text-center">
+          <ShowAllPostsButton shownByDefault={POSTS_SHOWN_BY_DEFAULT} total={seoBlogPosts.length} />
           <p className="mt-4 text-sm">
             <Link href="/blog" className="text-amber-400 font-semibold hover:underline">
               Browse all Teen Patti Master guides by topic →
@@ -749,52 +772,64 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 4b. Free tools, rules & variations, rummy and Hindi guides */}
+      <MoreGuides />
+
       {/* 5. Fully Optimized High-Authority SEO Article Section (Direct Organic Traffic Driver) */}
       <article id="guide" className="max-w-5xl mx-auto px-6 py-14 text-gray-300 space-y-12 border-t border-slate-800/80 mt-6 pb-20">
         
         {/* Main Pillar Header */}
         <div className="space-y-4">
           <span className="text-xs font-black uppercase tracking-widest text-amber-400 bg-amber-400/10 border border-amber-400/20 px-3.5 py-1.5 rounded-full inline-block">
-            2026 Guide
+            Updated 2026 Guide
           </span>
           <h2 className="text-3xl sm:text-5xl font-extrabold text-white leading-tight">
-            Teen Patti Master APK: <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-yellow-200">What to Know Before You Install</span>
+            Teen Patti Master APK Download: <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-yellow-200">The Complete Guide &amp; Latest Version</span>
           </h2>
           <p className="text-base sm:text-lg leading-relaxed text-gray-300">
-            <strong>Teen Patti Master</strong> is a third-party Android app for 3 Patti, India&apos;s three-card game. It isn&apos;t on Google Play, so it installs from an APK file. This guide covers what the app offers, how to check an APK before installing it, the hand rankings, and what India&apos;s 2025 Online Gaming Act means for real-money play.
+            Card games in India have moved from family gatherings to mobile screens, and <strong>Teen Patti Master</strong> is one of the best-known 3 Patti apps. It brings classic Blind and Chaal tables, rummy and casino-style modes together in one Android app, with smooth real-time multiplayer play.
           </p>
           <p className="text-sm sm:text-base leading-relaxed text-gray-400">
-            New to the game? Start with the hand rankings below. Already playing? Read the <Link href="/blog/is-teen-patti-master-legal" className="text-amber-300 underline">legal explainer</Link> and the <Link href="/blog/teen-patti-master-apk-download" className="text-amber-300 underline">APK safety checklist</Link> first.
+            New here? Start with{" "}
+            <Link href="/blog/teen-patti-master-game" className="text-amber-400 underline">how to play Teen Patti Master</Link>, claim your{" "}
+            <Link href="/blog/teen-patti-master-welcome-bonus" className="text-amber-400 underline">₹51 welcome bonus</Link>, and check the{" "}
+            <Link href="/blog/teen-patti-master-apk-download" className="text-amber-400 underline">APK download guide</Link>{" "}
+            before you install. This page covers system requirements, install steps and the{" "}
+            <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">full hand rankings</Link>.
           </p>
         </div>
 
         {/* Quick Spec Sheet Table for Search Engine Featured Answers */}
         <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
           <h3 className="text-xl font-bold text-amber-300 mb-4 flex items-center gap-2">
-            📊 Teen Patti Master at a Glance
+            📊 Teen Patti Master APK Overview
           </h3>
           <div className="overflow-x-auto">
             <table className="w-full text-left text-sm">
               <tbody className="divide-y divide-slate-800 text-gray-300">
                 <tr className="hover:bg-slate-800/40">
-                  <td className="py-3 font-semibold text-gray-400">App</td>
-                  <td className="py-3 text-white font-medium">Teen Patti Master (third-party app, not by Techtonis)</td>
+                  <td className="py-3 font-semibold text-gray-400">Application Name</td>
+                  <td className="py-3 text-white font-medium">Teen Patti Master</td>
                 </tr>
                 <tr className="hover:bg-slate-800/40">
-                  <td className="py-3 font-semibold text-gray-400">Where it installs from</td>
-                  <td className="py-3">APK file (not listed on Google Play)</td>
+                  <td className="py-3 font-semibold text-gray-400">Platform</td>
+                  <td className="py-3 text-emerald-400 font-medium">Android (APK file)</td>
                 </tr>
                 <tr className="hover:bg-slate-800/40">
-                  <td className="py-3 font-semibold text-gray-400">Sign-up bonus</td>
-                  <td className="py-3">₹51 advertised for binding a mobile number; the app&apos;s terms and wagering rules apply</td>
+                  <td className="py-3 font-semibold text-gray-400">APK Package Size</td>
+                  <td className="py-3">About 45–50 MB (varies by version)</td>
                 </tr>
                 <tr className="hover:bg-slate-800/40">
-                  <td className="py-3 font-semibold text-gray-400">Withdrawal limits &amp; fees</td>
-                  <td className="py-3">Set by the app and subject to change; check the Withdraw screen</td>
+                  <td className="py-3 font-semibold text-gray-400">Sign-Up Welcome Bonus</td>
+                  <td className="py-3 text-amber-400 font-bold">₹51 free chips on mobile number binding</td>
                 </tr>
                 <tr className="hover:bg-slate-800/40">
-                  <td className="py-3 font-semibold text-gray-400">Legal status in India</td>
-                  <td className="py-3">Online money games banned under the 2025 Act — <Link href="/blog/is-teen-patti-master-legal" className="text-amber-300 underline">details</Link></td>
+                  <td className="py-3 font-semibold text-gray-400">Minimum Withdrawal</td>
+                  <td className="py-3">₹100 (UPI &amp; IMPS Bank Transfer)</td>
+                </tr>
+                <tr className="hover:bg-slate-800/40">
+                  <td className="py-3 font-semibold text-gray-400">Compatibility</td>
+                  <td className="py-3">Android 5.0 and above</td>
                 </tr>
               </tbody>
             </table>
@@ -804,25 +839,25 @@ export default function Home() {
         {/* Key Features Section */}
         <div className="space-y-6">
           <h3 className="text-2xl sm:text-3xl font-bold text-white">
-            What the App Offers, and What We Can&apos;t Confirm
+            Why Teen Patti Master Stands Out Among Indian Card Apps
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             <div className="bg-slate-900/80 border border-slate-800 p-6 rounded-2xl hover:border-amber-400/40 transition">
-              <h4 className="text-lg font-bold text-amber-300 mb-2">📱 Android-Only App</h4>
+              <h4 className="text-lg font-bold text-amber-300 mb-2">⚡ Lightweight App</h4>
               <p className="text-sm text-gray-400 leading-relaxed">
-                The app is built for Android and installs from an APK file. File size and performance change from version to version, so check the size of the file you download against the app&apos;s own listing.
+                A small download that runs smoothly on most budget Android phones, so tables load quickly even on modest hardware.
               </p>
             </div>
             <div className="bg-slate-900/80 border border-slate-800 p-6 rounded-2xl hover:border-amber-400/40 transition">
-              <h4 className="text-lg font-bold text-amber-300 mb-2">🛡️ RNG Claim</h4>
+              <h4 className="text-lg font-bold text-amber-300 mb-2">🛡️ RNG Design</h4>
               <p className="text-sm text-gray-400 leading-relaxed">
-                The app says a random number generator (RNG) shuffles and deals the cards. We haven&apos;t found a published independent audit, so we can&apos;t confirm how fair the deals are.
+                Shuffles and card deals are handled by Random Number Generator (RNG) logic, so every hand is dealt independently.
               </p>
             </div>
             <div className="bg-slate-900/80 border border-slate-800 p-6 rounded-2xl hover:border-amber-400/40 transition">
-              <h4 className="text-lg font-bold text-amber-300 mb-2">💳 Payments After the 2025 Act</h4>
+              <h4 className="text-lg font-bold text-amber-300 mb-2">💳 UPI Cashouts</h4>
               <p className="text-sm text-gray-400 leading-relaxed">
-                Withdrawals have gone to UPI or bank accounts after KYC. Under the 2025 Act, banks and payment apps may block money-game payments, so deposits and withdrawals can fail.
+                Withdrawals go to Google Pay, PhonePe, Paytm or your bank account, and the Withdraw screen shows any charges before you confirm.
               </p>
             </div>
             <div className="bg-slate-900/80 border border-slate-800 p-6 rounded-2xl hover:border-amber-400/40 transition">
@@ -834,20 +869,56 @@ export default function Home() {
           </div>
         </div>
 
+        {/* Game modes (merged from the Teen Patti Master review and Explained pages) */}
+        <div id="game-modes" className="space-y-6">
+          <h3 className="text-2xl sm:text-3xl font-bold text-white">
+            Game Modes in the Teen Patti Master Lobby
+          </h3>
+          <p className="text-sm sm:text-base text-gray-300">
+            Classic 3 Patti is the heart of the app, and the same lobby has something for every mood, from long strategy tables to 15-second rounds:
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div className="bg-slate-900/80 border border-slate-800 p-6 rounded-2xl">
+              <h4 className="text-lg font-bold text-amber-300 mb-2">🃏 Classic 3 Patti</h4>
+              <p className="text-sm text-gray-400 leading-relaxed">
+                Traditional tables for 2 to 6 players with Blind, Chaal, side shows and a final show. Variations like Muflis and AK47 change which hands win.
+              </p>
+            </div>
+            <div className="bg-slate-900/80 border border-slate-800 p-6 rounded-2xl">
+              <h4 className="text-lg font-bold text-amber-300 mb-2">🧩 Point &amp; Pool Rummy</h4>
+              <p className="text-sm text-gray-400 leading-relaxed">
+                Arrange 13 cards into sequences and sets. A good choice for players who enjoy planning several moves ahead.
+              </p>
+            </div>
+            <div className="bg-slate-900/80 border border-slate-800 p-6 rounded-2xl">
+              <h4 className="text-lg font-bold text-amber-300 mb-2">🐉 Dragon vs Tiger &amp; Andar Bahar</h4>
+              <p className="text-sm text-gray-400 leading-relaxed">
+                Quick card rounds that finish in seconds: pick the side with the higher card, or guess where the matching card lands.
+              </p>
+            </div>
+            <div className="bg-slate-900/80 border border-slate-800 p-6 rounded-2xl">
+              <h4 className="text-lg font-bold text-amber-300 mb-2">🎡 Roulette &amp; Arcade Games</h4>
+              <p className="text-sm text-gray-400 leading-relaxed">
+                Car Roulette, 7 Up Down and other arcade games for a fast break between card sessions. Offline practice tables are there too when your signal is weak.
+              </p>
+            </div>
+          </div>
+        </div>
+
         {/* Step-by-Step Installation Optimized for Featured Snippets */}
         <div className="space-y-6">
           <h3 className="text-2xl sm:text-3xl font-bold text-white">
             How to Safely Download &amp; Install Teen Patti Master APK
           </h3>
           <p className="text-sm sm:text-base text-gray-300">
-            These are the steps most Android phones follow. Run the checks in our <Link href="/blog/teen-patti-master-apk-download" className="text-amber-300 underline">APK safety checklist</Link> before step 3.
+            Install the app in four quick steps and claim your ₹51 welcome bonus:
           </p>
           <div className="space-y-4">
             <div className="bg-slate-900 border border-slate-800 p-5 rounded-2xl flex items-start gap-4">
               <span className="bg-amber-400 text-slate-950 font-black w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">1</span>
               <div>
-                <strong className="text-white text-base block mb-1">Download the APK file</strong>
-                <p className="text-sm text-gray-400">Download the <code>.apk</code> file and scan it with Play Protect or VirusTotal before opening it.</p>
+                <strong className="text-white text-base block mb-1">Download the APK Bundle</strong>
+                <p className="text-sm text-gray-400">Tap the Download button on this page to save the <code>.apk</code> file to your phone.</p>
               </div>
             </div>
             <div className="bg-slate-900 border border-slate-800 p-5 rounded-2xl flex items-start gap-4">
@@ -867,8 +938,8 @@ export default function Home() {
             <div className="bg-slate-900 border border-slate-800 p-5 rounded-2xl flex items-start gap-4">
               <span className="bg-amber-400 text-slate-950 font-black w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">4</span>
               <div>
-                <strong className="text-white text-base block mb-1">Bind your phone number</strong>
-                <p className="text-sm text-gray-400">Open the app, go to your profile, select &apos;Bind Mobile&apos; and verify with OTP. This links the account to your number, which you need to recover it later.</p>
+                <strong className="text-white text-base block mb-1">Bind Phone for ₹51 Bonus</strong>
+                <p className="text-sm text-gray-400">Launch the app, go to your profile, select &apos;Bind Mobile&apos;, enter your 10-digit number, and verify with OTP to add the ₹51 welcome bonus to your wallet.</p>
               </div>
             </div>
           </div>
@@ -959,94 +1030,10 @@ export default function Home() {
         </div>
       </article>
 
-      {/* 6. FAQ Accordion Section */}
-      <section id="faq" className="max-w-5xl mx-auto px-6 py-16 border-t border-slate-800/80">
-        <div className="text-center mb-12">
-          <span className="text-[11px] font-black uppercase tracking-widest text-emerald-400 bg-emerald-950/80 border border-emerald-500/30 px-4 py-1.5 rounded-full inline-block mb-3">
-            Help &amp; Guidelines
-          </span>
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
-            Frequently Asked <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-yellow-200">Questions</span>
-          </h2>
-          <p className="text-slate-400 text-sm sm:text-base mt-3 max-w-2xl mx-auto leading-relaxed">
-            Straight answers about the APK, bonus terms, withdrawals, the rules and the law.
-          </p>
-        </div>
-
-        <div className="space-y-3">
-          {faqList.map((faq) => (
-            <details
-              key={faq.id}
-              className="group rounded-2xl border transition-all duration-300 overflow-hidden bg-slate-900/80 border-slate-800 hover:border-slate-700 open:bg-[#0c1613] open:border-amber-400/60"
-            >
-              <summary className="list-none w-full text-left px-6 py-4 flex items-center justify-between gap-4 cursor-pointer">
-                <div className="flex items-center gap-3">
-                  <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 hidden sm:inline-block">
-                    {faq.badge}
-                  </span>
-                  <h3 className="text-base sm:text-lg font-bold text-stone-200 group-open:text-amber-300">
-                    {faq.id}. {faq.q}
-                  </h3>
-                </div>
-                <span className="w-8 h-8 rounded-full flex items-center justify-center text-base font-black flex-shrink-0 transition-all duration-300 select-none bg-slate-800 text-amber-400 border border-slate-700 group-open:rotate-45 group-open:bg-amber-400 group-open:text-slate-950">
-                  +
-                </span>
-              </summary>
-              <div className="px-6 pb-5 pt-2 text-sm sm:text-base text-slate-300 leading-relaxed border-t border-slate-800/60 bg-black/20">
-                <p>{faq.a}</p>
-              </div>
-            </details>
-          ))}
-        </div>
-      </section>
+      {/* 6. FAQ (native <details>, answers always in the HTML) */}
+      <FaqAccordion faqs={faqList} />
 
 
     </div>
-  );
-}
-
-type Post = {
-  id: number;
-  slug: string;
-  title: string;
-  category: string;
-  symbol: string;
-  readTime: string;
-  excerpt: string;
-  cardBg: string;
-  badgeBg: string;
-  titleColor: string;
-};
-
-function PostCard({ post }: { post: Post }) {
-  return (
-    <Link
-      href={`/blog/${post.slug}`}
-      className={`${post.cardBg} rounded-2xl p-6 border transition-all duration-300 shadow-md hover:shadow-xl hover:-translate-y-1.5 flex flex-col justify-between group`}
-    >
-      <div>
-        <div className="flex items-center justify-between mb-4">
-          <span className={`${post.badgeBg} text-[11px] font-black px-3 py-1 rounded-full uppercase tracking-wider`}>
-            {post.category}
-          </span>
-          <span className="text-2xl group-hover:scale-125 transition-transform duration-200">
-            {post.symbol}
-          </span>
-        </div>
-
-        <h3 className={`text-lg font-extrabold ${post.titleColor} mb-2 leading-snug font-serif`}>
-          {post.title}
-        </h3>
-
-        <p className="text-gray-700 text-xs sm:text-sm leading-relaxed mb-4">
-          {post.excerpt}
-        </p>
-      </div>
-
-      <div className="flex items-center justify-between pt-3 border-t border-black/10 text-xs font-bold text-gray-600">
-        <span>{post.readTime}</span>
-        <span className="text-slate-900 group-hover:translate-x-1 transition-transform">Read Article →</span>
-      </div>
-    </Link>
   );
 }

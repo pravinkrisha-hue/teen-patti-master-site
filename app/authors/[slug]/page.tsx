@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import InfoPage from "../../components/InfoPage";
+import { SHARE_IMAGE } from "../../shareImage";
 import { SITE_NAME, SITE_URL, TEAM, authorUrl, personSchema } from "../../siteTeam";
 import { BLOG_CLUSTERS, blogTitle } from "@/content/blogs/blogMeta";
 
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: title },
     description: `${member.name} is the ${member.role} at ${SITE_NAME}. ${member.bio}`.slice(0, 160),
     alternates: { canonical: `/authors/${member.slug}` },
-    openGraph: { type: "profile", url: `/authors/${member.slug}`, title, ...(member.image ? { images: [member.image] } : {}) },
+    openGraph: { type: "profile", url: `/authors/${member.slug}`, title, images: [member.image ?? SHARE_IMAGE] },
   };
 }
 

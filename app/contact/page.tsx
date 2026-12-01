@@ -2,13 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import InfoPage from "../components/InfoPage";
 import { CONTACT_EMAIL, SITE_NAME, SITE_URL } from "../siteTeam";
+import { SHARE_IMAGE } from "../shareImage";
 
 export const metadata: Metadata = {
   title: "Contact Us | Techtonis",
   description:
     "Contact the Techtonis editorial team to report an error in a guide, ask a question or send a business enquiry.",
   alternates: { canonical: "/contact" },
-  openGraph: { type: "website", url: "/contact", title: "Contact Us | Techtonis" },
+  openGraph: { type: "website", url: "/contact", siteName: "Techtonis", locale: "en_IN", title: "Contact Us | Techtonis", description: "Contact the Techtonis editorial team to report an error in a guide, ask a question or send a business enquiry.", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: "Contact Us | Techtonis", description: "Contact the Techtonis editorial team to report an error in a guide, ask a question or send a business enquiry.", images: [SHARE_IMAGE] },
 };
 
 const schema = {
@@ -50,12 +52,25 @@ export default function ContactPage() {
       </section>
 
       <section>
-        <h2>What we cannot help with</h2>
+        <h2>Help with your game account</h2>
         <p>
-          We are an independent guide, not the app operator. We cannot access your game account, wallet, deposits or
-          withdrawals. For account or payment problems, contact the app&apos;s own in-app support — see our{" "}
-          <Link href="/blog/teen-patti-master-customer-care">customer care guide</Link>.
+          We are an independent guide, not the app operator. For your game account, wallet, deposits or withdrawals,
+          the app&apos;s own in-app support is the fastest way to get help, because only they can see your account. Our{" "}
+          <Link href="/blog/teen-patti-master-customer-care">customer care guide</Link> shows exactly where to find it.
         </p>
+      </section>
+
+      <section>
+        <h2>Quick answers in our guides</h2>
+        <p>Most questions we receive are already answered step by step:</p>
+        <ul>
+          <li><Link href="/blog/teen-patti-master-add-cash-problem">Add cash problem</Link>: payment made but chips not added</li>
+          <li><Link href="/blog/teen-patti-master-withdrawal-pending">Withdrawal pending or failed</Link>: what each status means</li>
+          <li><Link href="/blog/teen-patti-master-login">Login problem</Link>: OTP not coming, lost guest ID, changed number</li>
+          <li><Link href="/blog/teen-patti-master-account-blocked">Account blocked</Link>: how to restore access</li>
+          <li><Link href="/blog/teen-patti-master-welcome-bonus">₹51 welcome bonus</Link>: claim steps and wagering</li>
+          <li><Link href="/blog/teen-patti-master-download-guide">App not installed</Link>: fixes for every install message</li>
+        </ul>
       </section>
     </InfoPage>
   );

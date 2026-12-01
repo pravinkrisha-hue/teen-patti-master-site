@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import QuickAnswer from "@/app/components/QuickAnswer";
+import { updatedMonth } from "./pageInfo";
 
 // 0. Download Link Constant
 
@@ -42,11 +42,11 @@ export const metadata: Metadata = {
     description:
       "Compare Teen Patti Master Old and New Version. Check out APK size, RAM performance, HD graphics, security update, gameplay to choose the right card game app.",
     url: "/blog/teen-patti-master-old-vs-new",
-    siteName: "Techtonis",
+    siteName: "TeenPattiMaster",
     type: "article",
     images: [
       {
-        url: "/teen-patti-master-old-vs-new.webp",
+        url: "/teen-patti-master-2026.webp",
         width: 1200,
         height: 675,
         alt: "Teen Patti Master Old vs New Version Comparison Poster",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     title: "Teen Patti Master Old Vs New Version: Which Version To Pick?",
     description:
       "Compare Teen Patti Master Old and New Version. Check out APK size, RAM performance, HD graphics, security update, gameplay to choose the right card game app.",
-    images: ["/teen-patti-master-old-vs-new.webp"],
+    images: ["/teen-patti-master-2026.webp"],
   },
   robots: {
     index: true,
@@ -83,15 +83,15 @@ export default function TeenPattiMasterPage() {
       {
         "@type": "Article",
         "headline":
-          "Teen Patti Master Old Version vs New Version: Ultimate In-Depth Comparison",
+          "Teen Patti Master Old Version vs New Version: Full Comparison",
         "description":
           "Compare Teen Patti Master Old and New Version. Check out APK size, RAM performance, HD graphics, security update, gameplay to choose the right card game app.",
-        "image": "/teen-patti-master-old-vs-new.webp",
+        "image": "/teen-patti-master-2026.webp",
         "datePublished": "2026-09-25",
         "dateModified": "2026-09-25",
         "author": {
-          "@type": "Person",
-          "name": "Rohan Mehta",
+          "@type": "Organization",
+          "name": "TeenPattiMaster",
         },
         "publisher": {
           "@type": "Organization",
@@ -176,15 +176,15 @@ export default function TeenPattiMasterPage() {
           </nav>
 
           {/* ========================================================================= */}
-          {/* FIXED IMAGE CONTAINER: કપાશે નહીં - આખી ઈમેજ ફિટ દેખાશે               */}
+          {/* FIXED IMAGE CONTAINER: the whole image fits without cropping               */}
           {/* ========================================================================= */}
           <div className="w-full max-w-3xl mx-auto rounded-2xl overflow-hidden border border-amber-500/40 shadow-[0_0_40px_rgba(245,158,11,0.25)] bg-[#0d121d]">
             <Image
-              src="/teen-patti-master-old-vs-new.webp"
-              alt="Teen Patti Master Old Version vs New Version Feature Poster"
-              width={1200}
-              height={675}
-              className="w-full h-auto object-contain block"
+              src="/teen-patti-master-2026.webp"
+              alt="Teen Patti Master old version vs new version"
+              width={512}
+              height={512}
+              className="w-full max-w-[512px] mx-auto h-auto object-contain block"
               priority
               sizes="(max-width: 768px) 100vw, 850px"
             />
@@ -193,25 +193,24 @@ export default function TeenPattiMasterPage() {
           {/* Badges */}
           <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-1">
             <span className="text-[11px] font-black uppercase tracking-widest text-amber-300 bg-amber-950/60 border border-amber-500/40 px-3.5 py-1 rounded-full inline-flex items-center gap-1.5">
-              <span>⏱️</span> 10 Min Read
+              <span>⏱️</span> 7 Min Read
             </span>
             <span className="text-[11px] font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-3 py-1 rounded-full inline-flex items-center gap-1">
-              <span>🛡️</span> Verified &amp; Fact-Checked
+              <span>🛡️</span> Version Comparison
             </span>
             <span className="text-[11px] font-bold text-slate-300 bg-slate-800/60 border border-slate-600/30 px-3 py-1 rounded-full inline-flex items-center gap-1">
-              <span>📅</span> Updated 2026 Edition
+              <span>📅</span> Updated {updatedMonth("teen-patti-master-old-vs-new")}
             </span>
           </div>
 
           {/* H1 Heading */}
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight font-serif tracking-tight text-center sm:text-left">
-            Teen Patti Master New vs Old Version: What Changed
+            Teen Patti Master New Version 2026 vs Old Version: What&apos;s New and Which to Install
           </h1>
-
-          <QuickAnswer slug="teen-patti-master-old-vs-new" />
+          <p className="text-sm mt-2">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-old-vs-new-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Old vs new version हिंदी में पढ़ें</Link></p>
 
           <p className="text-slate-300 text-xs sm:text-sm text-center sm:text-left">
-            An exhaustive, modern breakdown of the popular 3-card poker mobile experience[cite: 1]. Learn hand rankings, Muflis &amp; AK47 variants, verified security protocols, and disciplined bankroll habits[cite: 1].
+            Everything about the Teen Patti Master APK new version: what changed from the old version, which one suits your phone, and how to update while keeping your balance. Want the step-by-step update in Hindi? Read <Link href="/blog/teen-patti-master-update-kaise-kare" className="underline font-semibold" hrefLang="hi-IN">Teen Patti Master update kaise kare</Link>. New to the game? Start with the <Link href="/blog/teen-patti-sequence-list-english" className="underline font-semibold">hand rankings</Link>.
           </p>
 
           {/* Download CTA Card Box */}
@@ -221,7 +220,7 @@ export default function TeenPattiMasterPage() {
                 LATEST APK VERSION
               </span>
               <h2 className="text-lg sm:text-xl font-bold text-white mt-1">Get Teen Patti Master Game</h2>
-              <p className="text-xs text-slate-400">Fast downloads, zero bloatware, and optimized for Android 7.0+ handsets.</p>
+              <p className="text-xs text-slate-400">Quick download that runs smoothly on Android 7.0+ phones.</p>
             </div>
           </div>
         </header>
@@ -374,7 +373,7 @@ export default function TeenPattiMasterPage() {
                     <span className="text-emerald-400 font-bold">✓</span> All 15+ game packs and variations
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-400 font-bold">✓</span> Advanced SSL &amp; account security
+                    <span className="text-emerald-400 font-bold">✓</span> Account login with mobile OTP
                   </li>
                 </ul>
               </div>
@@ -485,7 +484,7 @@ export default function TeenPattiMasterPage() {
             </Link>
 
             <Link
-              href="/blog/teen-patti-master-secrets"
+              href="/blog/teen-patti-master-game"
               className="p-4 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
             >
               <h4 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">

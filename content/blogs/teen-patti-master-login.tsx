@@ -48,7 +48,7 @@ export default function TeenPattiMasterLogin() {
               "@type": "Article",
               headline: "Teen Patti Master Login Problem? Fix OTP, Blocked Account & Lost Guest ID",
               url: PAGE_URL,
-              image: "https://www.techtonis.com/teen-pattimaster-app.webp",
+              image: "https://www.techtonis.com/teen-patti-master-2026.webp",
               datePublished: "2026-10-24",
               dateModified: "2026-10-24",
               author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
@@ -73,11 +73,11 @@ export default function TeenPattiMasterLogin() {
         <p className="text-base sm:text-lg text-slate-400">
           Few things are more frustrating than an app that won&apos;t let you in — especially when there&apos;s money in your
           wallet. The good news is that nearly every Teen Patti Master login problem falls into one of six patterns, and most
-          take a couple of minutes to fix. Find yours in the table below, then follow the detailed steps.
+          take a couple of minutes to fix. Find yours in the table below, then follow the detailed steps. Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-login-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti Master login problem (हिंदी)</Link>.
         </p>
         <div className="flex justify-center">
           <Image
-            src="/teen-pattimaster-app.webp"
+            src="/teen-patti-master-2026.webp"
             alt="Fixing Teen Patti Master login and OTP problems"
             width={512}
             height={512}
@@ -159,6 +159,10 @@ export default function TeenPattiMasterLogin() {
           Turn off any VPN, stop using duplicate accounts, and contact support from inside the app with your user ID. Explain
           plainly what happened. Don&apos;t create a new account while the old one is under review — that usually makes it worse.
         </p>
+        <p>
+          Step-by-step restore help is in our{" "}
+          <Link href="/blog/teen-patti-master-account-blocked" className="text-amber-400 underline">Teen Patti Master account blocked guide</Link>.
+        </p>
       </section>
 
       <section className="space-y-4">
@@ -210,8 +214,8 @@ export default function TeenPattiMasterLogin() {
 
       <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
         <p>
-          <strong className="text-white">18+ only.</strong> Online money games, their advertising and payments for them are banned in India under the 2025
-          Online Gaming Act, and playing for money carries a real risk of losing it. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
+          <strong className="text-white">18+ only.</strong> Real-money card games carry a risk of losing money and are restricted in India
+          and some states. Read our <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
         </p>
       </div>
     </article>

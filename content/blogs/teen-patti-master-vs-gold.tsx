@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import QuickAnswer from "@/app/components/QuickAnswer";
+import { updatedMonth } from "./pageInfo";
 
 // 0. Download Link Constant
 
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     description:
       "Teen Patti Master vs Teen Patti Gold. Find out gameplay features, real cash vs chips, speed, security, and game modes to choose your winning platform.",
     url: "/blog/teen-patti-master-vs-gold",
-    siteName: "Techtonis",
+    siteName: "TeenPattiMaster",
     type: "article",
     images: [
       {
@@ -81,15 +81,15 @@ export default function TeenPattiMasterVsGoldPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "Teen Patti Master vs Teen Patti Gold: The Ultimate Head-to-Head Comparison",
+        "headline": "Teen Patti Master vs Teen Patti Gold: Head-to-Head Comparison",
         "description":
           "Teen Patti Master vs Teen Patti Gold. Find out gameplay features, real cash vs chips, speed, security, and game modes to choose your winning platform.",
         "image": "/teen-patti-master-gold.webp",
         "datePublished": "2026-09-25",
         "dateModified": "2026-09-25",
         "author": {
-          "@type": "Person",
-          "name": "Rohan Mehta",
+          "@type": "Organization",
+          "name": "TeenPattiMaster",
         },
         "publisher": {
           "@type": "Organization",
@@ -197,12 +197,12 @@ export default function TeenPattiMasterVsGoldPage() {
                 Get Teen Patti Master App
               </h2>
               <p className="text-xs text-slate-400 max-w-xs">
-                Lightweight, zero bloatware, RNG, and optimized for UPI cashouts.
+                Lightweight app with quick 3 Patti tables and UPI cashouts.
               </p>
               
               {/* Compact Download Button */}
               <span className="text-[11px] text-emerald-400 font-semibold flex items-center gap-1">
-                <span>🔒</span> SSL 256-Bit Encrypted Link
+                <span>🔒</span> Official download link
               </span>
             </div>
           </div>
@@ -210,22 +210,21 @@ export default function TeenPattiMasterVsGoldPage() {
           {/* Badges */}
           <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-1">
             <span className="text-[11px] font-black uppercase tracking-widest text-amber-300 bg-amber-950/60 border border-amber-500/40 px-3.5 py-1 rounded-full inline-flex items-center gap-1.5">
-              <span>⏱️</span> 15 Min Read
+              <span>⏱️</span> 10 Min Read
             </span>
             <span className="text-[11px] font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-3 py-1 rounded-full inline-flex items-center gap-1">
-              <span>🛡️</span> Verified &amp; Fact-Checked
+              <span>🛡️</span> Side-by-Side Comparison
             </span>
             <span className="text-[11px] font-bold text-slate-300 bg-slate-800/60 border border-slate-600/30 px-3 py-1 rounded-full inline-flex items-center gap-1">
-              <span>📅</span> 2026 Edition
+              <span>📅</span> Updated {updatedMonth("teen-patti-master-vs-gold")}
             </span>
           </div>
 
           {/* H1 Heading */}
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight font-serif tracking-tight text-center sm:text-left">
-            Teen Patti Master vs Teen Patti Gold: Full Comparison
+            Teen Patti Master vs Teen Patti Gold: Head-to-Head Comparison
           </h1>
-
-          <QuickAnswer slug="teen-patti-master-vs-gold" />
+          <p className="text-sm mt-2">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-vs-gold-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Master vs Gold तुलना हिंदी में पढ़ें</Link></p>
 
           <p className="text-slate-300 text-xs sm:text-sm text-center sm:text-left">
             The digital mobile card gaming landscape in India has witnessed explosive development over the last decade. Where Christmas family card parties used to take place on the living-room rug, there is now a sophisticated 24/7 digital card app.
@@ -273,7 +272,7 @@ export default function TeenPattiMasterVsGoldPage() {
                     <span className="text-emerald-400 font-bold">✓</span> Fast Table Pacing (10-12s clock)
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-400 font-bold">✓</span> Hardware Encrypted Secure Authentication
+                    <span className="text-emerald-400 font-bold">✓</span> Mobile number login with OTP
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="text-emerald-400 font-bold">✓</span> 15+ Arcade Variants &amp; Tables
@@ -565,7 +564,7 @@ export default function TeenPattiMasterVsGoldPage() {
             </Link>
 
             <Link
-              href="/blog/teen-patti-master-secrets"
+              href="/blog/teen-patti-master-game"
               className="p-4 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
             >
               <h4 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">

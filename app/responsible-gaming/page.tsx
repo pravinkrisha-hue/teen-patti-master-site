@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import InfoPage from "../components/InfoPage";
+import { SHARE_IMAGE } from "../shareImage";
 
 export const metadata: Metadata = {
   title: "Responsible Gaming | Techtonis",
   description:
-    "Play card games safely: 18+ only, what the 2025 Online Gaming Act means, warning signs of problem gaming, practical limits and free helplines.",
+    "Play card games safely: 18+ only, state restrictions in India, warning signs of problem gaming, practical limits and free helplines.",
   alternates: { canonical: "/responsible-gaming" },
-  openGraph: { type: "website", url: "/responsible-gaming", title: "Responsible Gaming | Techtonis" },
+  openGraph: { type: "website", url: "/responsible-gaming", siteName: "Techtonis", locale: "en_IN", title: "Responsible Gaming | Techtonis", description: "Play card games safely: 18+ only, state restrictions in India, warning signs of problem gaming, practical limits and free helplines.", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: "Responsible Gaming | Techtonis", description: "Play card games safely: 18+ only, state restrictions in India, warning signs of problem gaming, practical limits and free helplines.", images: [SHARE_IMAGE] },
 };
 
 export default function ResponsibleGamingPage() {
@@ -17,6 +19,7 @@ export default function ResponsibleGamingPage() {
       intro="Card games should be entertainment, not a way to earn money. Real-money games carry a real risk of losing money. Please read this page before you play."
       updated="16 October 2026"
     >
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "name": "Responsible Gaming | Techtonis", "url": "https://www.techtonis.com/responsible-gaming", "description": "Play card games safely: 18+ only, state restrictions in India, warning signs of problem gaming, practical limits and free helplines.", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "@id": "https://www.techtonis.com/#website", "name": "Techtonis", "url": "https://www.techtonis.com"}}) }} />
       <section className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5">
         <p className="text-white font-bold">18+ only.</p>
         <p className="text-sm mt-1">

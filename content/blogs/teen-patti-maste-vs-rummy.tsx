@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
-import QuickAnswer from "@/app/components/QuickAnswer";
+import { updatedMonth } from "./pageInfo";
 
 
 // 1. Google SEO & Fast Indexing Metadata
@@ -19,7 +19,6 @@ export const metadata: Metadata = {
     "Teen Patti Master real cash games",
     "Teen Patti Master rules guide",
     "Teen Patti Master bonus code",
-    "Teen Patti Master instant withdrawal",
     "Teen Patti Master vs Indian Rummy",
     "Teen Patti Master safe gaming",
     "Teen Patti Master variants",
@@ -32,7 +31,7 @@ export const metadata: Metadata = {
     description:
       "Indian Rummy vs Teen Patti Master in detail. Find out about card rules, mathematical strategies, bankroll security, cashout speeds and types of games.",
     url: "https://www.techtonis.com/blog/teen-patti-master-vs-rummy",
-    siteName: "Techtonis",
+    siteName: "Teen Patti Master",
     type: "article",
     images: [
       {
@@ -114,7 +113,7 @@ export default function TeenPattiMasterVsRummyPage() {
     { tag: "FULL GUIDE", title: "How to Play Teen Patti", href: "/blog/teen-patti-master-game" },
     { tag: "SAFETY", title: "Responsible Gaming", href: "/responsible-gaming" },
     { tag: "OFFLINE", title: "Teen Patti Offline", href: "/blog/teen-patti-master-offline" },
-    { tag: "EARNINGS", title: "Teen Patti Se Paise Kaise Kamaye", href: "/blog/teen-patti-master-real-cash-game" },
+    { tag: "LEGAL", title: "Is Teen Patti Master Legal in India?", href: "/blog/is-teen-patti-master-legal" },
   ];
 
   return (
@@ -138,7 +137,7 @@ export default function TeenPattiMasterVsRummyPage() {
             </div>
             <nav className="tpm-mobile-nav" style={styles.navMenu}>
               <Link href="https://www.techtonis.com" style={styles.navLink}>Home</Link>
-              <Link href="https://www.techtonis.com/games/teen-patti-master" style={styles.navLink}>Teen Patti</Link>
+              <Link href="https://www.techtonis.com/" style={styles.navLink}>Teen Patti</Link>
               <Link href="https://www.techtonis.com/games/rummy-circle" style={styles.navLink}>Rummy</Link>
               <Link href="https://www.techtonis.com/games/yono-games" style={styles.navLink}>Yono</Link>
               <Link href="/blog" style={styles.navLink}>Blog</Link>
@@ -175,24 +174,23 @@ export default function TeenPattiMasterVsRummyPage() {
             </div>
 
             <h1 className="tpm-hero-heading" style={styles.heroTitle}>
-              Teen Patti Master vs Rummy: Which Is Better?
+              Teen Patti Master <span style={{ color: "#f59e0b", fontStyle: "italic" }}>vs Rummy</span>: Rules, Strategy & Cash Win Guide 2026
             </h1>
-
-            <QuickAnswer slug="teen-patti-master-vs-rummy" />
+            <p className="text-sm mt-2">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-vs-rummy-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti vs Rummy हिंदी में</Link></p>
 
             <p style={styles.heroLead}>
               Detailed analytical comparison of Indian Rummy and{" "}
-              <Link href="https://www.techtonis.com/games/teen-patti-master" style={styles.goldInlineLink}>
+              <Link href="https://www.techtonis.com/" style={styles.goldInlineLink}>
                 Teen Patti Master
               </Link>
-              . Explore card rules, combinatorial probability, bankroll security, and cashout speeds across mobile setups.
+              . Explore card rules, combinatorial <Link href="/blog/teen-patti-probability" className="underline font-semibold">probability</Link>, bankroll security, and cashout speeds across mobile setups.
             </p>
 
             <div style={styles.heroMetaPills}>
               <span>Topic: <strong style={{ color: "#f8fafc" }}>Card Strategy</strong></span>
               <span>Level: <strong style={{ color: "#f8fafc" }}>Beginner–Advanced</strong></span>
-              <span>Updated: <strong style={{ color: "#f8fafc" }}>October 2026</strong></span>
-              <span>Read: <strong style={{ color: "#f8fafc" }}>16 min</strong></span>
+              <span>Updated: <strong style={{ color: "#f8fafc" }}>{updatedMonth("teen-patti-master-vs-rummy")}</strong></span>
+              <span>Read: <strong style={{ color: "#f8fafc" }}>7 min</strong></span>
             </div>
 
             {/* Header Image Banner */}
@@ -221,13 +219,13 @@ export default function TeenPattiMasterVsRummyPage() {
                   <strong>Rohan Mehta</strong> • Lead Gaming Editor
                 </div>
                 <div style={styles.authorDate}>
-                  Updated October 2026 • Verified Player Knowledge Base
+                  Updated {updatedMonth("teen-patti-master-vs-rummy")} • Player Knowledge Base
                 </div>
               </div>
             </div>
 
             <p style={styles.paragraphLead}>
-              India’s traditional card gaming culture has transitioned to the mobile platform for good. Diwali card sessions, once reserved for late-night family gatherings, have converted into a non-stop digital environment on smartphones across the nation. In player forums and community groups, search interest centers on two dominant games: 3-card poker, championed by <strong><Link href="https://www.techtonis.com/games/teen-patti-master" style={styles.goldInlineLink}>Teen Patti Master</Link></strong>, and 13-card Indian Rummy (available via platforms like <strong><Link href="https://www.techtonis.com/games/rummy-circle" style={styles.goldInlineLink}>Rummy Circle</Link></strong>).
+              India’s traditional card gaming culture has transitioned to the mobile platform for good. Diwali card sessions, once reserved for late-night family gatherings, have converted into a non-stop digital environment on smartphones across the nation. In player forums and community groups, search interest centers on two dominant games: 3-card poker, championed by <strong><Link href="https://www.techtonis.com/" style={styles.goldInlineLink}>Teen Patti Master</Link></strong>, and 13-card Indian Rummy (available via platforms like <strong><Link href="https://www.techtonis.com/games/rummy-circle" style={styles.goldInlineLink}>Rummy Circle</Link></strong>).
             </p>
 
             {/* Quick Comparison Table */}
@@ -269,7 +267,7 @@ export default function TeenPattiMasterVsRummyPage() {
                   </tr>
                   <tr>
                     <td style={styles.td}><strong>Withdrawal Channels</strong></td>
-                    <td style={styles.td}>Direct IMPS/UPI fast cashout design</td>
+                    <td style={styles.td}>Direct IMPS/UPI withdrawals</td>
                     <td style={styles.td}>Multi-layer bank transfer and NEFT channels</td>
                   </tr>
                   <tr>
@@ -289,7 +287,7 @@ export default function TeenPattiMasterVsRummyPage() {
             {/* Section 1 */}
             <h2 id="teen-patti-master" style={styles.h2}>Teen Patti Master: Fast-Paced Card Combat</h2>
             <p style={styles.paragraph}>
-              <strong>Teen Patti Master</strong> brings the classic South Asian three-card experience directly to touchscreens. It focuses on speed, tactile feedback, and competitive card tables rather than cluttered third-party arcade titles.
+              <strong>Teen Patti Master</strong> brings the classic South Asian three-card experience directly to touchscreens with zero lag. It focuses on speed, tactile feedback, and competitive card tables rather than cluttered third-party arcade titles.
             </p>
             <h3 style={styles.h3}>The 3-Card Engine Foundation</h3>
             <p style={styles.paragraph}>
@@ -311,6 +309,9 @@ export default function TeenPattiMasterVsRummyPage() {
               <li style={styles.li}><strong>Second Sequence (Pure or Impure):</strong> A second run of three or more cards, which can use wild jokers.</li>
               <li style={styles.li}><strong>Valid Sets & Runs:</strong> Remaining cards must be arranged into three- or four-card sets of the same rank across different suits.</li>
             </ul>
+            <p style={styles.paragraph}>
+              For every rule with card pictures, points and tips, see our <Link href="/blog/how-to-play-rummy" className="underline font-semibold">how to play rummy</Link> guide (<Link href="/blog/rummy-kaise-khele" className="underline font-semibold">हिंदी में</Link>).
+            </p>
 
             {/* Section 3: Terminal Box 1 */}
             <h2 id="hand-rankings" style={styles.h2}>Hand Rankings and Winning Conditions Comparison</h2>
@@ -364,7 +365,7 @@ FINAL ACTION:     Card 14 into Finish Slot, 0 points lost.`}
             {/* Section 5: Variants */}
             <h2 id="variants" style={styles.h2}>Game Variants Overview</h2>
             <p style={styles.paragraph}>
-              Beyond classic formats, check out these popular variations available in <strong><Link href="https://www.techtonis.com/games/teen-patti-master" style={styles.goldInlineLink}>Teen Patti Master</Link></strong> and <strong><Link href="https://www.techtonis.com/games/teen-patti-gold" style={styles.goldInlineLink}>Teen Patti Gold</Link></strong>:
+              Beyond classic formats, check out these popular variations available in <strong><Link href="https://www.techtonis.com/" style={styles.goldInlineLink}>Teen Patti Master</Link></strong> and <strong><Link href="https://www.techtonis.com/games/teen-patti-gold" style={styles.goldInlineLink}>Teen Patti Gold</Link></strong>:
             </p>
             <ul style={styles.ul}>
               <li style={styles.li}><strong>Muflis (Lowball):</strong> Hierarchy reverses. The lowest hand (e.g. 5-3-2) beats a trio of Aces.</li>
@@ -423,8 +424,8 @@ FINAL ACTION:     Card 14 into Finish Slot, 0 points lost.`}
               <p style={styles.faqA}>Yes. It utilizes lightweight packets synchronizing raw numerical values rather than heavy graphic layers, ensuring smooth performance on low bandwidth.</p>
             </div>
             <div style={styles.faqCard}>
-              <h4 style={styles.faqQ}>Q3. How do instant withdrawals work?</h4>
-              <p style={styles.faqA}>Winnings are routed directly via IMPS and UPI payment gateways, typically clearing verified accounts in minutes.</p>
+              <h4 style={styles.faqQ}>Q3. How do withdrawals work?</h4>
+              <p style={styles.faqA}>Withdrawals go to your UPI ID or bank account through IMPS, usually within minutes once KYC is complete.</p>
             </div>
             <div style={styles.faqCard}>
               <h4 style={styles.faqQ}>Q4. What is the best hand in Muflis mode?</h4>
