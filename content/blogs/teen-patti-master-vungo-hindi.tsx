@@ -3,20 +3,20 @@ import Link from "next/link";
 
 const features = [
   {
-    title: "हल्की APK फ़ाइल",
-    text: "आम real-money gaming ऐप की फ़ाइल 100 MB से ऊपर चली जाती है। Vungo client का installer सिर्फ़ 45 MB से 55 MB का है, इसलिए कम RAM वाले फ़ोन पर भी जल्दी install होता है और बिना अटके चलता है।",
+    title: "पहले फ़ाइल का size देखें",
+    text: "Download शुरू होने से पहले browser APK का size दिखाता है। उससे लगभग दोगुनी जगह फ़ोन में खाली रखें, ताकि install आराम से पूरा हो।",
   },
   {
-    title: "भारत के servers से तेज़ connection",
-    text: "Vungo client भारत के नज़दीकी servers से जुड़ता है। इससे सामान्य 4G नेटवर्क पर भी table की animations smooth चलती हैं और lag कम महसूस होता है।",
+    title: "अच्छा connection रखें",
+    text: "Online tables के लिए स्थिर 4G, 5G या Wi-Fi चाहिए। Background में चल रहे video और download बंद करने से table बेहतर चलती है।",
   },
   {
-    title: "पत्ते server पर shuffle होते हैं",
-    text: "पत्ते आपके फ़ोन पर नहीं बनते। हर 52 पत्तों की deck cloud server पर RNG (Random Number Generator) से shuffle होती है और encrypted रूप में आती है। आपका फ़ोन पत्ते तभी दिखाता है जब आप Seen बटन दबाते हैं।",
+    title: "पत्ते online बँटते हैं",
+    text: "Online Teen Patti ऐप 52 पत्तों की deck RNG (Random Number Generator) से बाँटते हैं, इसलिए हर हाथ पिछले हाथ से अलग होता है। अपने पत्ते देखने के लिए Seen बटन दबाएँ।",
   },
   {
-    title: "हर chip का हिसाब server पर",
-    text: "हर दाँव, boot और side-pot उसी समय server के ledger में दर्ज होता है। अगर बीच round में फ़ोन की battery ख़त्म हो जाए, call आ जाए या नेटवर्क चला जाए, तब भी आपका table का हिसाब server पर सुरक्षित रहता है।",
+    title: "खेलने से पहले account save करें",
+    text: "पहले अपना मोबाइल नंबर bind करें। इससे chips और progress आपके account से जुड़ जाते हैं और फ़ोन बदलने या reset करने के बाद भी आप दोबारा sign in कर सकते हैं।",
   },
 ];
 
@@ -61,15 +61,15 @@ const safetyRules = [
 const faqs = [
   {
     q: "Teen Patti Vungo APK कैसे download और install करें?",
-    a: "Download बटन दबाएँ, फ़ाइल पूरी होने पर APK खोलें, Android पूछे तो अपने browser को install की अनुमति दें और Install पर tap करें। फिर ऐप खोलकर मोबाइल नंबर bind करें ताकि account save हो जाए और शुरुआती bonus मिल जाए।",
+    a: "Vungo को उसके developer की अपनी website से download करें। फ़ाइल पूरी होने पर APK खोलें, Android पूछे तो अपने browser को install की अनुमति दें और Install पर tap करें। इस पेज का button Teen Patti Master install करता है; install के बाद उसमें मोबाइल नंबर bind करें ताकि account save हो जाए और शुरुआती bonus मिल जाए।",
   },
   {
     q: "Mobile binding के समय SMS OTP नहीं आ रहा, क्या करें?",
     a: "पहले मोबाइल signal देखें और जाँचें कि सख़्त DND setting की वजह से promotional SMS block तो नहीं हैं। 60 सेकंड में code न आए तो airplane mode एक बार on-off करें और फिर Resend OTP दबाएँ।",
   },
   {
-    q: "Vungo version और सामान्य Teen Patti Master में क्या फ़र्क है?",
-    a: "दोनों एक ही game servers, tables और खिलाड़ियों से जुड़ते हैं। Vungo एक हल्का और optimized package है, जो तेज़ download, कम lag और budget Android फ़ोन पर smooth खेल के लिए बनाया गया है।",
+    q: "Teen Patti Vungo और Teen Patti Master की तुलना कैसे करें?",
+    a: "दोनों में 3 पत्तों वाला जाना-पहचाना Teen Patti format है। हर ऐप में file size, game modes और bonus screen देखकर तय करें कि आपके फ़ोन के लिए कौन सा सही है।",
   },
   {
     q: "Recharge किया पर chips नहीं आए, तो क्या करें?",
@@ -105,8 +105,7 @@ export default function TeenPattiMasterVungoHindi() {
         </h1>
         <p className="text-base sm:text-lg text-slate-400">
           दिवाली की रात घर पर खेली जाने वाली Teen Patti अब फ़ोन पर आ गई है, और गुजरात से पंजाब तक लाखों खिलाड़ी रोज़ digital
-          tables पर बैठते हैं। इसी भीड़ में <strong className="text-white">Teen Patti Master Vungo</strong> नाम का हल्का version
-          काफ़ी पसंद किया जा रहा है, ख़ासकर कमज़ोर नेटवर्क और budget फ़ोन वालों में। इस गाइड में जानें कि Vungo क्या है, असली
+          tables पर बैठते हैं। इसी बीच कई खिलाड़ी <strong className="text-white">Teen Patti Master Vungo</strong> भी खोजते हैं। इस गाइड में जानें कि Vungo क्या है, असली
           APK कैसे install करें, मोबाइल नंबर bind करके bonus कैसे लें और account को सुरक्षित कैसे रखें।
         </p>
         <p className="text-sm">
@@ -120,8 +119,7 @@ export default function TeenPattiMasterVungoHindi() {
       <section className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6 space-y-2">
         <h2 className="text-xl font-bold text-amber-300">छोटा जवाब</h2>
         <p>
-          <strong className="text-white">Teen Patti Vungo</strong> असल में Teen Patti Master का ही हल्का client है: वही servers,
-          वही tables और वही खिलाड़ी, बस 45 MB से 55 MB की छोटी APK जो budget Android फ़ोन पर smooth चलती है। Install करने के बाद
+          <strong className="text-white">Teen Patti Vungo</strong> APK से install होने वाला एक Android Teen Patti ऐप है, जिसमें 3 पत्तों वाला जाना-पहचाना format है। Install करने के बाद
           अपना मोबाइल नंबर <strong className="text-white">bind</strong> करें, OTP डालें और login bonus से balance ₹51 तक पहुँच
           जाता है।
         </p>
@@ -130,9 +128,8 @@ export default function TeenPattiMasterVungoHindi() {
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Teen Patti Master Vungo क्या है और कैसे काम करता है</h2>
         <p>
-          Vungo कोई अलग game नहीं है। यह Teen Patti Master ऐप का एक हल्का distribution client है। पत्तों के नियम या खिलाड़ियों की
-          matchmaking में कोई बदलाव नहीं होता; फ़र्क बस इतना है कि सस्ते Android फ़ोन पर आने वाला lag, frame drop और install की
-          दिक्कतें काफ़ी कम हो जाती हैं। इसकी चार ख़ास बातें:
+          Vungo एक Android Teen Patti ऐप का नाम है जो APK फ़ाइल से install होता है। खेल वही 3 पत्तों वाला है जो Teen Patti Master में
+          भी मिलता है। Online Teen Patti ऐप के बारे में चार काम की बातें:
         </p>
         <div className="space-y-3">
           {features.map((f) => (
@@ -173,7 +170,7 @@ export default function TeenPattiMasterVungoHindi() {
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Account सुरक्षित रखने के आसान नियम</h2>
         <p>
-          Vungo का security system खेल पर लगातार नज़र रखता है ताकि हर खिलाड़ी को fair table मिले। आपका account और balance हमेशा
+          आपका account और balance हमेशा
           ठीक रहे, इसके लिए ये तीन बातें याद रखें:
         </p>
         <ul className="space-y-3">

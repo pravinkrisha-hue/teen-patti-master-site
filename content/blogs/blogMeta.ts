@@ -444,7 +444,7 @@ export const SHORT_ANSWERS: Record<string, string> = {
   "teen-patti-master-iphone":
     "Teen Patti Master is made for Android and installs from an APK file, and iPhones install apps only from the App Store, so the APK does not run on an iPhone. The easiest way for an iPhone user to play is on an Android phone or tablet at home; your account moves with your bound mobile number, so you can log in on any Android device with an OTP.",
   "teen-patti-master-vungo":
-    "Teen Patti Vungo is an Android edition of the Teen Patti Master card game. You install it from an APK file, play the familiar 3 Patti tables, and get starter chips once you bind your mobile number with an OTP. This guide covers the download steps, game modes and bonuses.",
+    "Teen Patti Vungo is an Android Teen Patti app. You install it from an APK file, play the familiar 3 Patti tables, and get starter chips once you bind your mobile number with an OTP. This guide covers the download steps, game modes and bonuses.",
 };
 
 // Hindi article <-> English article that covers the same topic (used for hreflang).
