@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: title },
     description: `${member.name} is the ${member.role} at ${SITE_NAME}. ${member.bio}`.slice(0, 160),
     alternates: { canonical: `/authors/${member.slug}` },
-    openGraph: { type: "profile", url: `/authors/${member.slug}`, title, images: [member.image ?? SHARE_IMAGE] },
+    openGraph: { type: "profile", url: `/authors/${member.slug}`, siteName: SITE_NAME, locale: "en_IN", title, images: [member.image ?? SHARE_IMAGE] },
   };
 }
 

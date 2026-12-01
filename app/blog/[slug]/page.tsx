@@ -20,7 +20,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const resolvedParams = await params;
   const slug = decodeURIComponent(resolvedParams.slug).toLowerCase().trim();
-  const ArticleEntry = myArticles[slug];
+  const ArticleEntry = Object.hasOwn(myArticles, slug) ? myArticles[slug] : undefined;
 
   if (!ArticleEntry) {
     return {
@@ -91,7 +91,7 @@ export default async function BlogPostPage({
   const slug = decodeURIComponent(rawSlug).toLowerCase().trim();
 
   // URL pramane je-te article ni file select thashe
-  const rawComponent = myArticles[slug];
+  const rawComponent = Object.hasOwn(myArticles, slug) ? myArticles[slug] : undefined;
 
   if (!rawComponent) {
     notFound();

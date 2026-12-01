@@ -10,16 +10,16 @@ export const PAGE_DATES: Record<string, string> = {
   "/privacy-policy": "2026-11-18",
   "/disclaimer": "2026-11-19",
   "/terms": "2026-11-19",
-  "/games": "2026-11-28",
+  "/games": "2026-12-01",
   "/tools": "2026-11-26"
 };
 
 export const BLOG_DATES: Record<string, string> = {
-  "teen-patti-gold-new-vs-old": "2026-11-26",
-  "teen-patti-gold-new-vs-old-hindi": "2026-11-26",
-  "teen-patti-master-loss-recover": "2026-11-26",
+  "teen-patti-gold-new-vs-old": "2026-12-01",
+  "teen-patti-gold-new-vs-old-hindi": "2026-12-01",
+  "teen-patti-master-loss-recover": "2026-12-01",
   "teen-patti-master-loss-recover-hindi": "2026-11-26",
-  "teen-patti-master-vs-gold": "2026-11-26",
+  "teen-patti-master-vs-gold": "2026-12-01",
   "teen-patti-master-vs-gold-hindi": "2026-11-26",
   "teen-patti-master-old-vs-new": "2026-11-26",
   "teen-patti-master-old-vs-new-hindi": "2026-11-26",
@@ -27,7 +27,7 @@ export const BLOG_DATES: Record<string, string> = {
   "teen-patti-master-vungo-hindi": "2026-11-26",
   "teen-patti-master-vs-rummy": "2026-11-26",
   "teen-patti-master-vs-rummy-hindi": "2026-11-26",
-  "teen-patti-master-vs-yono-game": "2026-11-26",
+  "teen-patti-master-vs-yono-game": "2026-12-01",
   "teen-patti-master-vs-yono-game-hindi": "2026-11-26",
   "teen-patti-master-welcome-bonus": "2026-11-18",
   "teen-patti-master-update-kaise-kare": "2026-11-17",

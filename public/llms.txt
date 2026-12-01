@@ -15,6 +15,8 @@
 ## Free tools
 - [Teen Patti Odds Calculator](https://www.techtonis.com/tools/teen-patti-calculator): Pick 3 cards to see the hand, the chance of beating one opponent and its rank among all 22,100 hands
 - [Teen Patti Hand Rankings Chart](https://www.techtonis.com/tools/hand-rankings-chart): All six hands with odds, free to embed
+- [Teen Patti Odds Calculator (Hindi)](https://www.techtonis.com/tools/teen-patti-calculator-hindi): The odds calculator in Hindi
+- [Teen Patti Hand Rankings Chart (Hindi)](https://www.techtonis.com/tools/hand-rankings-chart-hindi): All six hands with odds, in Hindi
 
 ## Key facts
 - Teen Patti hand ranking, highest to lowest: Trail (three of a kind) > Pure Sequence > Sequence > Colour > Pair > High Card.
@@ -141,6 +143,8 @@
 - [Responsible Gaming](https://www.techtonis.com/responsible-gaming): 18+, limits and helplines
 - [Contact](https://www.techtonis.com/contact)
 - [Privacy Policy](https://www.techtonis.com/privacy-policy)
+- [Terms of Use](https://www.techtonis.com/terms)
+- [Disclaimer](https://www.techtonis.com/disclaimer)
 
 ## Sitemap
 - [XML sitemap](https://www.techtonis.com/sitemap.xml)

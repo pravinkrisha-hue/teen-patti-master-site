@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/blog" },
-  openGraph: { type: "website", url: "/blog", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
+  openGraph: { type: "website", url: "/blog", siteName: "Techtonis", locale: "en_IN", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
 };
 
 export default function BlogHubPage() {

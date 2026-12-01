@@ -177,31 +177,31 @@ export default function TeenPattiMasterWelcomeBonus() {
               
               <div className="space-y-4 bg-[#f4eee0] p-6 rounded-2xl border border-[#e1d5be]">
                 <div>
-                  <h4 className="font-bold text-[#0b2416]">Step 1: Download the Authentic App Build</h4>
+                  <h3 className="font-bold text-[#0b2416]">Step 1: Download the Authentic App Build</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     Always download the clean APK package from trusted sources. Check our complete <Link href="/" className="text-[#0b2416] font-bold underline hover:text-[#c99738]">Teen Patti Master APK Download Guide</Link> to avoid modified third-party files that strip bonus tracking cookies.
                   </p>
                 </div>
                 <div>
-                  <h4 className="font-bold text-[#0b2416]">Step 2: Enter Guest Mode and Search for the Lobby</h4>
+                  <h3 className="font-bold text-[#0b2416]">Step 2: Enter Guest Mode and Search for the Lobby</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     Once installed, open the app. A temporary Guest ID is auto-generated, and a starter balance of ₹10 to ₹15 is provided for basic table testing.
                   </p>
                 </div>
                 <div>
-                  <h4 className="font-bold text-[#0b2416]">Step 3: Access Profile Settings</h4>
+                  <h3 className="font-bold text-[#0b2416]">Step 3: Access Profile Settings</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     Find the round User Avatar icon at the top left of the main dashboard. Tap on it to open your account settings window.
                   </p>
                 </div>
                 <div>
-                  <h4 className="font-bold text-[#0b2416]">Step 4: Finish Binding Mobile Phone</h4>
+                  <h3 className="font-bold text-[#0b2416]">Step 4: Finish Binding Mobile Phone</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     In the profile window, tap the yellow &quot;Bind Phone&quot; or &quot;Bound&quot; button. Enter your active 10-digit mobile number, define a secure password, and enter the 6-digit SMS OTP code within 60 seconds.
                   </p>
                 </div>
                 <div>
-                  <h4 className="font-bold text-[#0b2416]">Step 5: Real-Time Balance Confirmation</h4>
+                  <h3 className="font-bold text-[#0b2416]">Step 5: Real-Time Balance Confirmation</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     Once verified, the server refreshes your profile status. Your wallet updates to show the complete ₹51 welcome bonus credit.
                   </p>
@@ -266,25 +266,25 @@ export default function TeenPattiMasterWelcomeBonus() {
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf] shadow-sm">
-                  <h4 className="font-bold text-[#0b2416]">1. Dragon vs Tiger (Low Volatility)</h4>
+                  <h3 className="font-bold text-[#0b2416]">1. Dragon vs Tiger (Low Volatility)</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     A fast two-card showdown where odds are near 50:50. Placing conservative ₹10 to ₹20 bets generates betting volume efficiently while protecting your core balance.
                   </p>
                 </div>
                 <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf] shadow-sm">
-                  <h4 className="font-bold text-[#0b2416]">2. Point Rummy (Skill-Based)</h4>
+                  <h3 className="font-bold text-[#0b2416]">2. Point Rummy (Skill-Based)</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     A game of strategy where disciplined players can discard weak hands early (for just 20 points) to preserve their balance over hundreds of deals.
                   </p>
                 </div>
                 <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf] shadow-sm">
-                  <h4 className="font-bold text-[#0b2416]">3. Classic 3 Patti Micro Tables</h4>
+                  <h3 className="font-bold text-[#0b2416]">3. Classic 3 Patti Micro Tables</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     Stick strictly to ₹0.10 to ₹0.50 boot stakes. Fold weak holdings quickly and back strong combinations (pairs, sequences) only. Check our <Link href="/" className="text-[#0b2416] font-bold underline hover:text-[#c99738]">Teen Patti Master hand rankings table</Link> for hand rankings.
                   </p>
                 </div>
                 <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf] shadow-sm">
-                  <h4 className="font-bold text-[#0b2416]">4. Games to Avoid (Mines &amp; Car Roulette)</h4>
+                  <h3 className="font-bold text-[#0b2416]">4. Games to Avoid (Mines &amp; Car Roulette)</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     These games feature attractive multipliers (up to 20x), but an early cold streak can wipe out your ₹51 bonus before meeting turnover goals.
                   </p>
@@ -322,31 +322,31 @@ export default function TeenPattiMasterWelcomeBonus() {
               </h2>
               <div className="space-y-3">
                 <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf]">
-                  <h4 className="font-bold text-[#0b2416]">Q1: Is it possible to get the ₹51 bonus without linking a mobile number?</h4>
+                  <h3 className="font-bold text-[#0b2416]">Q1: Is it possible to get the ₹51 bonus without linking a mobile number?</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     No. Guest accounts receive only a temporary ₹10 to ₹15 test balance. You must verify an active 10-digit mobile number via SMS OTP to unlock the full ₹51 bonus and secure your wallet.
                   </p>
                 </div>
                 <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf]">
-                  <h4 className="font-bold text-[#0b2416]">Q2: What should I do if the SMS OTP does not arrive?</h4>
+                  <h3 className="font-bold text-[#0b2416]">Q2: What should I do if the SMS OTP does not arrive?</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     Verify your cellular connection and ensure your number is not blocking promotional messages. If the code does not arrive within 60 seconds, toggle airplane mode on and off, then tap &quot;Resend OTP&quot;.
                   </p>
                 </div>
                 <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf]">
-                  <h4 className="font-bold text-[#0b2416]">Q3: Do I need to submit ID cards to claim the welcome bonus?</h4>
+                  <h3 className="font-bold text-[#0b2416]">Q3: Do I need to submit ID cards to claim the welcome bonus?</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     Identity documents are not required simply to register and receive the welcome bonus. Standard small cashouts process directly through UPI without paperwork. ID verification is requested only for exceptionally large transactions under financial compliance rules.
                   </p>
                 </div>
                 <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf]">
-                  <h4 className="font-bold text-[#0b2416]">Q4: What is the quickest way to turn the bonus into withdrawable cash?</h4>
+                  <h3 className="font-bold text-[#0b2416]">Q4: What is the quickest way to turn the bonus into withdrawable cash?</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     Play low-variance games like Dragon vs Tiger or micro-boot Classic 3 Patti tables. Keep your bet sizes between 2% and 5% of your total balance to manage variance while steadily meeting turnover requirements.
                   </p>
                 </div>
                 <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf]">
-                  <h4 className="font-bold text-[#0b2416]">Q5: Can I transfer the ₹51 bonus straight to my bank account?</h4>
+                  <h3 className="font-bold text-[#0b2416]">Q5: Can I transfer the ₹51 bonus straight to my bank account?</h3>
                   <p className="text-xs sm:text-sm text-[#4a584e] mt-1">
                     The ₹51 bonus is play credit for the tables. Use it to play matches, and once the app&apos;s wagering requirement is met, your winnings move to your withdrawable balance and can be sent to UPI or your bank.
                   </p>
@@ -408,9 +408,9 @@ export default function TeenPattiMasterWelcomeBonus() {
 
             {/* Offline & Variants Quick Card */}
             <div className="bg-white p-5 rounded-2xl border border-[#dfd5bf] shadow-sm space-y-3">
-              <h4 className="font-serif font-bold text-[#0b2416] text-sm">
+              <h3 className="font-serif font-bold text-[#0b2416] text-sm">
                 Explore More Variants
-              </h4>
+              </h3>
               <p className="text-xs text-[#4a584e]">
                 Practice without internet connection using the offline single-player mode.
               </p>
@@ -439,9 +439,9 @@ export default function TeenPattiMasterWelcomeBonus() {
               className="p-5 rounded-2xl bg-white border border-[#dfd5bf] hover:border-[#c99738] shadow-sm hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">RULES &amp; FAQ</span>
-              <h4 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
+              <h3 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
                 Teen Patti Master FAQ &amp; Rules
-              </h4>
+              </h3>
             </Link>
 
             <Link 
@@ -449,9 +449,9 @@ export default function TeenPattiMasterWelcomeBonus() {
               className="p-5 rounded-2xl bg-white border border-[#dfd5bf] hover:border-[#c99738] shadow-sm hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">STRATEGY</span>
-              <h4 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
+              <h3 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
                 Teen Patti Master Strategy Guide
-              </h4>
+              </h3>
             </Link>
 
             <Link 
@@ -459,9 +459,9 @@ export default function TeenPattiMasterWelcomeBonus() {
               className="p-5 rounded-2xl bg-white border border-[#dfd5bf] hover:border-[#c99738] shadow-sm hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">SAFETY &amp; BANKROLL</span>
-              <h4 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
+              <h3 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
                 Bankroll Loss Recovery Guide
-              </h4>
+              </h3>
             </Link>
 
             <Link 
@@ -469,9 +469,9 @@ export default function TeenPattiMasterWelcomeBonus() {
               className="p-5 rounded-2xl bg-white border border-[#dfd5bf] hover:border-[#c99738] shadow-sm hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">OFFLINE</span>
-              <h4 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
+              <h3 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
                 Teen Patti Offline Practice Guide
-              </h4>
+              </h3>
             </Link>
 
             <Link 
@@ -479,9 +479,9 @@ export default function TeenPattiMasterWelcomeBonus() {
               className="p-5 rounded-2xl bg-white border border-[#dfd5bf] hover:border-[#c99738] shadow-sm hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">LEGAL</span>
-              <h4 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
+              <h3 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
                 Is Teen Patti Master Legal in India?
-              </h4>
+              </h3>
             </Link>
 
             <Link 
@@ -489,9 +489,9 @@ export default function TeenPattiMasterWelcomeBonus() {
               className="p-5 rounded-2xl bg-white border border-[#dfd5bf] hover:border-[#c99738] shadow-sm hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">SUPPORT</span>
-              <h4 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
+              <h3 className="font-serif font-bold text-[#0b2416] group-hover:text-[#c99738] transition text-base">
                 Customer Care &amp; Payment Support
-              </h4>
+              </h3>
             </Link>
 
           </div>

@@ -1,3 +1,4 @@
+import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -74,33 +75,33 @@ export default function TeenPattiMasterVsRummyPage() {
           "url": "https://www.techtonis.com",
         },
         "datePublished": "2026-10-02T10:00:00+05:30",
-        "dateModified": "2026-10-03T18:00:00+05:30",
+        "dateModified": BLOG_DATES["teen-patti-master-vs-rummy"],
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Teen Patti Master vs Rummy: Which has more strategy?",
+            "name": "Teen Patti Master vs Rummy: Which requires more strategy?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Both games require skill, but in completely different areas. Rummy relies on meld math, sequence arrangements, and discard memory, whereas Teen Patti Master highlights psychological reads, position play, blind-bet leverage, and controlled bluffs.",
+              "text": "Both require high skill. Rummy focuses on discard tracking and sequence probabilities, while Teen Patti Master tests psychological reads, table position, and timely bluffs.",
             },
           },
           {
             "@type": "Question",
-            "name": "Can I play Teen Patti Master on a 2G/3G network?",
+            "name": "Can I run Teen Patti Master smoothly on 2G or 3G?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Teen Patti Master uses an ultra-compact packet structure that synchronizes raw numeric actions rather than heavy visual layers, functioning smoothly without latency spikes on low-bandwidth setups.",
+              "text": "Yes. It utilizes lightweight packets synchronizing raw numerical values rather than heavy graphic layers, ensuring smooth performance on low bandwidth.",
             },
           },
           {
             "@type": "Question",
-            "name": "What is the lowest starting hand in Muflis mode?",
+            "name": "What is the best hand in Muflis mode?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "In the Muflis variant, the traditional hierarchy is completely inverted. The lowest unsuited hand, such as 5-3-2 offsuit, becomes the strongest combination on the board, beating three Aces or Pure Sequences.",
+              "text": "In Muflis mode, the rankings are completely inverted: a 5-3-2 of mixed suits beats three Aces or a Pure Sequence.",
             },
           },
         ],
@@ -416,19 +417,19 @@ FINAL ACTION:     Card 14 into Finish Slot, 0 points lost.`}
 
             <h2 id="faqs" style={styles.h2}>Frequently Asked Questions (FAQs)</h2>
             <div style={styles.faqCard}>
-              <h4 style={styles.faqQ}>Q1. Teen Patti Master vs Rummy: Which requires more strategy?</h4>
+              <h3 style={styles.faqQ}>Q1. Teen Patti Master vs Rummy: Which requires more strategy?</h3>
               <p style={styles.faqA}>Both require high skill. Rummy focuses on discard tracking and sequence probabilities, while Teen Patti Master tests psychological reads, table position, and timely bluffs.</p>
             </div>
             <div style={styles.faqCard}>
-              <h4 style={styles.faqQ}>Q2. Can I run Teen Patti Master smoothly on 2G or 3G?</h4>
+              <h3 style={styles.faqQ}>Q2. Can I run Teen Patti Master smoothly on 2G or 3G?</h3>
               <p style={styles.faqA}>Yes. It utilizes lightweight packets synchronizing raw numerical values rather than heavy graphic layers, ensuring smooth performance on low bandwidth.</p>
             </div>
             <div style={styles.faqCard}>
-              <h4 style={styles.faqQ}>Q3. How do withdrawals work?</h4>
+              <h3 style={styles.faqQ}>Q3. How do withdrawals work?</h3>
               <p style={styles.faqA}>Withdrawals go to your UPI ID or bank account through IMPS, usually within minutes once KYC is complete.</p>
             </div>
             <div style={styles.faqCard}>
-              <h4 style={styles.faqQ}>Q4. What is the best hand in Muflis mode?</h4>
+              <h3 style={styles.faqQ}>Q4. What is the best hand in Muflis mode?</h3>
               <p style={styles.faqA}>In Muflis mode, the rankings are completely inverted: a 5-3-2 of mixed suits beats three Aces or a Pure Sequence.</p>
             </div>
 
@@ -445,7 +446,7 @@ FINAL ACTION:     Card 14 into Finish Slot, 0 points lost.`}
                 {relatedGuides.map((guide, idx) => (
                   <Link key={idx} href={guide.href} style={styles.relatedCard}>
                     <span style={styles.relatedTag}>{guide.tag}</span>
-                    <h4 style={styles.relatedTitle}>{guide.title}</h4>
+                    <h3 style={styles.relatedTitle}>{guide.title}</h3>
                   </Link>
                 ))}
               </div>

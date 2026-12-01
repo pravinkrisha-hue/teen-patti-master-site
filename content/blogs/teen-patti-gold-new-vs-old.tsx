@@ -1,3 +1,4 @@
+import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -78,10 +79,12 @@ const articleSchema = {
       "description":
         "Compare teen patti gold old version vs new version deeply. Discover game-play differences, UI changes, speed tests, safety and a comparison with Teen Patti Master.",
       "datePublished": "2026-10-04T00:00:00+05:30",
-      "dateModified": "2026-10-04T00:00:00+05:30",
+      "dateModified": BLOG_DATES["teen-patti-gold-new-vs-old"],
+      "image": "https://www.techtonis.com/teen-patti-gold-old-vs-new.webp",
       "author": {
         "@type": "Person",
-        "name": "Card Gaming Technical Team",
+        "name": "Rohan Mehta",
+        "url": "https://www.techtonis.com/authors/rohan-mehta",
       },
       "publisher": {
         "@type": "Organization",
@@ -304,12 +307,12 @@ export default function TeenPattiGoldOldVsNewPage() {
                   <td className="p-3.5 font-bold text-white">Anti-Bot &amp; Fair Play</td>
                   <td className="p-3.5 text-rose-400">Basic server validation</td>
                   <td className="p-3.5 text-slate-200">Dynamic RNG with server encryption</td>
-                  <td className="p-3.5 text-emerald-400 font-semibold">Audited cryptographic RNG + Anti-collusion shield</td>
+                  <td className="p-3.5 text-emerald-400 font-semibold">RNG-based card dealing</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Disconnection Shield</td>
                   <td className="p-3.5 text-rose-400">None (instant hand auto-fold)</td>
-                  <td className="p-3.5 text-slate-200">10-second grace reconnect timer</td>
+                  <td className="p-3.5 text-slate-200">10–15 second grace reconnect timer</td>
                   <td className="p-3.5 text-emerald-400 font-semibold">15–20 second reconnect grace window</td>
                 </tr>
               </tbody>
@@ -341,9 +344,9 @@ export default function TeenPattiGoldOldVsNewPage() {
 
             <div className="bg-[#0b1424] p-3 rounded-xl border border-slate-800 space-y-1">
               <span className="text-xs uppercase font-extrabold text-sky-400 tracking-wider">Security &amp; Reconnection</span>
-              <div className="text-xs"><strong className="text-white">New Version:</strong> <span className="text-slate-200">Dynamic RNG + 10s reconnect shield</span></div>
+              <div className="text-xs"><strong className="text-white">New Version:</strong> <span className="text-slate-200">Dynamic RNG + 10–15s reconnect shield</span></div>
               <div className="text-xs"><strong className="text-slate-400">Old Version:</strong> <span className="text-rose-400">Basic security, auto-fold on drop</span></div>
-              <div className="text-xs"><strong className="text-emerald-400">Master Engine:</strong> <span className="text-emerald-300">Audited cryptographic RNG + 20s shield</span></div>
+              <div className="text-xs"><strong className="text-emerald-400">Master Engine:</strong> <span className="text-emerald-300">RNG-based card dealing + 20s shield</span></div>
             </div>
           </div>
         </section>
@@ -574,7 +577,7 @@ export default function TeenPattiGoldOldVsNewPage() {
                 <strong className="text-emerald-400 text-xs uppercase tracking-wider block">Pros:</strong>
                 <ul className="text-xs text-slate-300 list-disc list-inside space-y-1">
                   <li>Fluid 60 FPS animations with high-definition vector graphics.</li>
-                  <li>Server-side audited RNG software ensuring mathematical card fairness.</li>
+                  <li>Cards dealt by a server-side RNG.</li>
                   <li>Broad suite of tactical card variants (Muflis, AK47, Royal, Hukam).</li>
                   <li>Automated direct UPI and IMPS withdrawal integration.</li>
                   <li>Active customer support channels and automated reconnection recovery.</li>

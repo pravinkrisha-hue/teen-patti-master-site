@@ -1,3 +1,4 @@
+import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -42,7 +43,7 @@ export const metadata: Metadata = {
     description:
       "Compare Teen Patti Master Old and New Version. Check out APK size, RAM performance, HD graphics, security update, gameplay to choose the right card game app.",
     url: "/blog/teen-patti-master-old-vs-new",
-    siteName: "TeenPattiMaster",
+    siteName: "Techtonis",
     type: "article",
     images: [
       {
@@ -88,10 +89,10 @@ export default function TeenPattiMasterPage() {
           "Compare Teen Patti Master Old and New Version. Check out APK size, RAM performance, HD graphics, security update, gameplay to choose the right card game app.",
         "image": "/teen-patti-master-2026.webp",
         "datePublished": "2026-09-25",
-        "dateModified": "2026-09-25",
+        "dateModified": BLOG_DATES["teen-patti-master-old-vs-new"],
         "author": {
           "@type": "Organization",
-          "name": "TeenPattiMaster",
+          "name": "Techtonis",
         },
         "publisher": {
           "@type": "Organization",
@@ -475,9 +476,9 @@ export default function TeenPattiMasterPage() {
               href="#download-box"
               className="p-4 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
             >
-              <h4 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
+              <h3 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
                 📥 Teen Patti Master APK Download Guide &rarr;
-              </h4>
+              </h3>
               <p className="text-xs text-slate-400 mt-1">
                 Step-by-step verification and clean installation guide for mobile Android users.
               </p>
@@ -487,9 +488,9 @@ export default function TeenPattiMasterPage() {
               href="/blog/teen-patti-master-game"
               className="p-4 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
             >
-              <h4 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
+              <h3 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
                 💡 Teen Patti Master Winning Tricks and Strategies &rarr;
-              </h4>
+              </h3>
               <p className="text-xs text-slate-400 mt-1">
                 Complete guide to bankroll discipline, table positions, and blind play strategy.
               </p>
@@ -499,9 +500,9 @@ export default function TeenPattiMasterPage() {
               href="/blog/teen-patti-master-apk-download"
               className="p-4 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
             >
-              <h4 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
+              <h3 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
                 🔐 Teen Patti Master Login and Account Recovery &rarr;
-              </h4>
+              </h3>
               <p className="text-xs text-slate-400 mt-1">
                 Troubleshoot login credentials, reset forgotten passwords, and resolve OTP errors.
               </p>
@@ -511,9 +512,9 @@ export default function TeenPattiMasterPage() {
               href="#comparison-table"
               className="p-4 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
             >
-              <h4 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
+              <h3 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
                 ♠️ Top Online Card Formats &amp; Variations &rarr;
-              </h4>
+              </h3>
               <p className="text-xs text-slate-400 mt-1">
                 Comparative reviews covering top rummy and 3-card poker apps available today.
               </p>

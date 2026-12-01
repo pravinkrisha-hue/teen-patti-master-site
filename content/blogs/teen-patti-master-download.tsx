@@ -1,3 +1,4 @@
+import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -59,7 +60,7 @@ export default function TeenPattiMasterInstallProblems() {
               url: PAGE_URL,
               image: "https://www.techtonis.com/teen-patti-master-download.webp",
               datePublished: "2026-10-16",
-              dateModified: "2026-10-16",
+              dateModified: BLOG_DATES["teen-patti-master-download-guide"],
               author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
               publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
             },

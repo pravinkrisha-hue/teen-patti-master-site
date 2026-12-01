@@ -81,6 +81,8 @@ export default function Footer() {
               <li><Link href="/contact" className="hover:text-amber-400 transition">Contact Us</Link></li>
               <li><Link href="/responsible-gaming" className="hover:text-amber-400 transition">Responsible Gaming</Link></li>
               <li><Link href="/privacy-policy" className="hover:text-amber-400 transition">Privacy Policy</Link></li>
+              <li><Link href="/terms" className="hover:text-amber-400 transition">Terms of Use</Link></li>
+              <li><Link href="/disclaimer" className="hover:text-amber-400 transition">Disclaimer</Link></li>
               <li><Link href="/blog/teen-patti-master-customer-care" className="hover:text-amber-400 transition">Customer Care</Link></li>
               <li><Link href="/#faq" className="hover:text-amber-400 transition">Help &amp; FAQ</Link></li>
             </ul>
@@ -89,7 +91,7 @@ export default function Footer() {
         </div>
 
         {/* Card Suit Symbols Watermark & Strict Legal Advisory */}
-        <div className="border-t border-emerald-950/60 bg-[#020504] py-8 text-stone-500 text-xs px-6">
+        <div className="border-t border-emerald-950/60 bg-[#020504] py-8 text-stone-400 text-xs px-6">
           <div className="max-w-6xl mx-auto space-y-4 text-center sm:text-left">
             
             <div className="flex justify-center sm:justify-start gap-4 text-emerald-600/50 text-sm tracking-widest select-none">
@@ -103,9 +105,9 @@ export default function Footer() {
               <strong className="text-amber-400 font-semibold">18+ only.</strong> Techtonis provides information and guides about card games. India&apos;s 2025 Online Gaming Act bans online money games and their advertising — check the current law before playing for money. Play for entertainment only and never to make money or recover losses.
             </p>
 
-            <div className="flex flex-col sm:flex-row justify-between items-center pt-2 border-t border-stone-900 text-[11px] text-stone-500 gap-2">
+            <div className="flex flex-col sm:flex-row justify-between items-center pt-2 border-t border-stone-900 text-[11px] text-stone-400 gap-2">
               <p>© {new Date().getFullYear()} Techtonis. All rights reserved.</p>
-              <p className="text-stone-600">Independent guide • Not affiliated with any game publisher</p>
+              <p className="text-stone-400">Independent guide • Not affiliated with any game publisher</p>
             </div>
           </div>
         </div>

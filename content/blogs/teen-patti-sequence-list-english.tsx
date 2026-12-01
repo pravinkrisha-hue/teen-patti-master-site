@@ -1,3 +1,4 @@
+import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Link from "next/link";
 import HandRankingVisual from "@/app/components/HandRankingVisual";
@@ -65,7 +66,8 @@ export default function TeenPattiSequenceListEnglish() {
               url: PAGE_URL,
               inLanguage: "en-IN",
               datePublished: "2026-11-16",
-              dateModified: "2026-11-16",
+              dateModified: BLOG_DATES["teen-patti-sequence-list-english"],
+              image: "https://www.techtonis.com/teen-patti-master-2027.webp",
               author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
               publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
             },

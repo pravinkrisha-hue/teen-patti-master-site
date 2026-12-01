@@ -10,7 +10,7 @@ const overview = [
   { feature: "Variations", oldV: "Standard 3 Patti, कुछ ही custom mode", newV: "Muflis, AK47, Hukam, Joker, Royal", master: "Muflis, AK47, Royal, Pot Blind, Dragon vs Tiger" },
   { feature: "Withdrawal / banking", oldV: "Manual queue, पुराना banking सिस्टम", newV: "Automated UPI और IMPS", master: "UPI withdrawal" },
   { feature: "Fair play", oldV: "Basic server validation", newV: "Dynamic RNG, server encryption के साथ", master: "Server-side RNG और anti-collusion system" },
-  { feature: "Reconnect", oldV: "Net कटते ही हाथ auto-fold", newV: "लगभग 10 सेकंड का reconnect timer", master: "लगभग 15 से 20 सेकंड की reconnect window" },
+  { feature: "Reconnect", oldV: "Net कटते ही हाथ auto-fold", newV: "लगभग 10 से 15 सेकंड का reconnect timer", master: "लगभग 15 से 20 सेकंड की reconnect window" },
 ];
 
 const benchmarks = [

@@ -1,3 +1,4 @@
+import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -56,19 +57,19 @@ export default function TeenPattiMasterVsYonoGame() {
         "@id": "https://www.techtonis.com/blog/teen-patti-master-vs-yono-game/#article",
         "headline": "Teen Patti Master vs Yono Game: Ultimate Comparison, Features & Real Truth",
         "description": "Detailed comparison of Teen Patti Master vs Yono Game. Discover features, variations, safe withdrawals, and bonuses.",
-        "inLanguage": "en-US",
+        "inLanguage": "en-IN",
         "mainEntityOfPage": "https://www.techtonis.com/blog/teen-patti-master-vs-yono-game",
         "image": "https://www.techtonis.com/teen-patti-master-vs-yono-game.webp",
         "author": {
           "@type": "Organization",
-          "name": "Techtonis Desk",
+          "name": "Techtonis",
         },
         "publisher": {
           "@type": "Organization",
           "name": "Techtonis",
         },
         "datePublished": "2026-10-02T10:00:00+05:30",
-        "dateModified": "2026-10-03T12:00:00+05:30",
+        "dateModified": BLOG_DATES["teen-patti-master-vs-yono-game"],
       },
       {
         "@type": "FAQPage",
@@ -246,7 +247,7 @@ export default function TeenPattiMasterVsYonoGame() {
           <article style={styles.articleContent}>
             
             <p style={styles.paragraph}>
-              Both platforms are home to millions of daily players who enjoy strategic 3-card poker, fast-paced arcade slots, classic Indian card variants and community multiplayer tables. But if you put them side by side, which platform really delivers the best user experience, strong security measures, dynamic variations and fair play practices? In this complete, honest, and analytical comparison, we break down every dimension of <strong>Teen Patti Master</strong> and <strong>Yono Game</strong> so you can make an informed decision based on your gaming style and expectations.
+              Both platforms offer strategic 3-card poker, fast-paced arcade slots, classic Indian card variants and community multiplayer tables. But if you put them side by side, which platform really delivers the best user experience, strong security measures, dynamic variations and fair play practices? In this complete, honest, and analytical comparison, we break down every dimension of <strong>Teen Patti Master</strong> and <strong>Yono Game</strong> so you can make an informed decision based on your gaming style and expectations.
             </p>
 
             {/* Quick Comparison Table */}
@@ -449,7 +450,7 @@ export default function TeenPattiMasterVsYonoGame() {
                     <td style={styles.td}>
                       • Authentic high-roller table atmosphere with crisp sound engineering.<br/>
                       • Unrivalled depth of traditional Indian card variants (Muflis, AK47, Joker).<br/>
-                      • Ultra-low data consumption; runs flawlessly on 2G/3G connections.<br/>
+                      • Ultra-low data consumption; works on slower mobile connections.<br/>
                       • Massive active community ensuring zero wait times at tables.
                     </td>
                     <td style={styles.td}>
@@ -475,23 +476,23 @@ export default function TeenPattiMasterVsYonoGame() {
 
             <h2 style={styles.h2}>Frequently Asked Questions (FAQs)</h2>
             <div style={styles.faqCard}>
-              <h4 style={styles.faqQ}>Q1. Which app is better for serious Teen Patti strategist?</h4>
+              <h3 style={styles.faqQ}>Q1. Which app is better for serious Teen Patti strategist?</h3>
               <p style={styles.faqA}>If you are a card purist, Teen Patti Master is definitely the better choice. Its inclusion of Muflis, AK47, Royal and specialised blind tables, gives it the depth and challenge that serious card players expect.</p>
             </div>
             <div style={styles.faqCard}>
-              <h4 style={styles.faqQ}>Q2. Can I play both games on a low end android phone?</h4>
+              <h3 style={styles.faqQ}>Q2. Can I play both games on a low end android phone?</h3>
               <p style={styles.faqA}>Yes. Both the apps are designed for the Indian mobile app. But, Teen Patti Master uses much less RAM and has a smaller operational footprint, and therefore, runs better on devices with limited hardware.</p>
             </div>
             <div style={styles.faqCard}>
-              <h4 style={styles.faqQ}>Q3. What are the differences with the daily bonuses?</h4>
+              <h3 style={styles.faqQ}>Q3. What are the differences with the daily bonuses?</h3>
               <p style={styles.faqA}>Teen Patti Master is all about consistent calendar streaks and structured VIP loyalty progressions, while Yono Game is all about gamified daily missions, task milestones, and interactive lucky wheels.</p>
             </div>
             <div style={styles.faqCard}>
-              <h4 style={styles.faqQ}>Q4. Is it legal to play these games in India?</h4>
+              <h3 style={styles.faqQ}>Q4. Is it legal to play these games in India?</h3>
               <p style={styles.faqA}>Games requiring skill, strategy and judgement are governed by different laws depending on the state. Players should always check the laws of their state for internet-based games before engaging with any pay to play features.</p>
             </div>
             <div style={styles.faqCard}>
-              <h4 style={styles.faqQ}>Q5. What happens if a card table falls out in the middle of the round?</h4>
+              <h3 style={styles.faqQ}>Q5. What happens if a card table falls out in the middle of the round?</h3>
               <p style={styles.faqA}>Teen Patti Master features an auto reconnection shield that keeps your seat for a brief period in case of network dropout. If you reconnect quickly, your hand state will be restored smoothly.</p>
             </div>
 

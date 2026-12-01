@@ -1,3 +1,4 @@
+import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -41,7 +42,7 @@ export const metadata: Metadata = {
     description:
       "Teen Patti Master vs Teen Patti Gold. Find out gameplay features, real cash vs chips, speed, security, and game modes to choose your winning platform.",
     url: "/blog/teen-patti-master-vs-gold",
-    siteName: "TeenPattiMaster",
+    siteName: "Techtonis",
     type: "article",
     images: [
       {
@@ -86,10 +87,10 @@ export default function TeenPattiMasterVsGoldPage() {
           "Teen Patti Master vs Teen Patti Gold. Find out gameplay features, real cash vs chips, speed, security, and game modes to choose your winning platform.",
         "image": "/teen-patti-master-gold.webp",
         "datePublished": "2026-09-25",
-        "dateModified": "2026-09-25",
+        "dateModified": BLOG_DATES["teen-patti-master-vs-gold"],
         "author": {
           "@type": "Organization",
-          "name": "TeenPattiMaster",
+          "name": "Techtonis",
         },
         "publisher": {
           "@type": "Organization",
@@ -202,7 +203,7 @@ export default function TeenPattiMasterVsGoldPage() {
               
               {/* Compact Download Button */}
               <span className="text-[11px] text-emerald-400 font-semibold flex items-center gap-1">
-                <span>🔒</span> Official download link
+                <span>📥</span> Download link
               </span>
             </div>
           </div>
@@ -396,7 +397,7 @@ export default function TeenPattiMasterVsGoldPage() {
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Customer Assistance</td>
-                  <td className="p-3.5 text-slate-300">24/7 Dedicated In-App Live Support Chat</td>
+                  <td className="p-3.5 text-slate-300">In-app support chat</td>
                   <td className="p-3.5 text-slate-300">Ticket / Email Support Queues</td>
                 </tr>
                 <tr>
@@ -543,11 +544,11 @@ export default function TeenPattiMasterVsGoldPage() {
               href="/"
               className="p-4 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
             >
-              <h4 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
+              <h3 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
                 🏠 Teen Patti Master Home &rarr;
-              </h4>
+              </h3>
               <p className="text-xs text-slate-400 mt-1">
-                Explore the main landing portal with verified app updates and news.
+                Explore the main landing portal with app updates and news.
               </p>
             </Link>
 
@@ -555,9 +556,9 @@ export default function TeenPattiMasterVsGoldPage() {
               href="/blog/teen-patti-master-old-vs-new"
               className="p-4 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
             >
-              <h4 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
+              <h3 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
                 🔄 Teen Patti Master Old vs New Version &rarr;
-              </h4>
+              </h3>
               <p className="text-xs text-slate-400 mt-1">
                 Side-by-side technical evaluation of legacy APK versus the modern 3D engine.
               </p>
@@ -567,9 +568,9 @@ export default function TeenPattiMasterVsGoldPage() {
               href="/blog/teen-patti-master-game"
               className="p-4 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
             >
-              <h4 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
+              <h3 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
                 💡 Teen Patti Master Winning Strategies &rarr;
-              </h4>
+              </h3>
               <p className="text-xs text-slate-400 mt-1">
                 Master pot odds, psychological timing, and disciplined bankroll management.
               </p>
@@ -579,9 +580,9 @@ export default function TeenPattiMasterVsGoldPage() {
               href="/blog/teen-patti-master-apk-download"
               className="p-4 rounded-xl bg-[#0e131a] border border-slate-700 hover:border-amber-400 transition group block"
             >
-              <h4 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
+              <h3 className="font-bold text-amber-300 text-sm group-hover:text-amber-200">
                 🔐 Login Credentials &amp; OTP Troubleshooting &rarr;
-              </h4>
+              </h3>
               <p className="text-xs text-slate-400 mt-1">
                 Resolve verification delays and protect your registered player profile.
               </p>
@@ -712,7 +713,7 @@ export default function TeenPattiMasterVsGoldPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-3">
             <div className="bg-[#0e131a] p-4 rounded-xl border border-yellow-600/30">
-              <h4 className="font-bold text-yellow-400 text-sm">Choose Teen Patti Gold if:</h4>
+              <h3 className="font-bold text-yellow-400 text-sm">Choose Teen Patti Gold if:</h3>
               <ul className="list-disc list-inside text-xs text-slate-300 mt-2 space-y-1">
                 <li>You&apos;re looking for casual fun without cash risks.</li>
                 <li>You like sending virtual gifts to social media contacts.</li>
@@ -721,7 +722,7 @@ export default function TeenPattiMasterVsGoldPage() {
             </div>
 
             <div className="bg-[#0e131a] p-4 rounded-xl border border-amber-500/30">
-              <h4 className="font-bold text-amber-300 text-sm">Choose Teen Patti Master if:</h4>
+              <h3 className="font-bold text-amber-300 text-sm">Choose Teen Patti Master if:</h3>
               <ul className="list-disc list-inside text-xs text-slate-300 mt-2 space-y-1">
                 <li>You&apos;re an analytical card strategist who loves competitive matchmaking.</li>
                 <li>You enjoy fast 10-second table action without delays.</li>

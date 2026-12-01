@@ -127,7 +127,7 @@ export default function Home() {
       readTime: '6 min read',
       excerpt: 'From Three Card Brag to Diwali tables and apps — where Teen Patti really comes from.',
       cardBg: 'bg-orange-50 hover:bg-orange-100/90 border-orange-300',
-      badgeBg: 'bg-orange-600 text-white',
+      badgeBg: 'bg-orange-700 text-white',
       titleColor: 'text-orange-950'
     },
     {
@@ -139,7 +139,7 @@ export default function Home() {
       readTime: '6 min read',
       excerpt: 'Exact odds of every hand out of 22,100 — and why a sequence beats a colour.',
       cardBg: 'bg-cyan-50 hover:bg-cyan-100/90 border-cyan-300',
-      badgeBg: 'bg-cyan-600 text-white',
+      badgeBg: 'bg-cyan-700 text-white',
       titleColor: 'text-cyan-950'
     },
     {
@@ -163,7 +163,7 @@ export default function Home() {
       readTime: '6 min read',
       excerpt: 'परिवार के साथ बिना पैसे के — पॉइंट, चिप्स या तीलियों से पूरी बाज़ी कैसे सेट करें।',
       cardBg: 'bg-yellow-50 hover:bg-yellow-100/90 border-yellow-300',
-      badgeBg: 'bg-yellow-600 text-white',
+      badgeBg: 'bg-yellow-700 text-white',
       titleColor: 'text-yellow-950'
     },
     {
@@ -175,7 +175,7 @@ export default function Home() {
       readTime: '6 min read',
       excerpt: 'आसान हिंदी में सीखें: boot, Blind और Chaal, Side Show, Show और पत्तों की पूरी रैंकिंग।',
       cardBg: 'bg-orange-50 hover:bg-orange-100/90 border-orange-300',
-      badgeBg: 'bg-orange-600 text-white',
+      badgeBg: 'bg-orange-700 text-white',
       titleColor: 'text-orange-950'
     },
     {

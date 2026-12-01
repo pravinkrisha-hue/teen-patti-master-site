@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { PAGE_DATES } from "@/content/pageDates";
 import Breadcrumbs from "../components/Breadcrumbs";
 import AuthorBox from "../components/AuthorBox";
-import { AUTHOR, REVIEWER, LAST_REVIEWED, SITE_URL, personSchema, publisherRef } from "../siteTeam";
+import { AUTHOR, REVIEWER, LAST_REVIEWED, SITE_NAME, SITE_URL, personSchema, publisherRef } from "../siteTeam";
 import { SHARE_IMAGE } from "../shareImage";
 
 const DOWNLOAD_URL = "https://www.earntp.com/m/ya5rcx?scene=&f=w&p=wa&l=en&tp=m173";
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
     canonical: "/hi",
     languages: { "en-IN": "/", "hi-IN": "/hi", "x-default": "/" },
   },
-  openGraph: { type: "article", url: "/hi", locale: "hi_IN", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
+  openGraph: { type: "article", url: "/hi", siteName: SITE_NAME, locale: "hi_IN", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
 };
 
 const features = [
@@ -59,7 +60,7 @@ export default function HindiPillarPage() {
       url: `${SITE_URL}/hi`,
       image: `${SITE_URL}/teen-patti-master.webp`,
       datePublished: "2026-10-24",
-      dateModified: "2026-10-24",
+      dateModified: PAGE_DATES["/hi"],
       author: personSchema(AUTHOR),
       reviewedBy: personSchema(REVIEWER),
       lastReviewed: LAST_REVIEWED,

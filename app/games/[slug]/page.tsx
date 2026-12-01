@@ -25,7 +25,7 @@ export async function generateMetadata({
   const rawSlug = resolvedParams?.slug || "";
   const slug = decodeURIComponent(rawSlug).toLowerCase().trim();
 
-  const hindiPage = HINDI_GAMES[slug];
+  const hindiPage = Object.hasOwn(HINDI_GAMES, slug) ? HINDI_GAMES[slug] : undefined;
   if (hindiPage) {
     const path = `/games/${slug}`;
     const enPath = `/games/${hindiPage.en}`;
@@ -75,7 +75,7 @@ export async function generateMetadata({
     },
   };
 
-  const knownMeta = seoMeta[slug];
+  const knownMeta = Object.hasOwn(seoMeta, slug) ? seoMeta[slug] : undefined;
   const currentMeta = knownMeta || {
     title: "Teen Patti Master & Online Card Games Hub",
     description: "Explore top rated online card games, APK download guides, rules, and winning strategies.",
@@ -224,7 +224,7 @@ export default async function GameDetailPage({
   const slug = decodeURIComponent(rawSlug).toLowerCase().trim();
 
   // Hindi review pages (/games/<slug>-hindi): their own content component inside the shared guide frame.
-  const hindi = HINDI_GAMES[slug];
+  const hindi = Object.hasOwn(HINDI_GAMES, slug) ? HINDI_GAMES[slug] : undefined;
   if (hindi) {
     const HindiPage = hindi.Comp;
     return (
@@ -259,7 +259,7 @@ export default async function GameDetailPage({
   }
 
   const hiTwin = hindiTwinOf(slug);
-  const game = gamesData[slug];
+  const game = Object.hasOwn(gamesData, slug) ? gamesData[slug] : undefined;
 
   if (!game) {
     notFound();
@@ -575,7 +575,7 @@ export default async function GameDetailPage({
                 <li><a href="#what-is" className="hover:text-amber-400 transition">What is Teen Patti Master?</a></li>
                 <li><a href="#why-popular" className="hover:text-amber-400 transition">Why Teen Patti Master is so popular</a></li>
                 <li><a href="#hand-rankings" className="hover:text-amber-400 transition">Hand rankings explained</a></li>
-                <li><a href="#how-download" className="hover:text-amber-400 transition">How to download and install the official APK</a></li>
+                <li><a href="#how-download" className="hover:text-amber-400 transition">How to download and install the APK</a></li>
                 <li><a href="#welcome-bonus" className="hover:text-amber-400 transition">Welcome rewards and the ₹51 bonus</a></li>
                 <li><a href="#game-types" className="hover:text-amber-400 transition">Game modes in the lobby</a></li>
                 <li><a href="#pro-tips" className="hover:text-amber-400 transition">Pro tips for better play</a></li>
@@ -661,12 +661,12 @@ export default async function GameDetailPage({
             </section>
 
             <section id="how-download" className="space-y-3 pt-4">
-              <h2 className="text-xl sm:text-2xl font-bold text-amber-400">How to download and install the official APK</h2>
+              <h2 className="text-xl sm:text-2xl font-bold text-amber-400">How to download and install the APK</h2>
               <p>
                 Teen Patti Master comes as an APK file, the standard Android install package. It takes about a minute:
               </p>
               <ol className="list-decimal pl-5 space-y-2 text-gray-300">
-                <li><strong className="text-white">Download the APK:</strong> tap the download button on this page or on our <Link href="/" className="text-amber-400 underline font-semibold hover:text-amber-300">homepage</Link> to get the official file.</li>
+                <li><strong className="text-white">Download the APK:</strong> tap the download button on this page or on our <Link href="/" className="text-amber-400 underline font-semibold hover:text-amber-300">homepage</Link> to get the file.</li>
                 <li><strong className="text-white">Allow the download:</strong> if your browser shows &quot;File might be harmful&quot;, tap Download anyway. Android shows this message for every APK from outside Google Play.</li>
                 <li><strong className="text-white">Allow installs:</strong> go to Settings &gt; Security &amp; Privacy &gt; Install Unknown Apps and turn it on for your browser or file manager.</li>
                 <li><strong className="text-white">Install:</strong> open your Downloads folder, tap the APK file and tap Install.</li>
@@ -958,7 +958,7 @@ export default async function GameDetailPage({
               <div className="bg-gradient-to-br from-[#0a291d] to-[#041710] border-2 border-emerald-500/40 rounded-2xl p-6 shadow-lg space-y-3">
                 <div className="flex items-center gap-2">
                   <span className="text-2xl">🃏</span>
-                  <h3 className="text-lg font-black text-emerald-300 font-serif">13-Card Rule Checklist</h3>
+                  <h2 className="text-lg font-black text-emerald-300 font-serif">13-Card Rule Checklist</h2>
                 </div>
                 <ul className="space-y-2 text-xs sm:text-sm text-emerald-100 font-medium">
                   <li className="flex items-start gap-2">
@@ -1073,23 +1073,23 @@ export default async function GameDetailPage({
                 Exploring Junglee Rummy: The Pinnacle of 13-Card Entertainment
               </h2>
               <p>
-                Junglee Rummy replicates authentic Indian Rummy rules, hosting millions of active players competing across casual tables and high-stakes prize pools with RNG card dealing.
+                Junglee Rummy replicates authentic Indian Rummy rules, with casual tables, larger prize pools and RNG card dealing.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div className="bg-[#141f36] p-5 rounded-2xl border border-amber-500/20 space-y-2">
-                  <h4 className="font-bold text-amber-400 text-base">Points Rummy</h4>
+                  <h3 className="font-bold text-amber-400 text-base">Points Rummy</h3>
                   <p className="text-xs text-slate-300 leading-relaxed">
                     Fastest format where each point holds a pre-decided cash value. Ideal for quick games and rapid showdowns.
                   </p>
                 </div>
                 <div className="bg-[#141f36] p-5 rounded-2xl border border-cyan-500/20 space-y-2">
-                  <h4 className="font-bold text-cyan-400 text-base">Pool Rummy</h4>
+                  <h3 className="font-bold text-cyan-400 text-base">Pool Rummy</h3>
                   <p className="text-xs text-slate-300 leading-relaxed">
                     Includes 101 and 201 Pool variants testing endurance and defense. The last surviving competitor takes the prize.
                   </p>
                 </div>
                 <div className="bg-[#141f36] p-5 rounded-2xl border border-emerald-500/20 space-y-2">
-                  <h4 className="font-bold text-emerald-400 text-base">Deals Rummy</h4>
+                  <h3 className="font-bold text-emerald-400 text-base">Deals Rummy</h3>
                   <p className="text-xs text-slate-300 leading-relaxed">
                     Played for a fixed number of deals. The participant holding the highest chip count at the end wins.
                   </p>
@@ -1103,13 +1103,13 @@ export default async function GameDetailPage({
               </h2>
               <div className="space-y-4">
                 <div className="bg-[#0a0f1d]/70 p-4 rounded-xl border-l-4 border-amber-400">
-                  <h4 className="font-bold text-white text-sm sm:text-base">1. Hand Construction vs. Fixed Ranking</h4>
+                  <h3 className="font-bold text-white text-sm sm:text-base">1. Hand Construction vs. Fixed Ranking</h3>
                   <p className="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">
                     In 13-card rummy, you actively build sequences and sets from discards and draws. In Teen Patti Master, your 3-card hand remains static, shifting the skill towards psychology, bankroll control, and knowing when to pack.
                   </p>
                 </div>
                 <div className="bg-[#0a0f1d]/70 p-4 rounded-xl border-l-4 border-cyan-400">
-                  <h4 className="font-bold text-white text-sm sm:text-base">2. Time Commitment and Decision Pace</h4>
+                  <h3 className="font-bold text-white text-sm sm:text-base">2. Time Commitment and Decision Pace</h3>
                   <p className="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">
                     A rummy deal demands calculated deliberation over multiple turns. In contrast, Teen Patti Master rounds conclude rapidly, requiring sharp instincts and swift table awareness.
                   </p>
@@ -1122,7 +1122,7 @@ export default async function GameDetailPage({
                 Step-by-Step Installation Guide
               </h2>
               <ol className="list-decimal list-inside space-y-3 text-sm sm:text-base text-slate-300">
-                <li>Click on the <strong>Download APK</strong> button on this portal.</li>
+                <li>Download Junglee Rummy from its developer&apos;s own website or app store. (The button on this page installs Teen Patti Master.)</li>
                 <li>Open your device <strong>Settings &gt; Security</strong> and enable <strong>&quot;Install from Unknown Sources&quot;</strong>.</li>
                 <li>Locate the file in your downloads folder and tap to complete installation.</li>
                 <li>Register using your valid 10-digit mobile number and verify via OTP.</li>
@@ -1178,13 +1178,13 @@ export default async function GameDetailPage({
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
                 <div className="bg-[#060a17]/90 p-5 rounded-2xl border-l-4 border-indigo-400">
-                  <h4 className="font-bold text-white mb-1">Deep Mathematical Strategy</h4>
+                  <h3 className="font-bold text-white mb-1">Deep Mathematical Strategy</h3>
                   <p className="text-xs text-slate-300">
                     Players who enjoy analytical strategy sharpen their calculation skills on PokerStars India.
                   </p>
                 </div>
                 <div className="bg-[#060a17]/90 p-5 rounded-2xl border-l-4 border-amber-400">
-                  <h4 className="font-bold text-white mb-1">Swift Showdown Excitement</h4>
+                  <h3 className="font-bold text-white mb-1">Swift Showdown Excitement</h3>
                   <p className="text-xs text-slate-300">
                     When players want quick entertainment and thrilling tables at small stakes, they shift to <strong className="text-amber-400">Teen Patti Master</strong> and enjoy blind bets, chaal and side shows.
                   </p>
@@ -1347,7 +1347,7 @@ export default async function GameDetailPage({
                 How to Install an App on an Android Phone?
               </h2>
               <ol className="list-decimal list-inside space-y-2 text-slate-300">
-                <li>Get the APK from the official download link.</li>
+                <li>Download PokerStars India from its developer&apos;s own website or app store. (The button on this page installs Teen Patti Master.)</li>
                 <li>Go to mobile settings and enable the <strong>&quot;Install from Unknown Sources&quot;</strong> permission.</li>
                 <li>Locate the APK file in your Downloads folder and proceed with the installation.</li>
                 <li>Register your mobile number, enter OTP and setup your profile.</li>
@@ -1400,13 +1400,13 @@ export default async function GameDetailPage({
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
                 <div className="bg-[#120503]/90 p-5 rounded-2xl border-l-4 border-amber-400">
-                  <h4 className="font-bold text-white mb-1">Premier 3-Card Mastery</h4>
+                  <h3 className="font-bold text-white mb-1">Premier 3-Card Mastery</h3>
                   <p className="text-xs text-orange-200">
                     The Ghanaian players come to <strong className="text-amber-400">Teen Patti Master</strong> for the time of their lives with the full 3-card table excitement and VIP cash rooms.
                   </p>
                 </div>
                 <div className="bg-[#120503]/90 p-5 rounded-2xl border-l-4 border-orange-500">
-                  <h4 className="font-bold text-white mb-1">Casual Puzzles &amp; Board Variety</h4>
+                  <h3 className="font-bold text-white mb-1">Casual Puzzles &amp; Board Variety</h3>
                   <p className="text-xs text-orange-200">
                     For little change, second side, they shift to WinZO Games and make real cash on casual puzzles or board challenges; refreshing variety. Combination player on the Banne platform has the best experience of both card games and casual arcade games.
                   </p>
@@ -1504,15 +1504,15 @@ export default async function GameDetailPage({
               </h2>
               <div className="space-y-3">
                 <div className="bg-[#1a0805] p-4 rounded-xl border-l-4 border-orange-500">
-                  <h4 className="font-bold text-white">WinZO Baazi (Battle Mode)</h4>
+                  <h3 className="font-bold text-white">WinZO Baazi (Battle Mode)</h3>
                   <p className="text-xs text-orange-200">Pick your favourite game, select entry fee, and start playing live 1-on-1 clash with other players.</p>
                 </div>
                 <div className="bg-[#1a0805] p-4 rounded-xl border-l-4 border-amber-500">
-                  <h4 className="font-bold text-white">WinZO World War</h4>
+                  <h3 className="font-bold text-white">WinZO World War</h3>
                   <p className="text-xs text-orange-200">A team battle format where players combine their scores and the team shares the prize.</p>
                 </div>
                 <div className="bg-[#1a0805] p-4 rounded-xl border-l-4 border-red-500">
-                  <h4 className="font-bold text-white">Mega Tournaments &amp; Free Practice Rooms</h4>
+                  <h3 className="font-bold text-white">Mega Tournaments &amp; Free Practice Rooms</h3>
                   <p className="text-xs text-orange-200">Daily tournaments where thousands of players compete for the top ranks and big prize pools. With simulated chips, new players can learn the rules and physics of the game without any risk at all.</p>
                 </div>
               </div>
@@ -1522,9 +1522,9 @@ export default async function GameDetailPage({
               <h2 className="text-2xl font-black text-orange-300 border-b border-orange-900/60 pb-3">
                 How to Download the WinZO Games APK
               </h2>
-              <p className="text-xs text-orange-200">Follow these simple steps to download and install the official app:</p>
+              <p className="text-xs text-orange-200">Follow these simple steps to download and install the app:</p>
               <ol className="list-decimal list-inside space-y-2 text-orange-200 text-xs sm:text-sm">
-                <li>Tap the official download button on this page.</li>
+                <li>Download WinZO Games from its developer&apos;s own website or app store. (The button on this page installs Teen Patti Master.)</li>
                 <li>Your browser may show a <strong>&quot;File might be harmful&quot;</strong> warning; tap <strong>Download Anyway</strong>.</li>
                 <li>Open Phone <strong>Settings &gt; Security</strong> and turn on the permission of <strong>&quot;Install Unknown Apps&quot;</strong>.</li>
                 <li>Open the APK file from your Downloads folder and tap Install.</li>
@@ -1550,7 +1550,7 @@ export default async function GameDetailPage({
                 Legal Status and Fair Play
               </h2>
               <p className="text-xs sm:text-sm text-orange-200">
-                WinZO games reward skill, strategy and quick thinking. Transactions are protected with SSL encryption, KYC verification is required, and players must be 18 or older. India&apos;s 2025 Online Gaming Act restricts online money games, so read our <Link href="/blog/is-teen-patti-master-legal" className="text-amber-400 underline font-semibold">legal guide</Link> before playing for money.
+                WinZO games reward skill, strategy and quick thinking. According to the app, transactions use SSL encryption and KYC verification is required, and players must be 18 or older. India&apos;s 2025 Online Gaming Act restricts online money games, so read our <Link href="/blog/is-teen-patti-master-legal" className="text-amber-400 underline font-semibold">legal guide</Link> before playing for money.
               </p>
             </section>
 
@@ -1599,13 +1599,13 @@ export default async function GameDetailPage({
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
                 <div className="bg-[#120421]/90 p-5 rounded-2xl border-l-4 border-amber-400">
-                  <h4 className="font-bold text-white mb-1">Teen Patti Master (Macro Tournaments)</h4>
+                  <h3 className="font-bold text-white mb-1">Teen Patti Master (Macro Tournaments)</h3>
                   <p className="text-xs text-purple-200">
                     Offers massive community tournaments, long-form multi-table matches, broad casual lobbies, and foundational bankroll discipline.
                   </p>
                 </div>
                 <div className="bg-[#120421]/90 p-5 rounded-2xl border-l-4 border-fuchsia-500">
-                  <h4 className="font-bold text-white mb-1">Teen Patti Star (VIP &amp; Speed Showdowns)</h4>
+                  <h3 className="font-bold text-white mb-1">Teen Patti Star (VIP &amp; Speed Showdowns)</h3>
                   <p className="text-xs text-purple-200">
                     Focuses on high-stakes VIP lounges, rapid matchmaking, hourly free chip refills, and private customised rooms.
                   </p>
@@ -1633,7 +1633,7 @@ export default async function GameDetailPage({
                 <div className="bg-[#240c3b] p-5 rounded-2xl border border-fuchsia-500/20 space-y-2">
                   <h3 className="font-bold text-white text-base">🛡️ RNG Fair Play</h3>
                   <p className="text-xs text-purple-200">
-                    Internationally audited Random Number Generator algorithms ensure mathematically unpredictable shuffles and fair card dealing.
+                    Cards are dealt by a Random Number Generator, so every shuffle is independent of the one before it.
                   </p>
                 </div>
                 <div className="bg-[#240c3b] p-5 rounded-2xl border border-fuchsia-500/20 space-y-2">
@@ -1745,7 +1745,7 @@ export default async function GameDetailPage({
                 How to Download &amp; Install Teen Patti Star APK
               </h2>
               <ol className="list-decimal list-inside space-y-2 text-purple-200 text-xs sm:text-sm">
-                <li>Tap the official download button on this page.</li>
+                <li>Download Teen Patti Star from its developer&apos;s own website or app store. (The button on this page installs Teen Patti Master.)</li>
                 <li>When prompted with <strong>&quot;File might be harmful&quot;</strong>, tap <strong>Download Anyway</strong>.</li>
                 <li>Go to phone <strong>Settings &gt; Security</strong> and toggle ON <strong>&quot;Install Unknown Apps&quot;</strong>.</li>
                 <li>Locate the downloaded 42 MB APK in your Downloads folder and tap <strong>Install</strong>.</li>
@@ -1810,13 +1810,13 @@ export default async function GameDetailPage({
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
                 <div className="bg-[#031a0d]/90 p-5 rounded-2xl border-l-4 border-amber-400">
-                  <h4 className="font-bold text-white mb-1">Teen Patti Master (Table Strategy)</h4>
+                  <h3 className="font-bold text-white mb-1">Teen Patti Master (Table Strategy)</h3>
                   <p className="text-xs text-emerald-200">
                     Teaches essential card reading, blind risk control, table psychology, and bankroll discipline across multi-player tables.
                   </p>
                 </div>
                 <div className="bg-[#031a0d]/90 p-5 rounded-2xl border-l-4 border-emerald-400">
-                  <h4 className="font-bold text-white mb-1">Yono Games (Jackpot Acceleration)</h4>
+                  <h3 className="font-bold text-white mb-1">Yono Games (Jackpot Acceleration)</h3>
                   <p className="text-xs text-emerald-200">
                     Provides massive payout multipliers, lucky wheel spins, progressive slots, and instant sub-minute cashout cycles.
                   </p>
@@ -1900,7 +1900,7 @@ export default async function GameDetailPage({
                 How to Download &amp; Install Yono Games APK
               </h2>
               <ol className="list-decimal list-inside space-y-2 text-emerald-200 text-xs sm:text-sm">
-                <li>Tap the official download button on this page.</li>
+                <li>Download Yono Games from its developer&apos;s own website or app store. (The button on this page installs Teen Patti Master.)</li>
                 <li>If prompted with <strong>&quot;File might be harmful&quot;</strong>, tap <strong>Download Anyway</strong>.</li>
                 <li>Go to phone <strong>Settings &gt; Security</strong> and enable <strong>&quot;Install Unknown Apps&quot;</strong>.</li>
                 <li>Locate the 58 MB installer in your Downloads folder and tap <strong>Install</strong>.</li>

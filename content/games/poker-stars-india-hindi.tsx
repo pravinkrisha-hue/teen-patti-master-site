@@ -85,7 +85,7 @@ const tips = [
 ];
 
 const installSteps = [
-  "Official download link से APK लें।",
+  "PokerStars India को उसके developer की अपनी website या app store से download करें। (इस पेज का button Teen Patti Master install करता है।)",
   'Mobile settings में जाकर "Install from Unknown Sources" permission चालू करें।',
   "Downloads folder में APK फ़ाइल खोजें और installation आगे बढ़ाएँ।",
   "अपना mobile number register करें, OTP डालें और profile सेट करें।",
