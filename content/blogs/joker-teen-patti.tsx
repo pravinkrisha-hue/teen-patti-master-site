@@ -248,7 +248,7 @@ export default function JokerTeenPatti() {
         </div>
       </section>
 
-      <p className="text-xs text-slate-500">
+      <p className="text-xs text-slate-400">
         18+ only. Play for fun, set your own limits and enjoy the game. Responsible Gaming.
       </p>
     </article>

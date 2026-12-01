@@ -581,7 +581,7 @@ export default function TeenPattiMasterPage() {
         </section>
 
         {/* Footer */}
-        <footer className="pt-6 border-t border-slate-800 text-center text-xs text-slate-500 space-y-2">
+        <footer className="pt-6 border-t border-slate-800 text-center text-xs text-slate-400 space-y-2">
           <p>© 2026 TeenPattiMaster. All rights reserved. Please play responsibly.</p>
           <p>
             <Link href="/" className="hover:text-amber-300">Home</Link> |{" "}

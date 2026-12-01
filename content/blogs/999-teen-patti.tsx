@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import DeeperSections from "./deeperSections";
 import PlayingCard from "@/app/components/PlayingCard";
 import { updatedMonth } from "./pageInfo";
 
@@ -207,6 +208,8 @@ export default function NineNineNineTeenPatti() {
         </ul>
       </section>
 
+      <DeeperSections slug="999-teen-patti" />
+
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Frequently asked questions</h2>
         <div className="space-y-3">
@@ -219,7 +222,7 @@ export default function NineNineNineTeenPatti() {
         </div>
       </section>
 
-      <p className="text-sm text-slate-500 border-t border-slate-800 pt-6">
+      <p className="text-sm text-slate-400 border-t border-slate-800 pt-6">
         <strong className="text-white">18+ only.</strong> Play responsibly: set a budget before you start and enjoy the game
         at your own pace.
       </p>

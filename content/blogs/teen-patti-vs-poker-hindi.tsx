@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import DeeperSections from "./deeperSections";
 
 const rows = [
   { point: "हर खिलाड़ी के पत्ते", tp: "3, सब अपने हाथ में (private)", poker: "Texas Hold'em: 2 private + table पर 5 shared पत्ते" },
@@ -185,6 +186,8 @@ export default function TeenPattiVsPokerHindi() {
         </p>
       </section>
 
+      <DeeperSections slug="teen-patti-vs-poker-hindi" />
+
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">अक्सर पूछे जाने वाले सवाल</h2>
         <div className="space-y-3">
@@ -197,13 +200,13 @@ export default function TeenPattiVsPokerHindi() {
         </div>
       </section>
 
-      <p className="text-sm text-slate-500">
+      <p className="text-sm text-slate-400">
         दोनों खेलों का असली मज़ा दोस्तों और परिवार के साथ आता है। भारत में कानूनी स्थिति जानने के लिए{" "}
         <Link href="/blog/is-teen-patti-master-legal-hindi" className="text-amber-400 underline">क्या Teen Patti Master legal है?</Link>{" "}
         पढ़ें।
       </p>
 
-      <p className="text-xs text-slate-500">
+      <p className="text-xs text-slate-400">
         18+ के लिए। अपना बजट तय करके खेलें। हमारा{" "}
         <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> पेज पढ़ें।
       </p>

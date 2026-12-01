@@ -170,7 +170,7 @@ export default function TeenPattiMasterLoginHindi() {
         </div>
       </section>
 
-      <p className="text-xs text-slate-500">
+      <p className="text-xs text-slate-400">
         18+ के लिए। सोच-समझकर और अपनी सीमा में खेलें। हमारा{" "}
         <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> पेज पढ़ें।
       </p>

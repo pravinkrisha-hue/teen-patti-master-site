@@ -53,6 +53,8 @@ const mergedPageRedirects: Record<string, string> = {
 };
 
 const nextConfig: NextConfig = {
+  // The site has two root layouts (English and Hindi), so the 404 page is app/global-not-found.tsx.
+  experimental: { globalNotFound: true },
   async rewrites() {
     return [
       {

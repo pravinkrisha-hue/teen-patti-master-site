@@ -233,7 +233,7 @@ export default function PureSequenceRummy() {
         </div>
       </section>
 
-      <p className="text-sm text-slate-500 border-t border-slate-800 pt-6">
+      <p className="text-sm text-slate-400 border-t border-slate-800 pt-6">
         <strong className="text-white">18+ only.</strong> Play responsibly: set a budget before you start and enjoy the game
         at your own pace.
       </p>

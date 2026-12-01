@@ -189,7 +189,7 @@ export default function TeenPattiTerms() {
         </div>
       </section>
 
-      <p className="text-xs text-slate-500">
+      <p className="text-xs text-slate-400">
         For players 18+ only. Set a budget before you play and take breaks. Read our{" "}
         <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
       </p>

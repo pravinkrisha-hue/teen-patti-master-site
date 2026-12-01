@@ -130,7 +130,7 @@ export default function TeenPattiMasterWelcomeBonus() {
               </div>
               <div>
                 <p className="font-bold text-[#1a2e21]">
-                  Rohan Mehta <span className="font-normal text-slate-500">• Lead Gaming Editor</span>
+                  Rohan Mehta <span className="font-normal text-slate-400">• Lead Gaming Editor</span>
                 </p>
                 <p>Updated {updatedMonth("teen-patti-master-welcome-bonus")} • Player Knowledge Base</p>
               </div>

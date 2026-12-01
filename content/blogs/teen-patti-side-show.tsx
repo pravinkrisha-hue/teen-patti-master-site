@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import DeeperSections from "./deeperSections";
 import { updatedMonth } from "./pageInfo";
 
 const SLUG = "teen-patti-side-show";
@@ -205,6 +206,8 @@ export default function TeenPattiSideShow() {
         </p>
       </section>
 
+      <DeeperSections slug="teen-patti-side-show" />
+
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Frequently asked questions</h2>
         <div className="space-y-3">
@@ -217,7 +220,7 @@ export default function TeenPattiSideShow() {
         </div>
       </section>
 
-      <p className="text-xs text-slate-500">
+      <p className="text-xs text-slate-400">
         For players 18+ only. Set a budget and play for fun. Read our{" "}
         <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
       </p>

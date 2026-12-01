@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import DeeperSections from "./deeperSections";
 import PlayingCard from "@/app/components/PlayingCard";
 import { updatedMonth } from "./pageInfo";
 
@@ -222,6 +223,8 @@ export default function TeenPattiBestOfFour() {
         </ul>
       </section>
 
+      <DeeperSections slug="teen-patti-best-of-four" />
+
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Frequently asked questions</h2>
         <div className="space-y-3">
@@ -234,7 +237,7 @@ export default function TeenPattiBestOfFour() {
         </div>
       </section>
 
-      <p className="text-xs text-slate-500">
+      <p className="text-xs text-slate-400">
         18+ only. Set a budget and play for fun. Read our{" "}
         <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
       </p>

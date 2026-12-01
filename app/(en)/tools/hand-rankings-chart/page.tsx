@@ -1,0 +1,101 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import Breadcrumbs from "@/app/components/Breadcrumbs";
+import HandRankingVisual from "@/app/components/HandRankingVisual";
+import CopyBox from "@/app/components/tools/CopyBox";
+import { SITE_NAME, SITE_URL } from "@/app/siteTeam";
+import { SHARE_IMAGE } from "@/app/shareImage";
+
+const URL_PATH = "/tools/hand-rankings-chart";
+const TITLE = "Teen Patti Hand Rankings Chart (Free to Embed)";
+const DESCRIPTION =
+  "Teen Patti hand rankings chart: all six hands from Trail to High Card with card pictures and odds out of 22,100 hands. Free to share and embed on your site.";
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: URL_PATH, languages: { "en-IN": URL_PATH, "hi-IN": "/tools/hand-rankings-chart-hindi", "x-default": URL_PATH } },
+  openGraph: { type: "website", url: URL_PATH, siteName: SITE_NAME, locale: "en_IN", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
+};
+
+const EMBED_CODE = `<iframe src="${SITE_URL}/embed/teen-patti-hand-rankings.html" title="Teen Patti hand rankings chart" width="100%" height="560" style="border:0;max-width:720px" loading="lazy"></iframe>
+<p style="font-size:13px">Chart: <a href="${SITE_URL}${URL_PATH}">Teen Patti hand rankings</a> by ${SITE_NAME}</p>`;
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: TITLE,
+  url: `${SITE_URL}${URL_PATH}`,
+  description: DESCRIPTION,
+  isPartOf: { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: SITE_NAME, url: SITE_URL },
+  mainEntity: {
+    "@type": "ItemList",
+    name: "Teen Patti hand rankings, highest to lowest",
+    itemListElement: ["Trail", "Pure Sequence", "Sequence", "Colour", "Pair", "High Card"].map((name, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name,
+    })),
+  },
+};
+
+export default function HandRankingsChartPage() {
+  return (
+    <div className="min-h-screen bg-slate-950 text-white py-10 px-4 sm:px-6 md:px-8 font-sans">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <div className="max-w-4xl mx-auto space-y-8 text-slate-300 leading-relaxed">
+        <Breadcrumbs items={[{ name: "Free Tools", href: "/tools/teen-patti-calculator" }, { name: "Hand Rankings Chart", href: URL_PATH }]} />
+
+        <header className="space-y-4">
+          <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">
+            Free chart
+          </span>
+          <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">Teen Patti Hand Rankings Chart</h1>
+          <p className="text-base sm:text-lg text-slate-400">
+            All six Teen Patti hands from highest to lowest, with a card example of each and how often it is dealt out of
+            22,100 possible hands. Trail is the best hand and High Card the lowest.
+          </p>
+          <p className="text-sm">
+            Hindi में पढ़ें:{" "}
+            <Link href="/tools/hand-rankings-chart-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti hand rankings chart (हिंदी)</Link>
+          </p>
+        </header>
+
+        <HandRankingVisual />
+
+        <section className="space-y-3">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white">Teen Patti hands in order</h2>
+          <ol className="space-y-2 list-decimal pl-6">
+            <li><strong className="text-white">Trail (Trio):</strong> three cards of the same rank. A-A-A is the best hand in the game.</li>
+            <li><strong className="text-white">Pure Sequence:</strong> three cards in a row in the same suit, such as A♠ K♠ Q♠.</li>
+            <li><strong className="text-white">Sequence (Run):</strong> three cards in a row in mixed suits. A-K-Q is highest, then A-2-3.</li>
+            <li><strong className="text-white">Colour (Flush):</strong> three cards of the same suit that are not in a row.</li>
+            <li><strong className="text-white">Pair:</strong> two cards of the same rank; the third card breaks ties.</li>
+            <li><strong className="text-white">High Card:</strong> none of the above; the highest card decides.</li>
+          </ol>
+          <p>
+            Check any hand with the free{" "}
+            <Link href="/tools/teen-patti-calculator" className="text-amber-400 underline">Teen Patti odds calculator</Link>, or read the full{" "}
+            <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Teen Patti sequence list</Link>. हिंदी में:{" "}
+            <Link href="/blog/teen-patti-sequence-list" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti sequence list (हिंदी)</Link>.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white">Embed this chart on your website</h2>
+          <p>
+            Running a card game blog, a YouTube channel page or a gaming forum? You are welcome to use this chart. Copy the
+            code below and paste it into your page. Please keep the credit line under the chart.
+          </p>
+          <CopyBox code={EMBED_CODE} label="Embed code for the Teen Patti hand rankings chart" />
+        </section>
+
+        <p className="text-xs text-slate-400">
+          18+ only. Play for fun and set a budget before you start. Read our{" "}
+          <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> page.
+        </p>
+      </div>
+    </div>
+  );
+}

@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import DeeperSections from "./deeperSections";
 
 // 52 पत्तों में से 3 पत्ते = 22,100 हाथ
 const hands = [
@@ -196,6 +197,8 @@ export default function TeenPattiProbabilityHindi() {
         </p>
       </section>
 
+      <DeeperSections slug="teen-patti-probability-hindi" />
+
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">अक्सर पूछे जाने वाले सवाल</h2>
         <div className="space-y-3">
@@ -208,7 +211,7 @@ export default function TeenPattiProbabilityHindi() {
         </div>
       </section>
 
-      <p className="text-xs text-slate-500">
+      <p className="text-xs text-slate-400">
         18+ के लिए। अपना बजट तय करके खेलें। हमारा{" "}
         <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> पेज पढ़ें।
       </p>

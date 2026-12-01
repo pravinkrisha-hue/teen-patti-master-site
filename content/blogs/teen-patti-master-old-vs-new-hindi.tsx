@@ -203,7 +203,7 @@ export default function TeenPattiMasterOldVsNewHindi() {
               <li>छोटा size (लगभग 35 MB)</li>
               <li>2G/3G data पर भी table जल्दी खुलती है</li>
             </ul>
-            <p className="text-xs text-slate-500">Budget smartphones और simple gameplay के लिए बढ़िया।</p>
+            <p className="text-xs text-slate-400">Budget smartphones और simple gameplay के लिए बढ़िया।</p>
           </div>
           <div className="bg-slate-900/60 p-5 rounded-xl border border-slate-800 space-y-2">
             <h3 className="font-semibold text-amber-300">New version चुनें, अगर</h3>
@@ -213,7 +213,7 @@ export default function TeenPattiMasterOldVsNewHindi() {
               <li>15+ game packs और variations</li>
               <li>मोबाइल OTP से account login</li>
             </ul>
-            <p className="text-xs text-slate-500">नए फ़ोन और VIP features के लिए बढ़िया।</p>
+            <p className="text-xs text-slate-400">नए फ़ोन और VIP features के लिए बढ़िया।</p>
           </div>
         </div>
         <h3 className="text-xl font-semibold text-white">Frame drops, battery और फ़ोन का गर्म होना</h3>
@@ -293,7 +293,7 @@ export default function TeenPattiMasterOldVsNewHindi() {
         </div>
       </section>
 
-      <p className="text-xs text-slate-500">
+      <p className="text-xs text-slate-400">
         18+ के लिए। अपना बजट तय करके खेलें। हमारा{" "}
         <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> पेज पढ़ें।
       </p>

@@ -2,6 +2,7 @@ import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import DeeperSections from "./deeperSections";
 
 const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-probability";
 
@@ -178,6 +179,8 @@ export default function TeenPattiProbability() {
           <Link href="/blog/teen-patti-kaise-jeete" className="text-amber-400 underline">Teen Patti kaise jeete</Link> guide shows how.
         </p>
       </section>
+
+      <DeeperSections slug="teen-patti-probability" />
 
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Frequently asked questions</h2>

@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import DeeperSections from "./deeperSections";
 import PlayingCard from "@/app/components/PlayingCard";
 
 const faqs = [
@@ -247,6 +248,8 @@ export default function Ak47TeenPattiHindi() {
         </p>
       </section>
 
+      <DeeperSections slug="ak47-teen-patti-hindi" />
+
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">अक्सर पूछे जाने वाले सवाल</h2>
         <div className="space-y-3">
@@ -259,7 +262,7 @@ export default function Ak47TeenPattiHindi() {
         </div>
       </section>
 
-      <p className="text-xs text-slate-500">
+      <p className="text-xs text-slate-400">
         18+ के लिए। अपना बजट तय करके खेलें। हमारा{" "}
         <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> पेज पढ़ें।
       </p>

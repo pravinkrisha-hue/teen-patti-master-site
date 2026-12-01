@@ -23,7 +23,7 @@ const FROM = opt("--from");
 const TO = opt("--to") || "HEAD";
 
 // Files whose change affects every page (layout, shared components, global styles, team info)
-const SHARED = [/^app\/layout\.tsx$/, /^app\/components\//, /^app\/globals\.css$/, /^app\/siteTeam\.ts$/];
+const SHARED = [/^app\/\((en|hi)\)\/layout\.tsx$/, /^app\/rootMetadata\.ts$/, /^app\/components\//, /^app\/globals\.css$/, /^app\/siteTeam\.ts$/];
 
 function git(...gitArgs) {
   return execFileSync("git", gitArgs, { encoding: "utf8" });
@@ -59,11 +59,11 @@ async function changedUrls() {
   for (const f of files) {
     const article = f.match(/^content\/blogs\/([\w-]+)\.tsx$/);
     if (article && slugs.has(article[1])) urls.add(`${SITE}/blog/${slugs.get(article[1])}`);
-    else if (f === "app/page.tsx" || f === "content/blogs/allBlogs.ts") urls.add(SITE);
-    else if (f === "app/blog/[slug]/page.tsx") all.filter((u) => u.includes("/blog/")).forEach((u) => urls.add(u));
-    else if (f === "app/games/[slug]/page.tsx") all.filter((u) => u.includes("/games/")).forEach((u) => urls.add(u));
+    else if (f === "app/(en)/page.tsx" || f === "content/blogs/allBlogs.ts") urls.add(SITE);
+    else if (f === "app/(en)/blog/[slug]/page.tsx") all.filter((u) => u.includes("/blog/")).forEach((u) => urls.add(u));
+    else if (f === "app/(en)/games/[slug]/page.tsx") all.filter((u) => u.includes("/games/")).forEach((u) => urls.add(u));
     else {
-      const page = f.match(/^app\/([\w-]+)\/page\.tsx$/);
+      const page = f.match(/^app\/\((?:en|hi)\)\/([\w/-]+)\/page\.tsx$/);
       if (page) urls.add(`${SITE}/${page[1]}`);
     }
   }

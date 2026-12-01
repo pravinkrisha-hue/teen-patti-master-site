@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import DeeperSections from "./deeperSections";
 import PlayingCard from "@/app/components/PlayingCard";
 import { updatedMonth } from "./pageInfo";
 
@@ -255,6 +256,8 @@ export default function MuflisTeenPatti() {
           <Link href="/blog/joker-teen-patti" className="text-amber-400 underline">Joker Teen Patti</Link>.
         </p>
       </section>
+
+      <DeeperSections slug="muflis-teen-patti" />
 
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Frequently asked questions</h2>

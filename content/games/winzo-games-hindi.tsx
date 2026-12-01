@@ -311,7 +311,7 @@ export default function WinzoGamesHindi() {
         </p>
       </section>
 
-      <p className="text-xs text-slate-500">
+      <p className="text-xs text-slate-400">
         18+ के लिए। अपना बजट तय करके खेलें। हमारा{" "}
         <Link href="/responsible-gaming" className="text-amber-400 underline">
           Responsible Gaming

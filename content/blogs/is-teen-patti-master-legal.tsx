@@ -267,7 +267,7 @@ export default function IsTeenPattiMasterLegal() {
           <li><a href="https://www.incometaxindia.gov.in/w/winnings-from-online-games" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">Winnings from online games (Income Tax Department)</a></li>
           <li><a href="https://prsindia.org/billtrack/prs-products/prs-bill-summary-1755751535" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">PRS Legislative Research — Bill summary</a></li>
         </ul>
-        <p className="text-slate-500">
+        <p className="text-slate-400">
           This article is general information, not legal or tax advice. Laws and rules can change; for your own situation,
           a qualified lawyer or tax professional can help.
         </p>

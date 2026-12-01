@@ -64,12 +64,22 @@ export function personSchema(m: TeamMember) {
   };
 }
 
+// The brand's official profiles. The Organization schema lists them as "sameAs" and the footer links to them, so
+// Google and AI engines connect them to this site. Add a profile only once it exists and the site's team runs it.
+export const SOCIAL_LINKS: { name: string; url: string }[] = [
+  { name: "YouTube", url: "https://www.youtube.com/@techtonisguide" },
+  { name: "X", url: "https://x.com/techtonisguide" },
+  { name: "Pinterest", url: "https://www.pinterest.com/techtonisguide/" },
+];
+export const SOCIAL_PROFILES: string[] = SOCIAL_LINKS.map((l) => l.url);
+
 export const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": `${SITE_URL}/#organization`,
   name: SITE_NAME,
   url: SITE_URL,
+  ...(SOCIAL_PROFILES.length ? { sameAs: SOCIAL_PROFILES } : {}),
   logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.png`, width: 512, height: 512 },
   description: SITE_DESCRIPTION,
   email: CONTACT_EMAIL,
@@ -86,8 +96,3 @@ export const publisherRef = {
   name: SITE_NAME,
   logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.png` },
 };
-
-// The brand's official profiles (YouTube, Pinterest, Facebook, X, Instagram, Telegram...). Add each full URL here
-// once the profile exists; the homepage Organization schema lists them as "sameAs" so Google and AI engines connect
-// them to this site. Leave empty until real profiles exist.
-export const SOCIAL_PROFILES: string[] = [];

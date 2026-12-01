@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { SOCIAL_LINKS } from "../siteTeam";
 
 export default function Footer() {
 
@@ -35,6 +36,18 @@ export default function Footer() {
             >
               📥 Teen Patti Master APK Download Guide
             </Link>
+
+            {SOCIAL_LINKS.length > 0 && (
+              <p className="text-xs text-stone-400">
+                Follow us:{" "}
+                {SOCIAL_LINKS.map((l, i) => (
+                  <span key={l.url}>
+                    {i > 0 && " · "}
+                    <a href={l.url} target="_blank" rel="me noopener" className="font-semibold underline hover:text-amber-400 transition">{l.name}</a>
+                  </span>
+                ))}
+              </p>
+            )}
           </div>
 
           {/* Column 3: Game Directories */}

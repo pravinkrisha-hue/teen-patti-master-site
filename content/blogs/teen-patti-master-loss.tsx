@@ -606,7 +606,7 @@ Applications            Optimization            Game Mode
               <li>✓ Treat gaming strictly as paid recreation</li>
             </ul>
           </div>
-          <p className="text-[11px] text-slate-500">
+          <p className="text-[11px] text-slate-400">
             Disclaimer: Online card games involve simulated real-money mechanics and carry inherent financial risk. Play responsibly, enforce your stop-loss boundaries, and participate only if you are 18+ and reside in eligible legal jurisdictions.
           </p>
         </footer>

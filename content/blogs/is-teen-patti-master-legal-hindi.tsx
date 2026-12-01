@@ -171,7 +171,7 @@ export default function IsTeenPattiMasterLegalHindi() {
           <li><a href="https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=155075&ModuleId=3" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">सरकारी press note (PIB)</a></li>
           <li><a href="https://www.incometaxindia.gov.in/w/winnings-from-online-games" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">Online games की जीत पर tax (Income Tax Department)</a></li>
         </ul>
-        <p className="text-xs text-slate-500">
+        <p className="text-xs text-slate-400">
           18+ के लिए। यह सामान्य जानकारी है, कानूनी या tax सलाह नहीं। हमारा{" "}
           <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> पेज भी पढ़ें।
         </p>

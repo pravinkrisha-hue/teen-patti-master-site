@@ -480,17 +480,17 @@ export default function TeenPattiMasterVsGoldPage() {
                 <tr>
                   <td className="p-3.5 font-bold text-white">Dragon vs Tiger</td>
                   <td className="p-3.5 text-emerald-400 font-semibold">Available (15s Fast)</td>
-                  <td className="p-3.5 text-slate-500">Not Available</td>
+                  <td className="p-3.5 text-slate-400">Not Available</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Multiplier Crash</td>
                   <td className="p-3.5 text-emerald-400 font-semibold">Available (Arcade Mode)</td>
-                  <td className="p-3.5 text-slate-500">Unavailable</td>
+                  <td className="p-3.5 text-slate-400">Unavailable</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Car Roulette</td>
                   <td className="p-3.5 text-emerald-400 font-semibold">Available</td>
-                  <td className="p-3.5 text-slate-500">Not Available</td>
+                  <td className="p-3.5 text-slate-400">Not Available</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Point / Pool Rummy</td>
@@ -679,33 +679,33 @@ export default function TeenPattiMasterVsGoldPage() {
               <tbody className="divide-y divide-slate-800">
                 <tr>
                   <td className="p-3.5 font-bold text-white">Looking For Casual Fun With Friends</td>
-                  <td className="p-3.5 text-slate-500">—</td>
+                  <td className="p-3.5 text-slate-400">—</td>
                   <td className="p-3.5 text-emerald-400 font-bold">[X]</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Risk-Free Virtual Chips Preferred</td>
-                  <td className="p-3.5 text-slate-500">—</td>
+                  <td className="p-3.5 text-slate-400">—</td>
                   <td className="p-3.5 text-emerald-400 font-bold">[X]</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Real Money Payouts &amp; Wins</td>
                   <td className="p-3.5 text-emerald-400 font-bold">[X]</td>
-                  <td className="p-3.5 text-slate-500">—</td>
+                  <td className="p-3.5 text-slate-400">—</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Likes Fast-Action Arcade (Tiger/Crash)</td>
                   <td className="p-3.5 text-emerald-400 font-bold">[X]</td>
-                  <td className="p-3.5 text-slate-500">—</td>
+                  <td className="p-3.5 text-slate-400">—</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Demands Quick Table Decisions (10s)</td>
                   <td className="p-3.5 text-emerald-400 font-bold">[X]</td>
-                  <td className="p-3.5 text-slate-500">—</td>
+                  <td className="p-3.5 text-slate-400">—</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-bold text-white">Low RAM &amp; Data Usage</td>
                   <td className="p-3.5 text-emerald-400 font-bold">[X]</td>
-                  <td className="p-3.5 text-slate-500">—</td>
+                  <td className="p-3.5 text-slate-400">—</td>
                 </tr>
               </tbody>
             </table>
@@ -734,7 +734,7 @@ export default function TeenPattiMasterVsGoldPage() {
         </section>
 
         {/* Footer */}
-        <footer className="pt-6 border-t border-slate-800 text-center text-xs text-slate-500 space-y-2">
+        <footer className="pt-6 border-t border-slate-800 text-center text-xs text-slate-400 space-y-2">
           <p>© 2026 TeenPattiMaster. All rights reserved. Please play responsibly within personal limits.</p>
           <p>
             <Link href="/" className="hover:text-amber-300">Home</Link> |{" "}

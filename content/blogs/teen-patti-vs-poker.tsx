@@ -2,6 +2,7 @@ import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import DeeperSections from "./deeperSections";
 
 const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-vs-poker";
 
@@ -184,6 +185,8 @@ export default function TeenPattiVsPoker() {
         </p>
       </section>
 
+      <DeeperSections slug="teen-patti-vs-poker" />
+
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Frequently asked questions</h2>
         <div className="space-y-3">
@@ -196,7 +199,7 @@ export default function TeenPattiVsPoker() {
         </div>
       </section>
 
-      <p className="text-sm text-slate-500">
+      <p className="text-sm text-slate-400">
         Both games are best enjoyed without money at stake. Online money games are banned in India under the 2025 Online Gaming
         Act — see <Link href="/blog/is-teen-patti-master-legal" className="text-amber-400 underline">is Teen Patti Master legal?</Link>
       </p>

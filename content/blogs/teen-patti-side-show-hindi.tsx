@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import DeeperSections from "./deeperSections";
 
 const faqs = [
   {
@@ -199,6 +200,8 @@ export default function TeenPattiSideShowHindi() {
         </p>
       </section>
 
+      <DeeperSections slug="teen-patti-side-show-hindi" />
+
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">अक्सर पूछे जाने वाले सवाल</h2>
         <div className="space-y-3">
@@ -211,7 +214,7 @@ export default function TeenPattiSideShowHindi() {
         </div>
       </section>
 
-      <p className="text-xs text-slate-500">
+      <p className="text-xs text-slate-400">
         18+ के लिए। अपना बजट तय करके खेलें। हमारा{" "}
         <Link href="/responsible-gaming" className="text-amber-400 underline">Responsible Gaming</Link> पेज पढ़ें।
       </p>
