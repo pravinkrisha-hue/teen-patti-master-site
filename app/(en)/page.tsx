@@ -602,8 +602,8 @@ export default function Home() {
       />
 
       {/* 1. Header & Navigation */}
-      <nav className="bg-slate-900/90 backdrop-blur-md border-b border-slate-800 px-6 py-4 flex justify-between items-center sticky top-0 z-50">
-        <Link href="/" className="text-2xl font-black text-amber-400 tracking-wide flex items-center gap-3">
+      <nav className="bg-slate-900 border-b border-slate-800 px-6 py-4 flex justify-between items-center sticky top-0 z-50">
+        <Link href="/" prefetch={false} className="text-2xl font-black text-amber-400 tracking-wide flex items-center gap-3">
           <div className="w-8 h-8 relative overflow-hidden rounded-md flex-shrink-0">
             <Image 
               src="/teen-patti-master.webp" 
@@ -616,7 +616,7 @@ export default function Home() {
           <span>Tech<span className="text-white">tonis</span></span>
         </Link>
         <div className="hidden md:flex space-x-6 text-sm font-semibold text-gray-300">
-          <Link href="/" className="hover:text-amber-400 transition">Home</Link>
+          <Link href="/" prefetch={false} className="hover:text-amber-400 transition">Home</Link>
           <a href="#games" className="hover:text-amber-400 transition">All Games</a>
           <a href="#posts" className="hover:text-amber-400 transition">Guides &amp; Posts</a>
           <a href="#guide" className="hover:text-amber-400 transition">App Guide</a>
@@ -633,7 +633,7 @@ export default function Home() {
           Your complete Teen Patti Master guide: download and install the latest APK, learn the rules and hand rankings in English or Hindi, and claim the ₹51 welcome bonus.
         </p>
         <p className="-mt-5 mb-6 text-sm">
-          <Link href="/hi" hrefLang="hi-IN" className="text-amber-300 hover:underline">टीन पट्टी मास्टर — हिंदी में पढ़ें →</Link>
+          <Link href="/hi" prefetch={false} hrefLang="hi-IN" className="text-amber-300 hover:underline">टीन पट्टी मास्टर — हिंदी में पढ़ें →</Link>
         </p>
 
         {/* Search Bar */}
