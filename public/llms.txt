@@ -23,7 +23,7 @@
 - Highest sequence is A-K-Q, then A-2-3 on most tables, then K-Q-J down to 4-3-2 (the lowest).
 - There are 22,100 possible three-card hands; a Trail appears about once in 425 hands and three hands in four are High Card.
 - Blind players bet half of what Seen (Chaal) players bet; a Seen player can ask the previous Seen player for a side show.
-- Teen Patti Master is an Android app installed from an APK file; it runs on Android 5.0 or newer. iPhones cannot install APK files, so iPhone users play on an Android phone or tablet.
+- Teen Patti Master works on Android and iPhone. On Android it installs from an APK file (Android 5.0 or newer); on iPhone the download button opens its App Store page.
 - The ₹51 welcome bonus is claimed by binding a 10-digit mobile number and verifying the OTP; winnings from it become withdrawable after the app's wagering requirement.
 - Teen Patti Master support works through the in-app chat; there is no public phone or WhatsApp helpline.
 
@@ -93,8 +93,8 @@
 - [Teen Patti Vungo क्या है: APK और bonus (Hindi)](https://www.techtonis.com/blog/teen-patti-master-vungo-hindi): Teen Patti Vungo: APK, mobile binding and bonus, in Hindi
 - [New Version 2026 vs Old Version](https://www.techtonis.com/blog/teen-patti-master-old-vs-new): What the new APK version adds and which version suits your phone
 - [Teen Patti Master old vs new version तुलना (Hindi)](https://www.techtonis.com/blog/teen-patti-master-old-vs-new-hindi): Teen Patti Master old vs new version comparison, in Hindi
-- [Teen Patti Master on iPhone (iOS)](https://www.techtonis.com/blog/teen-patti-master-iphone): Why the APK is for Android and how iPhone users can play
-- [Teen Patti Master iPhone में कैसे खेलें (Hindi)](https://www.techtonis.com/blog/teen-patti-master-iphone-hindi): How iPhone users can play the Android APK, in Hindi
+- [Teen Patti Master on iPhone (iOS)](https://www.techtonis.com/blog/teen-patti-master-iphone): How to install Teen Patti Master on iPhone from the App Store
+- [Teen Patti Master iPhone में कैसे खेलें (Hindi)](https://www.techtonis.com/blog/teen-patti-master-iphone-hindi): How to install Teen Patti Master on iPhone, in Hindi
 - [Login Problems](https://www.techtonis.com/blog/teen-patti-master-login): OTP, blocked account and lost guest ID fixes
 - [Login Problem (Hindi)](https://www.techtonis.com/blog/teen-patti-master-login-hindi): The same login fixes in Hindi
 - [Offline Mode](https://www.techtonis.com/blog/teen-patti-master-offline): Practising without internet

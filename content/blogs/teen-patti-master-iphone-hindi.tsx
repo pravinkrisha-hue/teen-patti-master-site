@@ -2,30 +2,30 @@ import React from "react";
 import Link from "next/link";
 
 const comparison = [
-  { question: "ऐप कैसे install होते हैं", android: "App store या APK file से", iphone: "सिर्फ़ App Store से" },
-  { question: "Teen Patti Master APK", android: "Install होकर आराम से चलता है", iphone: "iOS पर support नहीं" },
+  { question: "कैसे install होता है", android: "Download बटन से APK file", iphone: "Download बटन App Store खोलता है" },
+  { question: "Games और tables", android: "वही Teen Patti tables, variations और Rummy", iphone: "वही Teen Patti tables, variations और Rummy" },
 ];
 
 const faqs = [
   {
     q: "क्या Teen Patti Master iPhone के लिए उपलब्ध है?",
-    a: "Teen Patti Master Android के लिए बना है और APK file से install होता है। iPhone पर ऐप सिर्फ़ App Store से install होते हैं, इसलिए Teen Patti Master APK iOS पर नहीं चलता।",
+    a: "हाँ। Teen Patti Master Android के साथ iPhone पर भी चलता है। iPhone पर इस पेज का download बटन दबाएँ, ऐप का App Store पेज खुल जाएगा और आप उसे किसी भी दूसरे ऐप की तरह install कर सकते हैं।",
   },
   {
-    q: "क्या iPhone या iPad पर Teen Patti Master APK install कर सकते हैं?",
-    a: "नहीं। APK file Android का package है और iOS उसे खोल नहीं पाता। Teen Patti Master खेलने के लिए Android 5.0 या उससे नए version वाला Android फ़ोन या tablet इस्तेमाल करें।",
+    q: "क्या iPhone पर APK file चाहिए?",
+    a: "नहीं। APK file सिर्फ़ Android के लिए है। iPhone पर ऐप App Store से install होते हैं, इसलिए iPhone पर download बटन APK की जगह App Store खोलता है।",
   },
   {
-    q: "क्या एक Teen Patti Master account एक से ज़्यादा फ़ोन पर चला सकते हैं?",
-    a: "हाँ। आपका account आपके bind किए मोबाइल नंबर से जुड़ा होता है, इसलिए उसी नंबर और OTP से आप किसी दूसरे Android फ़ोन पर भी login कर सकते हैं।",
+    q: "क्या एक ही account iPhone और Android दोनों पर चला सकते हैं?",
+    a: "हाँ। आपका account आपके bind किए मोबाइल नंबर से जुड़ा होता है, इसलिए उसी नंबर और OTP से आप iPhone या Android फ़ोन पर login कर सकते हैं।",
   },
   {
-    q: "iPhone वालों के लिए खेलने का सबसे आसान तरीका क्या है?",
-    a: "घर का कोई भी Android फ़ोन या tablet इस्तेमाल करें, जैसे परिवार के किसी सदस्य का फ़ोन या कोई extra device। उस पर APK install करें, अपना मोबाइल नंबर bind करें, और जब भी वह device उठाएँ, आपका account तैयार मिलेगा।",
+    q: "क्या Teen Patti Master iPad पर चलता है?",
+    a: "iPad पर download बटन खोलें। अगर App Store पेज पर ऐप आपके device के लिए दिखे, तो Get दबाकर install करें।",
   },
   {
-    q: "क्या App Store पर Teen Patti Master ऐप है?",
-    a: "Teen Patti Master Android APK के रूप में मिलता है। App Store में search करने पर दूसरे Teen Patti games दिखेंगे, जो अलग ऐप हैं और उनके account भी अलग होते हैं।",
+    q: "iPhone पर ₹51 welcome bonus कैसे मिलेगा?",
+    a: "ऐप खोलें, profile पर tap करें और Bind Mobile चुनें। नंबर और OTP डालें, welcome bonus Android की तरह ही जुड़ जाएगा।",
   },
 ];
 
@@ -49,11 +49,12 @@ export default function TeenPattiMasterIphoneHindi() {
           iPhone • हिंदी गाइड
         </span>
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
-          Teen Patti Master iPhone Mein Kaise Khele? iOS वालों के लिए आसान तरीके
+          Teen Patti Master iPhone Mein Kaise Khele? Install करने का आसान तरीका
         </h1>
         <p className="text-base sm:text-lg text-slate-400">
-          बहुत से iPhone वाले भी उन Teen Patti Master tables पर बैठना चाहते हैं जहाँ उनके दोस्त खेल रहे हैं। इस गाइड में जानें
-          कि ऐप कैसे काम करता है, APK Android की file क्यों है, और खेलना शुरू करने के सबसे आसान तरीके कौन से हैं।
+          Teen Patti Master Android के साथ iPhone पर भी चलता है, यानी आप भी उन्हीं tables पर बैठ सकते हैं जहाँ आपके दोस्त खेल
+          रहे हैं। इस गाइड में जानें कि iPhone पर ऐप कैसे install करें, Android APK से क्या फ़र्क है, और एक ही account दोनों पर
+          कैसे चलाएँ।
         </p>
         <p className="text-sm">
           Read in English:{" "}
@@ -66,71 +67,47 @@ export default function TeenPattiMasterIphoneHindi() {
       <section className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6 space-y-2">
         <h2 className="text-xl font-bold text-amber-300">छोटा जवाब</h2>
         <p>
-          Teen Patti Master एक <strong className="text-white">Android APK</strong> है, और iPhone पर ऐप सिर्फ़ App Store से
-          install होते हैं, इसलिए यह APK iOS पर नहीं चलता। आसान तरीका: घर के किसी Android फ़ोन या tablet पर ऐप install करें
-          और <strong className="text-white">अपना मोबाइल नंबर</strong> bind करके login करें। आपका account नंबर से जुड़ा रहता
-          है, device से नहीं।
+          हाँ, Teen Patti Master <strong className="text-white">iPhone पर चलता है</strong>। iPhone पर इस पेज का download बटन
+          दबाएँ, ऐप का App Store पेज खुलेगा, वहाँ Get दबाएँ। फिर ऐप खोलकर <strong className="text-white">अपना मोबाइल नंबर</strong>{" "}
+          bind करें। आपका account नंबर से जुड़ा रहता है, इसलिए वही account Android पर भी चलता है।
         </p>
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-2xl sm:text-3xl font-bold text-white">APK सिर्फ़ Android के लिए क्यों है</h2>
-        <p>
-          Teen Patti Master एक <strong className="text-white">APK file</strong> के रूप में आता है, जो Android का standard
-          install package है। Android पर एक बार permission देने के बाद आप browser से सीधे APK install कर सकते हैं, और
-          ज़्यादातर खिलाड़ी ऐप ऐसे ही लेते हैं। iPhone और iPad का तरीका अलग है: iOS का हर ऐप App Store से install होता है और
-          iOS APK file नहीं खोल पाता। इसी वजह से Teen Patti Master APK सिर्फ़ Android फ़ोन और tablet पर install होता है।
-        </p>
-        <p>
-          अच्छी बात यह है कि ऐप हल्का है और Android 5.0 या उससे नए लगभग हर Android device पर चलता है, पुराने और सस्ते फ़ोन
-          पर भी।
-        </p>
-      </section>
-
-      <section className="space-y-4">
-        <h2 className="text-2xl sm:text-3xl font-bold text-white">iPhone वालों के लिए खेलने के आसान तरीके</h2>
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">iPhone पर Teen Patti Master कैसे install करें</h2>
         <ol className="space-y-3 list-decimal pl-6">
           <li>
-            <strong className="text-white">घर का कोई Android फ़ोन या tablet लें।</strong> परिवार के किसी सदस्य का फ़ोन, कोई
-            extra handset या tablet, सब चलेगा। उस पर ऐप install करें और अपने नंबर से login करें।
+            <strong className="text-white">iPhone पर यह पेज खोलें</strong> और download बटन दबाएँ। iPhone पर यह ऐप का App
+            Store पेज खोलता है।
           </li>
           <li>
-            <strong className="text-white">अपना ही मोबाइल नंबर bind करें।</strong> आपका account और balance आपके नंबर से जुड़े
-            होते हैं, device से नहीं, इसलिए OTP से आप किसी भी Android फ़ोन पर login कर सकते हैं।
+            <strong className="text-white">Get दबाएँ</strong> और Face ID, Touch ID या Apple ID password से confirm करें,
+            जैसे किसी भी ऐप के लिए करते हैं।
           </li>
           <li>
-            <strong className="text-white">बाकी सब कामों के लिए iPhone रखें।</strong> OTP वाला SMS आपके iPhone पर ही आता है,
-            तो Android device पर login verify करना आसान रहता है।
+            <strong className="text-white">Install होने के बाद</strong> home screen से Teen Patti Master खोलें।
+          </li>
+          <li>
+            <strong className="text-white">अपना मोबाइल नंबर bind करें:</strong> profile पर tap करें, Bind Mobile चुनें और
+            OTP डालें। इससे आपका account save हो जाता है और ₹51 welcome bonus मिल जाता है।
           </li>
         </ol>
-      </section>
-
-      <section className="space-y-4">
-        <h2 className="text-2xl sm:text-3xl font-bold text-white">Android device पर Teen Patti Master कैसे install करें</h2>
-        <ol className="space-y-2 list-decimal pl-6">
-          <li>Android फ़ोन पर यह पेज खोलें और download बटन दबाएँ।</li>
-          <li>APK download हो जाए तो उस पर tap करके खोलें।</li>
-          <li>Android पूछे तो browser से install की permission दें, फिर Install दबाएँ।</li>
-          <li>ऐप खोलें, profile पर tap करें और Bind Mobile चुनें, ताकि आपका नंबर जुड़ जाए और ₹51 welcome bonus मिल जाए।</li>
-        </ol>
-        <p>
-          Install के समय कोई message दिखे तो हमारी{" "}
-          <Link href="/blog/teen-patti-master-download-guide-hindi" className="text-amber-400 underline">download और install हिंदी गाइड</Link>{" "}
-          हर स्टेप समझाती है, और{" "}
-          <Link href="/blog/teen-patti-master-apk-download-hindi" className="text-amber-400 underline">APK download हिंदी गाइड</Link>{" "}
-          में system requirements और permissions की पूरी जानकारी है।
-        </p>
       </section>
 
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">iPhone vs Android: एक नज़र में</h2>
+        <p>
+          Android पर Teen Patti Master एक <strong className="text-white">APK file</strong> से install होता है, जो browser से
+          download होती है। iPhone पर हर ऐप App Store से install होता है, इसलिए iPhone पर वही download बटन App Store खोलता है।
+          Tables, game modes और नियम दोनों पर एक जैसे हैं।
+        </p>
         <div className="overflow-x-auto rounded-2xl border border-slate-800">
           <table className="w-full text-left text-sm">
             <thead className="bg-slate-900 text-amber-300">
               <tr>
                 <th className="p-3">सवाल</th>
                 <th className="p-3">Android</th>
-                <th className="p-3">iPhone / iPad</th>
+                <th className="p-3">iPhone</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-800">
@@ -144,7 +121,7 @@ export default function TeenPattiMasterIphoneHindi() {
               <tr>
                 <td className="p-3 text-white">आपका account</td>
                 <td className="p-3" colSpan={2}>
-                  आपके मोबाइल नंबर से जुड़ा, इसलिए जिस भी Android device पर login करें, वहाँ चलेगा
+                  आपके मोबाइल नंबर से जुड़ा, इसलिए OTP से iPhone या Android किसी पर भी login करें
                 </td>
               </tr>
             </tbody>
@@ -153,9 +130,21 @@ export default function TeenPattiMasterIphoneHindi() {
       </section>
 
       <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Android फ़ोन पर install करना हो तो</h2>
+        <p>
+          Android पर download बटन APK file save करता है। Android पूछे तो browser से install की permission दें, फिर Install
+          दबाएँ। कोई message दिखे तो हमारी{" "}
+          <Link href="/blog/teen-patti-master-download-guide-hindi" className="text-amber-400 underline">download और install हिंदी गाइड</Link>{" "}
+          हर स्टेप समझाती है, और{" "}
+          <Link href="/blog/teen-patti-master-apk-download-hindi" className="text-amber-400 underline">APK download हिंदी गाइड</Link>{" "}
+          में system requirements और permissions की पूरी जानकारी है।
+        </p>
+      </section>
+
+      <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">पहली table से पहले खेल समझ लें</h2>
         <p>
-          जब तक Android device तैयार हो रहा है, नियम सीख लें: पहले{" "}
+          पहले{" "}
           <Link href="/blog/teen-patti-master-kaise-khele" className="text-amber-400 underline">Teen Patti Master कैसे खेलें</Link>{" "}
           पढ़ें, फिर{" "}
           <Link href="/blog/teen-patti-sequence-list" className="text-amber-400 underline">Teen Patti sequence list</Link>{" "}

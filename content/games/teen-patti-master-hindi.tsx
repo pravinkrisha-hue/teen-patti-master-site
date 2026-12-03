@@ -8,9 +8,9 @@ export const meta = {
 };
 
 const glance = [
-  { label: "प्लेटफ़ॉर्म", value: "Android app (APK file)" },
+  { label: "प्लेटफ़ॉर्म", value: "Android (APK file) और iPhone (App Store)" },
   { label: "ऐप का साइज़", value: "लगभग 45-50 MB (version के हिसाब से बदल सकता है)" },
-  { label: "किस पर चलता है", value: "Android 5.0 और उससे ऊपर, budget phones सहित" },
+  { label: "किस पर चलता है", value: "Android 5.0 और उससे ऊपर, budget phones सहित, और iPhone" },
   { label: "Welcome bonus", value: "₹51, mobile number OTP से bind करने पर" },
   {
     label: "Game modes",
@@ -85,7 +85,7 @@ const faqs = [
   },
   {
     q: "Teen Patti Master किन फ़ोन पर चलता है?",
-    a: "Android 5.0 और उससे ऊपर वाले फ़ोन पर, budget phones सहित। ऐप लगभग 45-50 MB का है। यह Android APK है, इसलिए iPhone या iPad पर install नहीं होता।",
+    a: "Android 5.0 और उससे ऊपर वाले फ़ोन पर, budget phones सहित। ऐप लगभग 45-50 MB का है। iPhone पर download बटन इसका App Store पेज खोलता है।",
   },
   {
     q: "₹51 bonus कैसे claim करें?",
@@ -260,7 +260,7 @@ export default function TeenPattiMasterGameHindi() {
             <li key={`install-${i}`}>{s}</li>
           ))}
         </ol>
-        <p>iPhone या iPad पर यह APK install नहीं होता।</p>
+        <p>iPhone पर download बटन ऐप का App Store पेज खोलता है; वहाँ Get दबाकर install करें। पूरा तरीका हमारी <Link href="/blog/teen-patti-master-iphone-hindi" className="text-amber-400 underline">iPhone हिंदी गाइड</Link> में है।</p>
       </section>
 
       <section className="space-y-4">

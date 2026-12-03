@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     q: "क्या iPhone पर Teen Patti Master इंस्टॉल हो सकता है?",
-    a: "नहीं। APK फाइल सिर्फ़ Android पर चलती है। iPhone पर APK इंस्टॉल नहीं होती, और जो साइट \"iOS APK\" देने की बात करे, वह असली नहीं है।",
+    a: "हाँ। iPhone पर download बटन दबाएँ, ऐप का App Store पेज खुलेगा, वहाँ Get दबाएँ। APK फाइल सिर्फ़ Android के लिए है; iPhone पर ऐप App Store से इंस्टॉल होते हैं, इसलिए \"iOS APK\" देने वाली साइट से बचें।",
   },
   {
     q: "इंस्टॉल करते समय \"Parse error\" आए तो कैसे ठीक करें?",

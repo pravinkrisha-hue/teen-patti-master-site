@@ -42,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  const toolUrls: MetadataRoute.Sitemap = ['teen-patti-calculator', 'teen-patti-calculator-hindi', 'hand-rankings-chart', 'hand-rankings-chart-hindi'].map((slug) => ({
+  const toolUrls: MetadataRoute.Sitemap = ['teen-patti-calculator', 'teen-patti-calculator-hindi', 'hand-rankings-chart', 'hand-rankings-chart-hindi', 'teen-patti-variation-odds'].map((slug) => ({
     url: `${baseUrl}/tools/${slug}`,
     lastModified: day(PAGE_DATES['/tools']),
     changeFrequency: 'monthly',

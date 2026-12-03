@@ -76,7 +76,8 @@ export default function HandRankingsChartPage() {
           </ol>
           <p>
             Check any hand with the free{" "}
-            <Link href="/tools/teen-patti-calculator" className="text-amber-400 underline">Teen Patti odds calculator</Link>, or read the full{" "}
+            <Link href="/tools/teen-patti-calculator" className="text-amber-400 underline">Teen Patti odds calculator</Link>, compare{" "}
+            <Link href="/tools/teen-patti-variation-odds" className="text-amber-400 underline">odds in AK47, Joker and Best of Four</Link>, or read the full{" "}
             <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Teen Patti sequence list</Link>. हिंदी में:{" "}
             <Link href="/blog/teen-patti-sequence-list" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti sequence list (हिंदी)</Link>.
           </p>

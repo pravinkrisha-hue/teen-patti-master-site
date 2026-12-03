@@ -1,0 +1,31 @@
+variation,hand,hands,total_hands,percent
+Classic,Trail,52,22100,0.24
+Classic,Pure Sequence,48,22100,0.22
+Classic,Sequence,720,22100,3.26
+Classic,Colour,1096,22100,4.96
+Classic,Pair,3744,22100,16.94
+Classic,High Card,16440,22100,74.39
+AK47,Trail,5780,22100,26.15
+AK47,Pure Sequence,716,22100,3.24
+AK47,Sequence,2292,22100,10.37
+AK47,Colour,1924,22100,8.71
+AK47,Pair,6528,22100,29.54
+AK47,High Card,4860,22100,21.99
+Lowest Joker,Trail,3796,22100,17.18
+Lowest Joker,Pure Sequence,1952,22100,8.83
+Lowest Joker,Sequence,5856,22100,26.50
+Lowest Joker,Colour,2624,22100,11.87
+Lowest Joker,Pair,7872,22100,35.62
+Lowest Joker,High Card,0,22100,0.00
+Highest Joker,Trail,3796,22100,17.18
+Highest Joker,Pure Sequence,1936,22100,8.76
+Highest Joker,Sequence,5808,22100,26.28
+Highest Joker,Colour,2640,22100,11.95
+Highest Joker,Pair,7920,22100,35.84
+Highest Joker,High Card,0,22100,0.00
+Best of Four,Trail,2509,270725,0.93
+Best of Four,Pure Sequence,2308,270725,0.85
+Best of Four,Sequence,29052,270725,10.73
+Best of Four,Colour,41376,270725,15.28
+Best of Four,Pair,71856,270725,26.54
+Best of Four,High Card,123624,270725,45.66

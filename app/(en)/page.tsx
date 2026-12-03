@@ -509,7 +509,7 @@ export default function Home() {
       id: 15,
       badge: "DEVICES",
       q: "Can I play Teen Patti Master on iPhone or PC?",
-      a: "Teen Patti Master is built for Android phones running Android 5.0 or newer. On a PC you can play through an Android emulator such as BlueStacks or LDPlayer. There is no iPhone version, so any site offering an iOS download is not genuine."
+      a: "Yes. Teen Patti Master works on Android phones (Android 5.0 or newer, from an APK file) and on iPhone, where the download button opens its App Store page. On a PC you can play through an Android emulator such as BlueStacks or LDPlayer."
     },
     {
       id: 16,
@@ -580,7 +580,7 @@ export default function Home() {
               "about": {
                 "@type": "SoftwareApplication",
                 "name": "Teen Patti Master",
-                "operatingSystem": "Android",
+                "operatingSystem": "Android, iOS",
                 "applicationCategory": "GameApplication"
               },
               "reviewedBy": personSchema(REVIEWER)
@@ -699,7 +699,7 @@ export default function Home() {
 
               <div className="pt-4 border-t border-slate-800/80 flex justify-between items-center mt-4">
                 <div>
-                  <div className="text-xs text-gray-400">Android app</div>
+                  <div className="text-xs text-gray-400">Mobile app</div>
                 </div>
                 <div className="flex items-center gap-2">
                   <Link
@@ -813,7 +813,7 @@ export default function Home() {
                 </tr>
                 <tr className="hover:bg-slate-800/40">
                   <td className="py-3 font-semibold text-gray-400">Platform</td>
-                  <td className="py-3 text-emerald-400 font-medium">Android (APK file)</td>
+                  <td className="py-3 text-emerald-400 font-medium">Android (APK file) and iPhone (App Store)</td>
                 </tr>
                 <tr className="hover:bg-slate-800/40">
                   <td className="py-3 font-semibold text-gray-400">APK Package Size</td>
@@ -829,7 +829,7 @@ export default function Home() {
                 </tr>
                 <tr className="hover:bg-slate-800/40">
                   <td className="py-3 font-semibold text-gray-400">Compatibility</td>
-                  <td className="py-3">Android 5.0 and above</td>
+                  <td className="py-3">Android 5.0 and above, and iPhone</td>
                 </tr>
               </tbody>
             </table>

@@ -10,6 +10,7 @@ export const rootMetadata: Metadata = {
   alternates: {
     canonical: "/",
     languages: { "en-IN": "/", "hi-IN": "/hi", "x-default": "/" },
+    types: { "application/rss+xml": [{ url: "/rss.xml", title: "Techtonis guides (RSS)" }] },
   },
   // Let search engines show large image previews and full-length snippets.
   // vercel.app copies stay noindex through the X-Robots-Tag header in next.config.ts.

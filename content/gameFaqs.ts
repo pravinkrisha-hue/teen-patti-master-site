@@ -11,7 +11,7 @@ export const GAME_FAQS: Record<string, Faq[]> = {
     },
     {
       q: "Which phones does Teen Patti Master work on?",
-      a: "Teen Patti Master works on Android 5.0 and above, including budget phones, and the app is about 45–50 MB. It is an Android APK, so it does not install on iPhone or iPad.",
+      a: "Teen Patti Master works on Android 5.0 and above, including budget phones, and the app is about 45–50 MB. On iPhone, the download button opens its App Store page.",
     },
     {
       q: "How do I claim the ₹51 welcome bonus?",

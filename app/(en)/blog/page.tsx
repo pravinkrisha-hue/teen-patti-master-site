@@ -24,7 +24,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: "/blog" },
+  alternates: { canonical: "/blog", types: { "application/rss+xml": [{ url: "/rss.xml", title: "Techtonis guides (RSS)" }] } },
   openGraph: { type: "website", url: "/blog", siteName: "Techtonis", locale: "en_IN", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
 };
 

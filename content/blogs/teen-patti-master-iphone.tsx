@@ -4,23 +4,23 @@ import Link from "next/link";
 const faqs = [
   {
     q: "Is Teen Patti Master available for iPhone?",
-    a: "Teen Patti Master is made for Android and installs from an APK file. iPhones install apps only from the App Store, so the Teen Patti Master APK does not run on iOS.",
+    a: "Yes. Teen Patti Master works on iPhone as well as Android. On an iPhone, tap the download button on this page and it opens the app's App Store page, where you install it like any other iPhone app.",
   },
   {
-    q: "Can I install the Teen Patti Master APK on an iPhone or iPad?",
-    a: "No. APK files are Android packages, and iOS cannot open them. To play Teen Patti Master, use an Android phone or tablet running Android 5.0 or newer.",
+    q: "Do I need an APK file on iPhone?",
+    a: "No. The APK file is only for Android. iPhones install apps from the App Store, so on an iPhone the download button takes you to the App Store instead of downloading an APK.",
   },
   {
-    q: "Can I use my Teen Patti Master account on more than one phone?",
-    a: "Yes. Your account is linked to your bound mobile number, so you can log in on another Android phone with the same number and an OTP.",
+    q: "Can I use the same Teen Patti Master account on iPhone and Android?",
+    a: "Yes. Your account is linked to your bound mobile number, so you can log in on your iPhone or an Android phone with the same number and an OTP.",
   },
   {
-    q: "What is the easiest way for an iPhone user to play?",
-    a: "Use any Android phone or tablet in your home, such as a family member's phone or a spare device. Install the APK there, bind your own mobile number, and your account is ready whenever you pick up that device.",
+    q: "Does Teen Patti Master work on iPad?",
+    a: "Open the download button on your iPad. If the App Store page offers the app for your device, tap Get to install it.",
   },
   {
-    q: "Is there a Teen Patti Master app on the App Store?",
-    a: "Teen Patti Master is distributed as an Android APK. If you search the App Store you will find other Teen Patti games, which are separate apps with their own accounts.",
+    q: "How do I get the ₹51 welcome bonus on iPhone?",
+    a: "Open the app, tap your profile and choose Bind Mobile. Enter your number and the OTP, and the welcome bonus is added the same way as on Android.",
   },
 ];
 
@@ -43,89 +43,65 @@ export default function TeenPattiMasterIphone() {
           Install guide • iPhone &amp; iOS
         </span>
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
-          Teen Patti Master on iPhone (iOS): How to Play
+          Teen Patti Master on iPhone (iOS): How to Install and Play
         </h1>
         <p className="text-sm mt-2">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-iphone-hindi" hrefLang="hi-IN" className="text-amber-400 underline">iPhone पर कैसे खेलें, हिंदी में पढ़ें</Link></p>
         <p className="text-base sm:text-lg text-slate-400">
-          Lots of iPhone users want to join the Teen Patti Master tables their friends are playing. Here is how the app works,
-          why the APK is an Android file, and the simplest ways to get playing.
+          Teen Patti Master works on iPhone as well as Android, so you can join the same tables as your friends. Here is how to
+          install it on an iPhone, how it differs from the Android APK, and how to keep one account on both.
         </p>
       </header>
 
       <section className="space-y-4">
-        <h2 className="text-2xl sm:text-3xl font-bold text-white">Why the APK is for Android</h2>
-        <p>
-          Teen Patti Master comes as an <strong className="text-white">APK file</strong>, the standard install package for
-          Android. Android lets you install an APK straight from your browser after you allow it once, which is how most players
-          get the app. iPhones and iPads work differently: every iOS app is installed from the App Store, and iOS cannot open APK
-          files. That is why the Teen Patti Master APK installs on Android phones and tablets only.
-        </p>
-        <p>
-          The good news is that the app is light and runs on almost any Android device with Android 5.0 or newer, including
-          older and budget phones.
-        </p>
-      </section>
-
-      <section className="space-y-4">
-        <h2 className="text-2xl sm:text-3xl font-bold text-white">Easy ways for iPhone users to play</h2>
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">How to install Teen Patti Master on iPhone</h2>
         <ol className="space-y-3 list-decimal pl-6">
           <li>
-            <strong className="text-white">Use an Android phone or tablet at home.</strong> A family member&apos;s phone, a
-            spare handset or a tablet all work. Install the app there and log in with your own number.
+            <strong className="text-white">Open this page on your iPhone</strong> and tap the download button. On an iPhone
+            it opens the app&apos;s App Store page.
           </li>
           <li>
-            <strong className="text-white">Bind your own mobile number.</strong> Your account and balance are linked to your
-            number, not to the device, so you can log in on any Android phone with an OTP.
+            <strong className="text-white">Tap Get</strong>, then confirm with Face ID, Touch ID or your Apple ID password,
+            just as you would for any app.
           </li>
           <li>
-            <strong className="text-white">Keep the iPhone for everything else.</strong> Your iPhone still receives the OTP
-            SMS, so you can verify your login on the Android device in seconds.
+            <strong className="text-white">Open Teen Patti Master</strong> from your home screen once it has installed.
+          </li>
+          <li>
+            <strong className="text-white">Bind your mobile number:</strong> tap your profile, choose Bind Mobile and enter
+            the OTP. This saves your account and adds the ₹51 welcome bonus.
           </li>
         </ol>
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-2xl sm:text-3xl font-bold text-white">Install Teen Patti Master on an Android device</h2>
-        <ol className="space-y-2 list-decimal pl-6">
-          <li>Open this page on the Android phone and tap the download button.</li>
-          <li>When the APK finishes downloading, tap it to open.</li>
-          <li>Allow installs from your browser when Android asks, then tap Install.</li>
-          <li>Open the app, tap your profile and choose Bind Mobile to link your number and claim the ₹51 welcome bonus.</li>
-        </ol>
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">iPhone and Android: what is different</h2>
         <p>
-          If Android shows an install message, our{" "}
-          <Link href="/blog/teen-patti-master-download-guide" className="text-amber-400 underline">install fixes guide</Link>{" "}
-          walks through each one, and the{" "}
-          <Link href="/blog/teen-patti-master-apk-download" className="text-amber-400 underline">APK download guide</Link>{" "}
-          covers system requirements and permissions.
+          On Android, Teen Patti Master installs from an <strong className="text-white">APK file</strong> that you download
+          from your browser. iPhones install every app from the App Store, so on an iPhone the same download button takes you
+          to the App Store instead. The tables, game modes and rules are the same on both.
         </p>
-      </section>
-
-      <section className="space-y-4">
-        <h2 className="text-2xl sm:text-3xl font-bold text-white">iPhone vs Android at a glance</h2>
         <div className="overflow-x-auto rounded-2xl border border-slate-800">
           <table className="w-full text-left text-sm">
             <thead className="bg-slate-900 text-amber-300">
               <tr>
                 <th className="p-3">Question</th>
                 <th className="p-3">Android</th>
-                <th className="p-3">iPhone / iPad</th>
+                <th className="p-3">iPhone</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-800">
               <tr>
-                <td className="p-3 text-white">How apps install</td>
-                <td className="p-3">App stores or APK files</td>
-                <td className="p-3">App Store only</td>
+                <td className="p-3 text-white">How it installs</td>
+                <td className="p-3">APK file from the download button</td>
+                <td className="p-3">App Store, opened by the download button</td>
               </tr>
               <tr>
-                <td className="p-3 text-white">Teen Patti Master APK</td>
-                <td className="p-3">Installs and runs</td>
-                <td className="p-3">Not supported by iOS</td>
+                <td className="p-3 text-white">Games and tables</td>
+                <td className="p-3" colSpan={2}>The same Teen Patti tables, variations and Rummy on both</td>
               </tr>
               <tr>
                 <td className="p-3 text-white">Your account</td>
-                <td className="p-3" colSpan={2}>Linked to your mobile number, so it works on any Android device you log in to</td>
+                <td className="p-3" colSpan={2}>Linked to your mobile number, so you can log in on either with an OTP</td>
               </tr>
             </tbody>
           </table>
@@ -133,9 +109,21 @@ export default function TeenPattiMasterIphone() {
       </section>
 
       <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Installing on an Android phone instead</h2>
+        <p>
+          On Android, the download button saves the APK file. Allow installs from your browser when Android asks, then tap
+          Install. Our{" "}
+          <Link href="/blog/teen-patti-master-download-guide" className="text-amber-400 underline">install fixes guide</Link>{" "}
+          walks through any install message, and the{" "}
+          <Link href="/blog/teen-patti-master-apk-download" className="text-amber-400 underline">APK download guide</Link>{" "}
+          covers system requirements and permissions.
+        </p>
+      </section>
+
+      <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Learn the game before your first table</h2>
         <p>
-          While you set up an Android device, get to know the rules: start with{" "}
+          Start with{" "}
           <Link href="/blog/teen-patti-master-game" className="text-amber-400 underline">how to play Teen Patti Master</Link>,
           then learn the{" "}
           <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">hand rankings</Link>. If you

@@ -346,7 +346,7 @@ export default async function GameDetailPage({
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white mt-2 tracking-wide font-serif">{game.name}</h2>
               <div className="flex gap-3 text-sm text-gray-400 mt-1 font-semibold">
-                <span>Android app</span>
+                <span>Mobile app</span>
                 {isGold && (
                   <>
                     <span>•</span>
@@ -509,9 +509,9 @@ export default async function GameDetailPage({
               <table className="w-full text-left border border-slate-800 rounded-2xl overflow-hidden text-xs sm:text-sm min-w-[480px]">
                 <caption className="text-left text-base font-bold text-amber-300 pb-2">Teen Patti Master at a glance</caption>
                 <tbody className="divide-y divide-slate-800 bg-slate-950/60">
-                  <tr><th scope="row" className="p-3 text-white font-semibold w-2/5">Platform</th><td className="p-3">Android app (APK file)</td></tr>
+                  <tr><th scope="row" className="p-3 text-white font-semibold w-2/5">Platform</th><td className="p-3">Android (APK file) and iPhone (App Store)</td></tr>
                   <tr><th scope="row" className="p-3 text-white font-semibold">App size</th><td className="p-3">About 45–50 MB (varies by version)</td></tr>
-                  <tr><th scope="row" className="p-3 text-white font-semibold">Works on</th><td className="p-3">Android 5.0 and above, including budget phones</td></tr>
+                  <tr><th scope="row" className="p-3 text-white font-semibold">Works on</th><td className="p-3">Android 5.0 and above, including budget phones, and iPhone</td></tr>
                   <tr><th scope="row" className="p-3 text-white font-semibold">Welcome bonus</th><td className="p-3">₹51 on binding your mobile number with an OTP</td></tr>
                   <tr><th scope="row" className="p-3 text-white font-semibold">Game modes</th><td className="p-3">Classic 3 Patti and variations, Rummy, Dragon vs Tiger, Andar Bahar, arcade games, offline practice</td></tr>
                   <tr><th scope="row" className="p-3 text-white font-semibold">Payments</th><td className="p-3">UPI (Google Pay, PhonePe, Paytm) and IMPS bank transfer; minimum withdrawal ₹100</td></tr>
@@ -540,7 +540,7 @@ export default async function GameDetailPage({
             <section id="what-is" className="space-y-3 pt-4">
               <h2 className="text-xl sm:text-2xl font-bold text-amber-400">What is Teen Patti Master?</h2>
               <p>
-                Teen Patti Master is a multiplayer card game app for Android. It brings traditional Indian 3-card rules, with Blind,
+                Teen Patti Master is a multiplayer card game app for Android and iPhone. It brings traditional Indian 3-card rules, with Blind,
                 Chaal, Side Show and Show, to real-time tables you can join from your phone, alongside Rummy and quick card games in
                 the same lobby.
               </p>

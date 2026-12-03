@@ -28,7 +28,7 @@ export const BLOG_TITLES: Record<string, string> = {
   "teen-patti-master-game": "How to Play Teen Patti Master: Rules, Blind, Chaal & Tips",
   "teen-patti-master-download-guide": "Teen Patti Master App Not Installed? Install Fixes",
   "teen-patti-master-old-vs-new": "Teen Patti Master New Version 2026 vs Old Version",
-  "teen-patti-master-iphone": "Teen Patti Master on iPhone (iOS): How to Play",
+  "teen-patti-master-iphone": "Teen Patti Master on iPhone (iOS): How to Install and Play",
   "teen-patti-master-login-hindi": "Teen Patti Master Login Problem? OTP का हल (हिंदी)",
   "teen-patti-master-withdrawal-hindi": "Teen Patti Master Withdrawal Kaise Kare? (हिंदी गाइड)",
   "teen-patti-master-apk-download-hindi": "Teen Patti Master APK Download: असली ऐप पहचानें (हिंदी)",
@@ -117,7 +117,7 @@ export const BLOG_DESCRIPTIONS: Record<string, string> = {
   "teen-patti-master-game": "How to play Teen Patti Master: rules, hand rankings, Blind vs Seen strategy, table position, side shows, common mistakes and tips for playing online.",
   "teen-patti-master-download-guide": "Teen Patti Master app not installed? Fix every install problem: package invalid, parse error, unknown apps blocked, Play Protect and storage.",
   "teen-patti-master-old-vs-new": "Teen Patti Master new version 2026 vs old version: what's new, file size, phone compatibility, and how to update without losing your balance.",
-  "teen-patti-master-iphone": "Can you play Teen Patti Master on iPhone? How the Android APK works, the easiest ways for iPhone users to play, and answers to common iOS questions.",
+  "teen-patti-master-iphone": "Teen Patti Master works on iPhone. How to install it from the App Store in four steps, how it differs from the Android APK, and how to use one account on both.",
   "teen-patti-master-login-hindi": "Teen Patti Master login problem का हल हिंदी में: OTP नहीं आ रहा, guest account, loading screen, नंबर बदलना और account को सुरक्षित रखने के आसान तरीके।",
   "teen-patti-master-withdrawal-hindi": "Teen Patti Master withdrawal kaise kare: UPI या बैंक में पैसे निकालने के आसान स्टेप, KYC, withdrawable balance और pending withdrawal का हल, हिंदी में।",
   "teen-patti-master-apk-download-hindi": "Teen Patti Master APK download हिंदी में: असली ऐप पहचानने की 6 जाँच, इंस्टॉल के स्टेप, system requirements, ज़रूरी permissions और नकली कॉपी के संकेत।",
@@ -144,7 +144,7 @@ export const BLOG_DESCRIPTIONS: Record<string, string> = {
   "teen-patti-probability-hindi": "Teen Patti probability हिंदी में: 22,100 हाथों में Trail, Pure Sequence, Sequence, Colour, Pair और High Card कितनी बार आते हैं, सटीक odds और गिनती के साथ।",
   "teen-patti-history-hindi": "Teen Patti ka itihas हिंदी में: Primero और Three Card Brag से शुरुआत, Blind और Chaal जैसे देसी शब्द, दिवाली की परंपरा और मोबाइल ऐप्स तक का पूरा सफ़र।",
   "teen-patti-vs-poker-hindi": "Teen Patti vs Poker में असली फ़र्क: 3 पत्ते बनाम 5, sequence colour से बड़ा क्यों, Blind और Side Show। आसान हिंदी में पूरी तुलना, table और FAQ।",
-  "teen-patti-master-iphone-hindi": "Teen Patti Master iPhone पर कैसे खेलें? जानें APK Android के लिए क्यों है, iPhone वाले घर के Android फ़ोन पर अपने नंबर से login करके कैसे खेलें, और install के स्टेप।",
+  "teen-patti-master-iphone-hindi": "Teen Patti Master iPhone पर चलता है। जानें App Store से 4 स्टेप में install कैसे करें, Android APK से क्या फ़र्क है और एक ही account दोनों पर कैसे चलाएँ।",
   "teen-patti-master-loss-recover-hindi": "Teen Patti Master में बजट कैसे तय करें, कब break लें और tilt से कैसे बचें। 3 पत्तों के असली odds, 30-boot नियम और आसान checklist हिंदी में।",
   "teen-patti-master-vs-gold-hindi": "Teen Patti Master vs Teen Patti Gold की पूरी तुलना: असली पैसा बनाम virtual chips, UPI payout, table speed, ऐप साइज़ और game modes। जानें कौन सा ऐप सही है।",
   "teen-patti-master-vs-teen-patti-star-hindi": "Teen Patti Master vs Teen Patti Star: game modes, free chips, bonus की शर्तें, withdrawal और APK checks की आसान तुलना। जानें आपके लिए कौन सा ऐप सही है।",
@@ -442,7 +442,7 @@ export const SHORT_ANSWERS: Record<string, string> = {
   "teen-patti-master-vs-rummy":
     "Teen Patti is a fast 3-card game where Blind, Chaal and Show decide each hand in about a minute. Rummy is a 13-card game where you arrange sequences and sets, so rounds are longer and reward planning. Pick Teen Patti for quick rounds and Rummy if you like building hands over time; Teen Patti Master has both in one lobby.",
   "teen-patti-master-iphone":
-    "Teen Patti Master is made for Android and installs from an APK file, and iPhones install apps only from the App Store, so the APK does not run on an iPhone. The easiest way for an iPhone user to play is on an Android phone or tablet at home; your account moves with your bound mobile number, so you can log in on any Android device with an OTP.",
+    "Yes, Teen Patti Master works on iPhone as well as Android. On an iPhone, tap the download button and it opens the app's App Store page; tap Get, open the app and bind your mobile number. Your account is linked to your number, so the same account works on iPhone and Android.",
   "teen-patti-master-vungo":
     "Teen Patti Vungo is an Android Teen Patti app. You install it from an APK file, play the familiar 3 Patti tables, and get starter chips once you bind your mobile number with an OTP. This guide covers the download steps, game modes and bonuses.",
 };
