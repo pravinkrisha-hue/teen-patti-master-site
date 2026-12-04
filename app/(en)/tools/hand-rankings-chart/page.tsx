@@ -64,6 +64,13 @@ export default function HandRankingsChartPage() {
 
         <HandRankingVisual />
 
+        <p className="text-sm">
+          <a href="/print/teen-patti-hand-rankings.html" className="inline-block px-4 py-2 rounded-lg bg-amber-500 text-slate-950 font-bold hover:bg-amber-400 transition">
+            Printable chart (A4): print or save as PDF
+          </a>{" "}
+          <span className="text-slate-400">Keep one on the table for first-time players.</span>
+        </p>
+
         <section className="space-y-3">
           <h2 className="text-2xl sm:text-3xl font-bold text-white">Teen Patti hands in order</h2>
           <ol className="space-y-2 list-decimal pl-6">

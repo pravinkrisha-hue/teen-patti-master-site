@@ -1,4 +1,4 @@
-// techtonis.com was a WordPress tech blog (2022–2025) before this site. The Internet Archive lists about 830
+// Before this site, techtonis.com was a WordPress tech blog (2022–2025) and then an online shop (2026). The Internet Archive lists about 830
 // old URLs from that time, under the sections below. None of them exist on this site, so we answer
 // "410 Gone" instead of "404 Not Found": it tells search engines the pages were removed on purpose,
 // so they leave the index faster. No current route lives under these prefixes.
@@ -33,5 +33,16 @@ export const config = {
     "/wp-includes/:path*",
     "/wp-login.php",
     "/xmlrpc.php",
+    // old online shop on this domain (2026): Shopify-style paths
+    "/pages/:path*",
+    "/products/:path*",
+    "/collections/:path*",
+    "/policies/:path*",
+    "/account/:path*",
+    "/account",
+    "/cart/:path*",
+    "/cart",
+    "/search/:path*",
+    "/index.html",
   ],
 };

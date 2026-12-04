@@ -75,6 +75,7 @@ export default function Footer() {
               <li><Link href="/blog/teen-patti-master-kaise-khele" className="hover:text-amber-400 transition">Teen Patti Kaise Khele (हिंदी)</Link></li>
               <li><Link href="/blog/teen-patti-master-game" className="hover:text-amber-400 transition">Hand Rankings &amp; Rules</Link></li>
               <li><Link href="/tools/teen-patti-calculator" className="hover:text-amber-400 transition">Odds Calculator (free)</Link></li>
+              <li><Link href="/tools/teen-patti-variation-odds" className="hover:text-amber-400 transition">Variation Odds (AK47, Joker, 4 Card)</Link></li>
               <li><Link href="/tools/hand-rankings-chart" className="hover:text-amber-400 transition">Hand Rankings Chart</Link></li>
               <li><Link href="/blog/teen-patti-variations" className="hover:text-amber-400 transition">Muflis, AK47 &amp; Joker Rules</Link></li>
               <li><Link href="/blog/how-to-play-rummy" className="hover:text-amber-400 transition">Rummy Rules</Link></li>
