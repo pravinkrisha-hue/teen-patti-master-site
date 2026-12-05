@@ -23,6 +23,10 @@ const faqs = [
     a: "A-K-Q is the highest sequence. On most tables A-2-3 is the second highest, followed by K-Q-J and so on down to 4-3-2, the lowest.",
   },
   {
+    q: "How is colour ranking decided in Teen Patti?",
+    a: "Compare the highest card first, then the second, then the third. The best colour is A-K-J of one suit and the lowest is 5-3-2 of one suit.",
+  },
+  {
     q: "Which is bigger in Teen Patti, a sequence or a colour?",
     a: "A sequence beats a colour. There are 720 possible sequences but 1,096 colours, and the rarer hand ranks higher.",
   },
@@ -102,6 +106,14 @@ export default function TeenPattiSequenceListEnglish() {
         </p>
       </section>
 
+      <section className="space-y-3">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">What is the biggest sequence in 3 Patti?</h2>
+        <p>
+          The biggest sequence is <strong className="text-white">A-K-Q</strong>. In one suit, for example A♠ K♠ Q♠, it is the
+          biggest pure sequence and only a Trail beats it. In mixed suits it is the biggest normal sequence.
+        </p>
+      </section>
+
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Teen Patti hand rankings</h2>
         <HandRankingVisual />
@@ -153,6 +165,34 @@ export default function TeenPattiSequenceListEnglish() {
         <p className="text-sm text-slate-400">
           A few home games treat A-2-3 as the lowest sequence instead of the second highest. Most apps, including Teen Patti
           Master, use the order above.
+        </p>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Colour ranking in Teen Patti</h2>
+        <p>
+          When two players both hold a colour, compare the <strong className="text-white">highest card</strong> first. If it
+          matches, compare the second card, then the third. On most tables the suit itself does not rank.
+        </p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr>
+                <th className="p-3">Stronger colour</th>
+                <th className="p-3">Weaker colour</th>
+                <th className="p-3">Decided by</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              <tr><td className="p-3">A♠ 9♠ 4♠</td><td className="p-3">K♥ Q♥ 10♥</td><td className="p-3">Highest card: A beats K</td></tr>
+              <tr><td className="p-3">K♦ J♦ 3♦</td><td className="p-3">K♣ 10♣ 8♣</td><td className="p-3">Second card: J beats 10</td></tr>
+              <tr><td className="p-3">K♠ 9♠ 5♠</td><td className="p-3">K♥ 9♥ 4♥</td><td className="p-3">Third card: 5 beats 4</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          The best colour is <strong className="text-white">A-K-J</strong> of one suit (A-K-Q of one suit counts as a pure
+          sequence). The lowest colour is <strong className="text-white">5-3-2</strong> of one suit.
         </p>
       </section>
 

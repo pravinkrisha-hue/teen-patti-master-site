@@ -11,7 +11,7 @@ export const PAGE_DATES: Record<string, string> = {
   "/disclaimer": "2026-11-19",
   "/terms": "2026-11-19",
   "/games": "2026-12-03",
-  "/tools": "2026-11-26"
+  "/tools": "2026-12-05"
 };
 
 export const BLOG_DATES: Record<string, string> = {
@@ -68,7 +68,7 @@ export const BLOG_DATES: Record<string, string> = {
   "teen-patti-master-vs-teen-patti-star": "2026-11-26",
   "teen-patti-master-vs-teen-patti-star-hindi": "2026-11-26",
   "teen-patti-sequence-list": "2026-11-18",
-  "teen-patti-sequence-list-english": "2026-11-18",
+  "teen-patti-sequence-list-english": "2026-12-05",
   "teen-patti-master-login": "2026-11-18",
   "teen-patti-master-withdrawal": "2026-11-18",
   "teen-patti-master-iphone": "2026-12-03",

@@ -91,6 +91,19 @@ export default function HandRankingsChartPage() {
         </section>
 
         <section className="space-y-3">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white">Biggest sequence and colour ranking</h2>
+          <p>
+            <strong className="text-white">Biggest sequence in 3 Patti:</strong> A-K-Q, followed by A-2-3 on most tables, then
+            K-Q-J. The lowest is 4-3-2.
+          </p>
+          <p>
+            <strong className="text-white">Colour ranking:</strong> compare the highest card, then the second, then the third.
+            The best colour is A-K-J of one suit and the lowest is 5-3-2. See{" "}
+            <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">examples in the sequence list</Link>.
+          </p>
+        </section>
+
+        <section className="space-y-3">
           <h2 className="text-2xl sm:text-3xl font-bold text-white">Embed this chart on your website</h2>
           <p>
             Running a card game blog, a YouTube channel page or a gaming forum? You are welcome to use this chart. Copy the
