@@ -8,6 +8,7 @@ const RUMMY = ["how-to-play-rummy", "pure-sequence-rummy", "pool-rummy", "how-to
 const TOOLS = [
   { href: "/tools/teen-patti-calculator", title: "Teen Patti Odds Calculator", text: "Pick 3 cards and see your hand, your chance to win and how it ranks among all 22,100 hands." },
   { href: "/tools/hand-rankings-chart", title: "Hand Rankings Chart", text: "All six hands from Trail to High Card with odds. Free to share and embed." },
+  { href: "/tools/teen-patti-variation-odds", title: "Variation Odds", text: "Counted hand odds for popular Teen Patti variations, with a free data download." },
 ];
 
 function LinkList({ slugs }: { slugs: string[] }) {
@@ -28,7 +29,7 @@ export default function MoreGuides() {
   const hindi = [...HINDI_SLUGS];
   return (
     <section id="more-guides" className="max-w-6xl mx-auto px-6 py-12 border-t border-slate-800/80 space-y-10">
-      <div className="grid gap-6 md:grid-cols-2">
+      <div className="grid gap-6 md:grid-cols-3">
         {TOOLS.map((t) => (
           <Link
             key={t.href}
@@ -55,6 +56,11 @@ export default function MoreGuides() {
 
       <div className="space-y-3" lang="hi">
         <h2 className="text-xl font-bold text-amber-300">हिंदी गाइड</h2>
+        <p className="text-sm flex flex-wrap gap-x-4 gap-y-1">
+          <Link href="/tools/teen-patti-calculator-hindi" hrefLang="hi-IN" className="text-amber-300 hover:underline">Odds calculator (हिंदी)</Link>
+          <Link href="/tools/hand-rankings-chart-hindi" hrefLang="hi-IN" className="text-amber-300 hover:underline">हाथों का chart (हिंदी)</Link>
+          <Link href="/games/teen-patti-master-hindi" hrefLang="hi-IN" className="text-amber-300 hover:underline">Teen Patti Master review (हिंदी)</Link>
+        </p>
         <ul className="flex flex-wrap gap-2 text-sm">
           {hindi.map((s) => (
             <li key={s}>

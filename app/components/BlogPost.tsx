@@ -7,6 +7,7 @@ import { BLOG_DESCRIPTIONS, BLOG_CLUSTERS, HINDI_SLUGS, NEEDS_ARTICLE_SCHEMA, SH
 import AuthorBox from "@/app/components/AuthorBox";
 import Breadcrumbs from "@/app/components/Breadcrumbs";
 import DownloadBar from "@/app/components/DownloadBar";
+import { EXTRA_LINKS } from "@/content/blogs/extraLinks";
 import { AUTHOR, REVIEWER, LAST_REVIEWED, SITE_NAME, SITE_URL, personSchema, publisherRef } from "@/app/siteTeam";
 import { BLOG_DATES, BLOG_PUBLISHED } from "@/content/pageDates";
 import { updatedDay } from "@/content/blogs/pageInfo";
@@ -196,7 +197,16 @@ export default function BlogPost({ slug: rawSlug }: { slug: string }) {
             , then read:
           </p>
           <ul className="grid sm:grid-cols-2 gap-2 text-sm">
-            {relatedSlugs(slug).map((s) => (
+            {(EXTRA_LINKS[slug] ?? []).map(([href, label]) => (
+              <li key={href}>
+                <Link href={href} className="text-amber-300 hover:text-amber-200 hover:underline">
+                  {label}
+                </Link>
+              </li>
+            ))}
+            {relatedSlugs(slug)
+              .filter((s) => !(EXTRA_LINKS[slug] ?? []).some(([href]) => href === `/blog/${s}`))
+              .map((s) => (
               <li key={s}>
                 <Link href={`/blog/${s}`} className="text-amber-300 hover:text-amber-200 hover:underline">
                   {blogTitle(s)}

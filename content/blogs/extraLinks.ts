@@ -1,0 +1,54 @@
+// Hand-picked extra links shown at the top of the "Related guides" box, pointing readers (and crawlers)
+// to the newer pages that fit the guide they are on.
+type ExtraLink = [href: string, label: string];
+
+const IPHONE: ExtraLink = ["/blog/teen-patti-master-iphone", "Teen Patti Master on iPhone"];
+const IPHONE_HI: ExtraLink = ["/blog/teen-patti-master-iphone-hindi", "Teen Patti Master iPhone में कैसे खेलें"];
+const ODDS: ExtraLink = ["/tools/teen-patti-variation-odds", "Odds for every Teen Patti variation"];
+const ODDS_HI: ExtraLink = ["/tools/teen-patti-variation-odds", "हर variation के odds (अंग्रेज़ी में)"];
+const CHART_HI: ExtraLink = ["/tools/hand-rankings-chart-hindi", "Teen Patti हाथों का chart (हिंदी)"];
+const JOKER: ExtraLink = ["/blog/joker-teen-patti", "Joker Teen Patti rules"];
+const WITHDRAW: ExtraLink = ["/blog/teen-patti-master-withdrawal", "How Teen Patti Master withdrawal works"];
+const WITHDRAW_HI: ExtraLink = ["/blog/teen-patti-master-withdrawal-hindi", "Teen Patti Master withdrawal कैसे करें"];
+const LOGIN_HI: ExtraLink = ["/blog/teen-patti-master-login-hindi", "Teen Patti Master login कैसे करें"];
+const DOWNLOAD_HI: ExtraLink = ["/blog/teen-patti-master-download-guide-hindi", "App install error का हल"];
+const VARIATIONS_HI: ExtraLink = ["/blog/teen-patti-variations-hindi", "Teen Patti के सभी variations"];
+const PROBABILITY_HI: ExtraLink = ["/blog/teen-patti-probability-hindi", "हर हाथ की probability"];
+const RUMMY: ExtraLink = ["/blog/how-to-play-rummy", "How to play rummy: the basics"];
+const RUMMY_HI: ExtraLink = ["/blog/rummy-kaise-khele", "Rummy कैसे खेलें"];
+
+export const EXTRA_LINKS: Record<string, ExtraLink[]> = {
+  "teen-patti-master-apk-download": [IPHONE],
+  "teen-patti-master-download-guide": [IPHONE],
+  "teen-patti-master-login": [IPHONE],
+  "teen-patti-master-apk-download-hindi": [IPHONE_HI, DOWNLOAD_HI],
+  "teen-patti-master-download-guide-hindi": [IPHONE_HI, LOGIN_HI],
+  "teen-patti-master-login-hindi": [IPHONE_HI, DOWNLOAD_HI],
+  "teen-patti-master-account-blocked-hindi": [LOGIN_HI],
+  "teen-patti-master-withdrawal-pending": [WITHDRAW],
+  "teen-patti-master-withdrawal-pending-hindi": [WITHDRAW_HI],
+  "teen-patti-master-customer-care-hindi": [WITHDRAW_HI, LOGIN_HI],
+  "teen-patti-master-add-cash-problem-hindi": [WITHDRAW_HI],
+  "teen-patti-variations": [ODDS, JOKER],
+  "teen-patti-probability": [ODDS],
+  "ak47-teen-patti": [ODDS, JOKER],
+  "999-teen-patti": [ODDS, JOKER],
+  "muflis-teen-patti": [ODDS],
+  "teen-patti-best-of-four": [ODDS],
+  "joker-teen-patti": [ODDS],
+  "teen-patti-variations-hindi": [ODDS_HI, PROBABILITY_HI],
+  "teen-patti-probability-hindi": [CHART_HI, ODDS_HI],
+  "ak47-teen-patti-hindi": [VARIATIONS_HI, ODDS_HI],
+  "999-teen-patti-hindi": [VARIATIONS_HI, ODDS_HI],
+  "muflis-teen-patti-hindi": [VARIATIONS_HI, ODDS_HI],
+  "joker-teen-patti-hindi": [VARIATIONS_HI, ODDS_HI],
+  "teen-patti-best-of-four-hindi": [VARIATIONS_HI, ODDS_HI],
+  "teen-patti-sequence-list": [CHART_HI],
+  "teen-patti-master-kaise-khele": [CHART_HI, VARIATIONS_HI],
+  "how-to-win-rummy": [RUMMY],
+  "pool-rummy": [RUMMY],
+  "points-rummy": [RUMMY],
+  "how-to-win-rummy-hindi": [RUMMY_HI],
+  "rummy-terms-hindi": [RUMMY_HI],
+  "points-rummy-hindi": [RUMMY_HI],
+};

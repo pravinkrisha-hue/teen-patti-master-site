@@ -242,6 +242,11 @@ export default function HindiPillarPage() {
           <h2 className="text-lg font-bold text-white">और हिंदी गाइड</h2>
           <ul className="space-y-1 text-sm">
             <li><Link href="/blog/teen-patti-master-kaise-khele" className="text-amber-300 hover:underline">Teen Patti Master Kaise Khele? नियम और टिप्स</Link></li>
+            <li><Link href="/blog/teen-patti-master-withdrawal-hindi" className="text-amber-300 hover:underline">Teen Patti Master Withdrawal कैसे करें</Link></li>
+            <li><Link href="/blog/teen-patti-master-login-hindi" className="text-amber-300 hover:underline">Teen Patti Master Login कैसे करें</Link></li>
+            <li><Link href="/blog/rummy-kaise-khele" className="text-amber-300 hover:underline">Rummy कैसे खेलें</Link></li>
+            <li><Link href="/tools/teen-patti-calculator-hindi" className="text-amber-300 hover:underline">Teen Patti odds calculator (हिंदी)</Link></li>
+            <li><Link href="/tools/hand-rankings-chart-hindi" className="text-amber-300 hover:underline">Teen Patti हाथों का chart (हिंदी)</Link></li>
             <li><Link href="/blog/teen-patti-master-update-kaise-kare" className="text-amber-300 hover:underline">Teen Patti Master Update Kaise Kare?</Link></li>
             <li><Link href="/blog/teen-patti-master-apk-download-hindi" className="text-amber-300 hover:underline">Teen Patti Master APK Download: असली ऐप पहचानें</Link></li>
             <li><Link href="/blog/teen-patti-master-customer-care-hindi" className="text-amber-300 hover:underline">Teen Patti Master Customer Care: Support कैसे पाएँ</Link></li>
