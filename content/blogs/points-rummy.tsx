@@ -22,6 +22,14 @@ const faqs = [
     a: "A first drop means leaving before your first draw and costs 20 points. A middle drop means leaving after your first draw and costs 40 points. Both are fixed costs for that deal.",
   },
   {
+    q: "What happens in points rummy if I have no pure sequence?",
+    a: "On most tables all 13 cards count if you have no valid pure sequence when another player declares, and the score is still capped at 80 points.",
+  },
+  {
+    q: "How many players can play points rummy?",
+    a: "2 to 6 players, the same as other 13 card rummy formats. Online tables usually use two decks with printed jokers.",
+  },
+  {
     q: "Is points rummy the same as pool rummy?",
     a: "No. Points rummy is settled after one deal. Pool rummy runs many deals, keeps a running total for each player, and the last player under the limit (usually 101 or 201 points) wins the pool.",
   },
@@ -163,6 +171,27 @@ export default function PointsRummy() {
           A weak opening hand with few connected cards can grow into a costly deal. A first drop costs 20 points and a middle
           drop costs 40 points, compared with up to 80 points for a full hand. Drop early if your cards are not coming
           together, and play on if you can see a clear route to a valid declaration.
+        </p>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Which cards count against you</h2>
+        <p>How many of your cards are counted depends on the sequences you hold when another player declares:</p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm min-w-[420px]">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th className="p-3">Your hand at the end of the deal</th><th className="p-3">Cards that count</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              <tr><td className="p-3 text-white font-semibold">No pure sequence</td><td className="p-3">All 13 cards, up to 80 points</td></tr>
+              <tr><td className="p-3 text-white font-semibold">A pure sequence, but no second sequence</td><td className="p-3">Every card outside the pure sequence</td></tr>
+              <tr><td className="p-3 text-white font-semibold">A pure sequence and a second sequence</td><td className="p-3">Only the cards left outside valid sequences and sets</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          For example, you hold a pure sequence and a second sequence, and your only ungrouped cards are K♠, 9♦ and 4♣. Your
+          score is 10 + 9 + 4 = <strong className="text-white">23 points</strong>. Tables can differ, so check the rules screen.
         </p>
       </section>
 

@@ -109,13 +109,13 @@ export default function TeenPattiMasterBonusHindi() {
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-2xl sm:text-3xl font-bold text-white">Bonus से खेलने के लिए अच्छे गेम</h2>
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Bonus के साथ समझदारी से खेलें</h2>
         <ul className="space-y-2 list-disc pl-6">
-          <li><strong className="text-white">Classic 3 Patti की छोटी boot वाली टेबल:</strong> कमज़ोर हाथ जल्दी pack करें और pair या उससे अच्छे हाथ पर खेलें। हाथों की रैंकिंग हमारी <Link href="/blog/teen-patti-sequence-list" className="text-amber-400 underline">sequence list</Link> में है।</li>
-          <li><strong className="text-white">Dragon vs Tiger:</strong> तेज़ दो-पत्ती मुकाबला, जहाँ छोटे दाँव से wagering आराम से पूरी होती है।</li>
-          <li><strong className="text-white">Point Rummy:</strong> सोच-समझकर खेलने वालों के लिए, जहाँ कमज़ोर हाथ जल्दी छोड़कर balance बचा सकते हैं।</li>
+          <li><strong className="text-white">पहले बजट तय करें:</strong> खेलने से पहले रकम तय कर लें और सिर्फ़ फ़ालतू पैसे से खेलें।</li>
+          <li><strong className="text-white">छोटे दाँव रखें:</strong> हर हाथ में balance का 2% से 5% ही लगाएँ, ताकि ज़्यादा देर तक खेल सकें। हाथों की रैंकिंग हमारी <Link href="/blog/teen-patti-sequence-list" className="text-amber-400 underline">sequence list</Link> में है।</li>
+          <li><strong className="text-white">बीच-बीच में ब्रेक लें:</strong> कुछ हाथ आपके हक़ में न जाएँ तो थोड़ी देर रुकें और फिर ताज़ा होकर लौटें।</li>
+          <li><strong className="text-white">नियमित रूप से निकालें:</strong> जीत का कुछ हिस्सा UPI से निकालते रहें।</li>
         </ul>
-        <p>हर हाथ में अपने कुल balance का 2% से 5% ही लगाएँ, ताकि आप ज़्यादा देर तक खेल सकें।</p>
       </section>
 
       <section className="space-y-4">

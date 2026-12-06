@@ -32,6 +32,10 @@ const faqs = [
     a: "Yes. The calculator follows the usual table rule: A-K-Q is the highest sequence and A-2-3 the second highest, followed by K-Q-J down to 4-3-2. K-A-2 is not a sequence.",
   },
   {
+    q: "Do the odds change with more players?",
+    a: "Yes. A pair of 9s beats one random hand 83.9% of the time, but beats all of three random hands only about 59% of the time. Strong hands such as a sequence lose much less value.",
+  },
+  {
     q: "Does the calculator work for Muflis, AK47 or Joker?",
     a: "No, it uses the classic Teen Patti ranking. Wild-card and lowball tables change the ranking, so see the variation guides for those rules.",
   },
@@ -93,6 +97,32 @@ export default function TeenPattiCalculatorPage() {
             <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Teen Patti sequence list</Link>, and the
             maths behind each hand is in{" "}
             <Link href="/blog/teen-patti-probability" className="text-amber-400 underline">Teen Patti probability</Link>.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white">Example odds against 1, 2, 3 and 5 opponents</h2>
+          <p>The chance that your hand beats every opponent, if all hands are random:</p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm min-w-[520px]">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th className="p-3">Your hand</th><th className="p-3">Type</th><th className="p-3">1 opponent</th><th className="p-3">2</th><th className="p-3">3</th><th className="p-3">5</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              <tr><td className="p-3 text-white font-semibold">A-K-Q, one suit</td><td className="p-3">Pure Sequence</td><td className="p-3">99.8%</td><td className="p-3">99.5%</td><td className="p-3">99%</td><td className="p-3">99%</td></tr>
+              <tr><td className="p-3 text-white font-semibold">9-8-7, mixed</td><td className="p-3">Sequence</td><td className="p-3">97.7%</td><td className="p-3">95%</td><td className="p-3">93%</td><td className="p-3">89%</td></tr>
+              <tr><td className="p-3 text-white font-semibold">A-K-9, one suit</td><td className="p-3">Colour</td><td className="p-3">96.1%</td><td className="p-3">92%</td><td className="p-3">89%</td><td className="p-3">82%</td></tr>
+              <tr><td className="p-3 text-white font-semibold">A-A-7</td><td className="p-3">Pair</td><td className="p-3">91.1%</td><td className="p-3">83%</td><td className="p-3">76%</td><td className="p-3">63%</td></tr>
+              <tr><td className="p-3 text-white font-semibold">9-9-4</td><td className="p-3">Pair</td><td className="p-3">83.9%</td><td className="p-3">70%</td><td className="p-3">59%</td><td className="p-3">41%</td></tr>
+              <tr><td className="p-3 text-white font-semibold">2-2-5</td><td className="p-3">Pair</td><td className="p-3">74.2%</td><td className="p-3">55%</td><td className="p-3">41%</td><td className="p-3">23%</td></tr>
+              <tr><td className="p-3 text-white font-semibold">A-K-9, mixed</td><td className="p-3">High Card</td><td className="p-3">73.9%</td><td className="p-3">55%</td><td className="p-3">40%</td><td className="p-3">22%</td></tr>
+              <tr><td className="p-3 text-white font-semibold">K-9-5, mixed</td><td className="p-3">High Card</td><td className="p-3">49.5%</td><td className="p-3">24%</td><td className="p-3">11%</td><td className="p-3">2%</td></tr>
+            </tbody>
+          </table>
+        </div>
+          <p className="text-sm text-slate-400">
+            The one-opponent column is an exact count. The other columns are rounded estimates from a computer simulation of
+            random deals. Ties are not counted as wins.
           </p>
         </section>
 

@@ -7,7 +7,7 @@ const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-history";
 
 const timeline = [
   { era: "1500s", text: "Primero, a Spanish and Italian card game with a three- or four-card hand and betting, spreads across Europe." },
-  { era: "1700s–1800s", text: "In Britain, Primero's descendant Brag settles into Three Card Brag: three cards each, bluffing, and the same hand order Teen Patti uses today." },
+  { era: "1700s–1800s", text: "In Britain, Primero's descendant Brag settles into Three Card Brag: three cards each, bluffing, and almost the same hand order Teen Patti uses today." },
   { era: "1800s–1900s", text: "The game takes root in the Indian subcontinent, picks up local names — Teen Patti, Flash or Flush — and Indian betting terms like boot, chaal and blind." },
   { era: "Generations", text: "Teen Patti becomes the classic family and festival card game, especially during Diwali." },
   { era: "2010s", text: "Mobile apps bring Teen Patti online, with free-chip tables, variations like Muflis and AK47, and later real-money tables." },
@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "Is Teen Patti the same as Three Card Brag?",
-    a: "They are very close relatives: both use three-card hands with almost the same rankings. Teen Patti adds its own betting customs, such as Blind and Seen play, Chaal and the Side Show.",
+    a: "They are very close relatives: both use three-card hands with almost the same rankings. In Brag the best three of a kind is 3-3-3 and the top run is A-2-3, while Teen Patti usually puts A-A-A and A-K-Q first. Teen Patti adds its own betting customs, such as Blind and Seen play, Chaal and the Side Show.",
   },
 ];
 
@@ -114,7 +114,7 @@ export default function TeenPattiHistory() {
           Primero was one of Europe&apos;s first betting card games, popular in Spain, Italy and the courts of 16th-century England.
           Players held a few cards, bet on their strength and bluffed. Over time British players simplified it into Brag — named
           for &quot;bragging&quot; about a hand you may not actually have. Three Card Brag became the standard form, and its hand order
-          is almost exactly the one Teen Patti players learn today: three of a kind at the top, then running flush, run, flush, pair
+          is very close to the one Teen Patti players learn today: three of a kind at the top, then running flush, run, flush, pair
           and high card.
         </p>
       </section>
@@ -128,6 +128,28 @@ export default function TeenPattiHistory() {
           <strong className="text-white">seen</strong> for whether you&apos;ve looked at your cards, and the <strong className="text-white">side show</strong>{" "}
           for a private comparison. Blind play in particular gives Teen Patti its distinctive tension. Learn every term in our{" "}
           <Link href="/blog/teen-patti-master-kaise-khele" className="text-amber-400 underline">Teen Patti kaise khele</Link> guide.
+        </p>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Teen Patti vs Three Card Brag: where the order differs</h2>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm min-w-[420px]">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th className="p-3">Point</th><th className="p-3">Three Card Brag</th><th className="p-3">Teen Patti (usual rule)</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              <tr><td className="p-3 text-white font-semibold">Cards per player</td><td className="p-3">3</td><td className="p-3">3</td></tr>
+              <tr><td className="p-3 text-white font-semibold">Best three of a kind</td><td className="p-3">3-3-3, then A-A-A</td><td className="p-3">A-A-A, then K-K-K</td></tr>
+              <tr><td className="p-3 text-white font-semibold">Highest run</td><td className="p-3">A-2-3, then A-K-Q</td><td className="p-3">A-K-Q, then A-2-3</td></tr>
+              <tr><td className="p-3 text-white font-semibold">Lowest run</td><td className="p-3">4-3-2</td><td className="p-3">4-3-2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm">
+          Brag rules here follow the{" "}
+          <a href="https://www.pagat.com/vying/brag.html" className="text-amber-400 underline" target="_blank" rel="noopener noreferrer">Brag page on Pagat</a>,
+          a long-running card game rules reference. House rules vary in both games.
         </p>
       </section>
 

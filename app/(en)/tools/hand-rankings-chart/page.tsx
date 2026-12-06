@@ -22,6 +22,18 @@ export const metadata: Metadata = {
 const EMBED_CODE = `<iframe src="${SITE_URL}/embed/teen-patti-hand-rankings.html" title="Teen Patti hand rankings chart" width="100%" height="560" style="border:0;max-width:720px" loading="lazy"></iframe>
 <p style="font-size:13px">Chart: <a href="${SITE_URL}${URL_PATH}">Teen Patti hand rankings</a> by ${SITE_NAME}</p>`;
 
+const faqs = [
+  { q: "What is the highest hand in Teen Patti?", a: "A Trail of three Aces (A-A-A)." },
+  { q: "What is the lowest hand in Teen Patti?", a: "5-3-2 of mixed suits: a High Card hand with no pair, sequence or colour." },
+  { q: "Does a sequence beat a colour in Teen Patti?", a: "Yes. A sequence ranks above a colour, because there are 720 possible sequences and 1,096 colours." },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+
 const schema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
@@ -43,7 +55,7 @@ const schema = {
 export default function HandRankingsChartPage() {
   return (
     <div className="min-h-screen bg-slate-950 text-white py-10 px-4 sm:px-6 md:px-8 font-sans">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([schema, faqSchema]) }} />
       <div className="max-w-4xl mx-auto space-y-8 text-slate-300 leading-relaxed">
         <Breadcrumbs items={[{ name: "Free Tools", href: "/tools/teen-patti-calculator" }, { name: "Hand Rankings Chart", href: URL_PATH }]} />
 
@@ -101,6 +113,37 @@ export default function HandRankingsChartPage() {
             The best colour is A-K-J of one suit and the lowest is 5-3-2. See{" "}
             <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">examples in the sequence list</Link>.
           </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white">Who wins when both hands are the same type?</h2>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm min-w-[520px]">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th className="p-3">Both players hold</th><th className="p-3">Who wins</th><th className="p-3">Example</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              <tr><td className="p-3 text-white font-semibold">Trail</td><td className="p-3">The higher rank</td><td className="p-3">K-K-K beats Q-Q-Q</td></tr>
+              <tr><td className="p-3 text-white font-semibold">Pure Sequence or Sequence</td><td className="p-3">The higher run: A-K-Q, then A-2-3, then K-Q-J</td><td className="p-3">A-2-3 beats K-Q-J</td></tr>
+              <tr><td className="p-3 text-white font-semibold">Colour</td><td className="p-3">Highest card, then second, then third</td><td className="p-3">K-9-4 beats K-8-6</td></tr>
+              <tr><td className="p-3 text-white font-semibold">Pair</td><td className="p-3">The higher pair; if equal, the third card</td><td className="p-3">9-9-A beats 9-9-K</td></tr>
+              <tr><td className="p-3 text-white font-semibold">High Card</td><td className="p-3">Highest card, then second, then third</td><td className="p-3">A-10-3 beats A-9-8</td></tr>
+            </tbody>
+          </table>
+        </div>
+          <p>If two hands are exactly equal, tables differ, so agree on the rule before you start.</p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white">Frequently asked questions</h2>
+          <div className="space-y-3">
+            {faqs.map((f) => (
+              <div key={f.q} className="bg-slate-900/60 p-5 rounded-xl border border-slate-800">
+                <h3 className="font-semibold text-white mb-1">{f.q}</h3>
+                <p className="text-sm text-slate-400">{f.a}</p>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section className="space-y-3">

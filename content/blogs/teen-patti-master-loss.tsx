@@ -30,11 +30,11 @@ export const metadata: Metadata = {
     canonical: "/blog/teen-patti-master-loss-recover",
   },
   openGraph: {
-    title: "Teen Patti Master Loss Recovery How to Stop Losing and Win Back",
+    title: "Teen Patti Master Loss Recovery: Limits, Breaks & Tilt Control",
     description:
-      "Are you tired of losing in Teen Patti Master? Discover the proven psychology, bankroll rules, card probabilities and exit strategies to recover losses safely.",
+      "Reset after a rough session in Teen Patti Master: take a break, set a budget, play smaller tables and keep the game fun with simple bankroll habits.",
     url: "/blog/teen-patti-master-loss-recover",
-    siteName: "Teen Patti Master Gaming App",
+    siteName: "Techtonis",
     images: [
       {
         url: "/teen-patti-master.webp",
@@ -514,45 +514,37 @@ Applications            Optimization            Game Mode
           </p>
         </section>
 
-        {/* Section 4: 4-Phase Recovery Blueprint */}
+        {/* Section 4: Simple reset plan (limits, breaks and smaller tables) */}
         <section className="bg-gradient-to-br from-[#161d26] to-[#0a0d12] p-6 sm:p-8 rounded-3xl border border-slate-700 shadow-lg space-y-4">
           <h2 className="text-xl sm:text-2xl font-black text-amber-300 border-b border-slate-700/60 pb-3 flex items-center gap-2">
-            <span>🚀</span> A Plan for Recovery: Step-by-Step
+            <span>🔄</span> A Simple Reset Plan: Breaks, Limits and Smaller Tables
           </h2>
-          
-          <div className="overflow-x-auto py-2">
-            <pre className="font-mono text-xs sm:text-sm text-amber-300 bg-[#0e131a] p-4 rounded-xl border border-slate-800">
-{`[Phase 1: Emergency Stop]  ──> Stop immediately for 24 hours. No deposit, no games.
-           │ 
-           ▼ 
-[Phase 2: Bankroll Reset]  ──> Set up a small, risk-free budget. Decrease to micro-stakes.
-           │ 
-           ▼ 
-[Phase 3: Tactical Play]   ──> TAG rules apply strictly: Immediately fold 75% of High Cards.
-           │ 
-           ▼ 
-[Phase 4: Lock in Profits] ──> UPI: Withdraw all profits over your stake.`}
-            </pre>
-          </div>
+          <p className="text-sm text-slate-300">
+            A rough session happens to every player. The fastest way back to enjoying the game is not a bigger bet but a
+            calm reset. These four steps keep Teen Patti fun:
+          </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs sm:text-sm text-slate-300">
-            <div className="p-4 rounded-xl bg-[#0e131a] border border-slate-800">
-              <strong className="text-white block mb-1">Phase 1: The 24-Hour Blackout</strong>
-              Give your mind a full day to disconnect from the cortisol and stress of the downswing.
-            </div>
-            <div className="p-4 rounded-xl bg-[#0e131a] border border-slate-800">
-              <strong className="text-white block mb-1">Phase 2: Cutting Bet Sizes</strong>
-              Drop down to ₹2 or ₹5 tables to rebuild confidence without exposing capital.
-            </div>
-            <div className="p-4 rounded-xl bg-[#0e131a] border border-slate-800">
-              <strong className="text-white block mb-1">Phase 3: The 75% Fold Rule</strong>
-              Strictly fold all holdings below pairs of 8s to conserve chips for high-probability setups.
-            </div>
-            <div className="p-4 rounded-xl bg-[#0e131a] border border-slate-800">
-              <strong className="text-white block mb-1">Phase 4: Instant Extraction</strong>
-              When your session reaches 25% profit, cash out directly to your bank account via UPI.
-            </div>
-          </div>
+          <ol className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs sm:text-sm text-slate-300">
+            <li className="p-4 rounded-xl bg-[#0e131a] border border-slate-800">
+              <strong className="text-white block mb-1">1. Take a proper break</strong>
+              Step away for the rest of the day. Come back fresh, with a clear head, rather than straight after a tough hand.
+            </li>
+            <li className="p-4 rounded-xl bg-[#0e131a] border border-slate-800">
+              <strong className="text-white block mb-1">2. Set a budget for the week</strong>
+              Decide one amount of spare money for the week and keep to it. When it&apos;s used, the next session waits for next week.
+            </li>
+            <li className="p-4 rounded-xl bg-[#0e131a] border border-slate-800">
+              <strong className="text-white block mb-1">3. Play smaller tables, fewer hands</strong>
+              Pick lower boot tables and pack most High Card hands (about 74% of all deals) to play only your stronger hands.
+            </li>
+            <li className="p-4 rounded-xl bg-[#0e131a] border border-slate-800">
+              <strong className="text-white block mb-1">4. Withdraw winnings regularly</strong>
+              When a session goes well, move part of the winnings to your bank through UPI and enjoy it.
+            </li>
+          </ol>
+          <p className="text-xs sm:text-sm text-slate-400">
+            Want more ways to stay in control? Our <Link href="/responsible-gaming" className="text-amber-300 underline">Responsible Gaming</Link> page has simple tools like time and spending limits.
+          </p>
         </section>
 
         {/* Section 5: FAQs */}
@@ -607,7 +599,7 @@ Applications            Optimization            Game Mode
             </ul>
           </div>
           <p className="text-[11px] text-slate-400">
-            Disclaimer: Online card games involve simulated real-money mechanics and carry inherent financial risk. Play responsibly, enforce your stop-loss boundaries, and participate only if you are 18+ and reside in eligible legal jurisdictions.
+            Play for fun, set your own limits, and play only if you are 18+ and it is allowed where you live.
           </p>
         </footer>
 
