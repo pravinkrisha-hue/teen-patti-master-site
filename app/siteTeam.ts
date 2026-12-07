@@ -4,8 +4,9 @@ export const SITE_NAME = "Techtonis";
 export const SITE_DESCRIPTION =
   "Techtonis is an independent guide to Indian card games: Teen Patti rules, hand odds, APK safety checks and what India's 2025 online gaming law means for players. We are not the publisher of any app we cover.";
 
-// TODO: confirm this mailbox exists before deploying.
-export const CONTACT_EMAIL = "support@techtonis.com";
+// Shown on Contact, Privacy, Terms and Disclaimer, and in the Organization schema.
+// Temporary until support@techtonis.com has mail (MX) records; switch back then.
+export const CONTACT_EMAIL = "teenpattimm3@gmail.com";
 
 export type TeamMember = {
   slug: string;
