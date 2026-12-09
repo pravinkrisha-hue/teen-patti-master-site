@@ -5,6 +5,8 @@ import HandRankingVisual from "@/app/components/HandRankingVisual";
 import CopyBox from "@/app/components/tools/CopyBox";
 import { SITE_NAME, SITE_URL } from "@/app/siteTeam";
 import { SHARE_IMAGE } from "@/app/shareImage";
+import { PAGE_DATES } from "@/content/pageDates";
+import { updatedDay } from "@/content/blogs/pageInfo";
 
 const URL_PATH = "/tools/hand-rankings-chart";
 const TITLE = "Teen Patti Hand Rankings Chart (Free to Embed)";
@@ -22,10 +24,21 @@ export const metadata: Metadata = {
 const EMBED_CODE = `<iframe src="${SITE_URL}/embed/teen-patti-hand-rankings.html" title="Teen Patti hand rankings chart" width="100%" height="560" style="border:0;max-width:720px" loading="lazy"></iframe>
 <p style="font-size:13px">Chart: <a href="${SITE_URL}${URL_PATH}">Teen Patti hand rankings</a> by ${SITE_NAME}</p>`;
 
+// Exact chance that at least one of N players is dealt a Trail from one 52-card deck (inclusion-exclusion).
+const TABLE_TRAIL_ODDS = [
+  { players: 2, pct: "0.47", once: 213 },
+  { players: 3, pct: "0.70", once: 142 },
+  { players: 4, pct: "0.94", once: 107 },
+  { players: 5, pct: "1.17", once: 85 },
+  { players: 6, pct: "1.40", once: 71 },
+];
+
 const faqs = [
   { q: "What is the highest hand in Teen Patti?", a: "A Trail of three Aces (A-A-A)." },
   { q: "What is the lowest hand in Teen Patti?", a: "5-3-2 of mixed suits: a High Card hand with no pair, sequence or colour." },
   { q: "Does a sequence beat a colour in Teen Patti?", a: "Yes. A sequence ranks above a colour, because there are 720 possible sequences and 1,096 colours." },
+  { q: "Is A-K-Q or A-2-3 the highest sequence in Teen Patti?", a: "A-K-Q is the highest sequence, and A-2-3 is second, above K-Q-J. The same order applies to pure sequences. A few home tables play A-2-3 as the top run, so agree on it before the first deal." },
+  { q: "How often does someone at the table get a Trail?", a: "You get a Trail once in about 425 hands. With 6 players, someone at the table holds one in about 1.40% of deals, or once in 71 deals." },
 ];
 
 const faqSchema = {
@@ -40,6 +53,7 @@ const schema = {
   name: TITLE,
   url: `${SITE_URL}${URL_PATH}`,
   description: DESCRIPTION,
+  dateModified: PAGE_DATES["/tools/hand-rankings-chart"] ?? PAGE_DATES["/tools"],
   isPartOf: { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: SITE_NAME, url: SITE_URL },
   mainEntity: {
     "@type": "ItemList",
@@ -52,6 +66,8 @@ const schema = {
   },
 };
 
+const UPDATED = PAGE_DATES["/tools/hand-rankings-chart"] ?? PAGE_DATES["/tools"];
+
 export default function HandRankingsChartPage() {
   return (
     <div className="min-h-screen bg-slate-950 text-white py-10 px-4 sm:px-6 md:px-8 font-sans">
@@ -61,7 +77,7 @@ export default function HandRankingsChartPage() {
 
         <header className="space-y-4">
           <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">
-            Free chart
+            Free chart • Updated {updatedDay(UPDATED)}
           </span>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">Teen Patti Hand Rankings Chart</h1>
           <p className="text-base sm:text-lg text-slate-400">
@@ -73,6 +89,15 @@ export default function HandRankingsChartPage() {
             <Link href="/tools/hand-rankings-chart-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti hand rankings chart (हिंदी)</Link>
           </p>
         </header>
+
+        <section className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6 space-y-2" aria-labelledby="short-answer">
+          <h2 id="short-answer" className="text-xl font-bold text-amber-300">Short answer</h2>
+          <p>
+            Teen Patti hands rank <strong className="text-white">Trail &gt; Pure Sequence &gt; Sequence &gt; Colour &gt; Pair &gt; High Card</strong>.
+            The best hand is A-A-A. The highest run is <strong className="text-white">A-K-Q, then A-2-3</strong>, then K-Q-J, down to 4-3-2.
+            Cards rank A (high), K, Q, J, 10 down to 2, and suits do not rank.
+          </p>
+        </section>
 
         <HandRankingVisual />
 
@@ -113,6 +138,31 @@ export default function HandRankingsChartPage() {
             The best colour is A-K-J of one suit and the lowest is 5-3-2. See{" "}
             <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">examples in the sequence list</Link>.
           </p>
+        </section>
+
+        <section className="space-y-3" aria-labelledby="table-odds">
+          <h2 id="table-odds" className="text-2xl sm:text-3xl font-bold text-white">How often does someone at the table get a Trail?</h2>
+          <p>
+            Your own chance of a Trail is the same at any table: 52 of 22,100 hands, about 1 in 425. With more players, the
+            chance that <em>someone</em> holds one goes up. These are exact figures for one deck, counted by us.
+          </p>
+          <div className="overflow-x-auto rounded-2xl border border-slate-800">
+            <table className="w-full text-left text-sm min-w-[420px]">
+              <caption className="sr-only">Chance that at least one player is dealt a Trail, by number of players</caption>
+              <thead className="bg-slate-900 text-amber-300">
+                <tr><th scope="col" className="p-3">Players</th><th scope="col" className="p-3 text-right">Someone has a Trail</th><th scope="col" className="p-3 text-right">About once in</th></tr>
+              </thead>
+              <tbody className="divide-y divide-slate-800 tabular-nums">
+                {TABLE_TRAIL_ODDS.map((r) => (
+                  <tr key={r.players}>
+                    <th scope="row" className="p-3 text-white font-semibold">{r.players}</th>
+                    <td className="p-3 text-right">{r.pct}%</td>
+                    <td className="p-3 text-right">{r.once} deals</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <section className="space-y-3">

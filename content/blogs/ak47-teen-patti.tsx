@@ -104,8 +104,8 @@ export default function Ak47TeenPatti() {
         <p>
           In <strong className="text-white">AK47 Teen Patti</strong>, every <strong className="text-white">Ace, King, 4 and 7</strong>{" "}
           is a joker that can stand in for any card, giving 16 wild cards in the deck. Hand rankings, betting, side show and
-          show all work like classic Teen Patti, but Trails and sequences come up far more often, so a high pair is only an
-          average hand.
+          show all work like classic Teen Patti, but a Trail comes in <strong className="text-white">about 1 in 4 hands (26.15%)</strong>{" "}
+          against 1 in 425 in a classic game, so a high pair is only an average hand.
         </p>
       </section>
 
@@ -189,6 +189,26 @@ export default function Ak47TeenPatti() {
           <strong className="text-white">Trails and sequences appear far more often</strong> than in a normal game. That
           moves the middle of the table upward. A hand that wins plenty of classic rounds, such as a high pair, is only an
           average hand in AK47.
+        </p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm min-w-[440px]">
+            <caption className="sr-only">Share of all 22,100 hands in each category, AK47 against classic</caption>
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th scope="col" className="p-3">Hand</th><th scope="col" className="p-3 text-right">AK47</th><th scope="col" className="p-3 text-right">Classic</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800 tabular-nums">
+              <tr><th scope="row" className="p-3 text-white font-semibold">Trail</th><td className="p-3 text-right">26.15%</td><td className="p-3 text-right">0.24%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Pure Sequence</th><td className="p-3 text-right">3.24%</td><td className="p-3 text-right">0.22%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Sequence</th><td className="p-3 text-right">10.37%</td><td className="p-3 text-right">3.26%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Colour</th><td className="p-3 text-right">8.71%</td><td className="p-3 text-right">4.96%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Pair</th><td className="p-3 text-right">29.54%</td><td className="p-3 text-right">16.94%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">High Card</th><td className="p-3 text-right">21.99%</td><td className="p-3 text-right">74.39%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-slate-400">
+          Exact counts over all 22,100 hands, with jokers used in the best way. Compare every variation on the{" "}
+          <Link href="/tools/teen-patti-variation-odds" className="text-amber-400 underline">Teen Patti variation odds</Link> page.
         </p>
         <p>
           For the exact order of every sequence and the classic tie-break rules, see our{" "}

@@ -27,12 +27,12 @@ const faqs = [
 ];
 
 const ranking = [
-  { pos: 1, hand: "High Card", note: "Muflis का सबसे अच्छा hand type। न pair, न sequence, न colour; जितने छोटे पत्ते, उतना बेहतर" },
-  { pos: 2, hand: "Pair", note: "एक ही नंबर के दो पत्ते" },
-  { pos: 3, hand: "Colour", note: "एक ही suit के तीन पत्ते, पर क्रम में नहीं" },
-  { pos: 4, hand: "Sequence", note: "क्रम में तीन पत्ते, अलग-अलग suit" },
-  { pos: 5, hand: "Pure Sequence", note: "क्रम में तीन पत्ते, सभी एक ही suit के" },
-  { pos: 6, hand: "Trail", note: "एक ही नंबर के तीन पत्ते। Muflis का सबसे खराब hand type" },
+  { pos: 1, hand: "High Card", note: "Muflis का सबसे अच्छा hand type। न pair, न sequence, न colour; जितने छोटे पत्ते, उतना बेहतर", count: 16440 },
+  { pos: 2, hand: "Pair", note: "एक ही नंबर के दो पत्ते", count: 3744 },
+  { pos: 3, hand: "Colour", note: "एक ही suit के तीन पत्ते, पर क्रम में नहीं", count: 1096 },
+  { pos: 4, hand: "Sequence", note: "क्रम में तीन पत्ते, अलग-अलग suit", count: 720 },
+  { pos: 5, hand: "Pure Sequence", note: "क्रम में तीन पत्ते, सभी एक ही suit के", count: 48 },
+  { pos: 6, hand: "Trail", note: "एक ही नंबर के तीन पत्ते। Muflis का सबसे खराब hand type", count: 52 },
 ];
 
 export default function MuflisTeenPattiHindi() {
@@ -109,7 +109,7 @@ export default function MuflisTeenPattiHindi() {
         <div className="overflow-x-auto rounded-2xl border border-slate-800">
           <table className="w-full text-left text-sm min-w-[480px]">
             <thead className="bg-slate-900 text-amber-300">
-              <tr><th className="p-3">#</th><th className="p-3">हाथ</th><th className="p-3">Muflis में इसका मतलब</th></tr>
+              <tr><th className="p-3">#</th><th className="p-3">हाथ</th><th className="p-3">Muflis में इसका मतलब</th><th className="p-3 text-right">22,100 में से</th></tr>
             </thead>
             <tbody className="divide-y divide-slate-800">
               {ranking.map((r) => (
@@ -117,6 +117,7 @@ export default function MuflisTeenPattiHindi() {
                   <td className="p-3 text-amber-400 font-bold">{r.pos}</td>
                   <td className="p-3 font-semibold text-white">{r.hand}</td>
                   <td className="p-3">{r.note}</td>
+                  <td className="p-3 text-right tabular-nums whitespace-nowrap">{r.count.toLocaleString("en-IN")} ({((100 * r.count) / 22100).toFixed(2)}%)</td>
                 </tr>
               ))}
             </tbody>

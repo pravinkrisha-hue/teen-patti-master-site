@@ -11,7 +11,10 @@ export const PAGE_DATES: Record<string, string> = {
   "/disclaimer": "2026-11-19",
   "/terms": "2026-11-19",
   "/games": "2026-12-03",
-  "/tools": "2026-12-05"
+  "/tools": "2026-12-09",
+  "/tools/hand-rankings-chart": "2026-12-09",
+  "/tools/hand-rankings-chart-hindi": "2026-12-09",
+  "/tools/teen-patti-variation-odds": "2026-12-09"
 };
 
 export const BLOG_DATES: Record<string, string> = {
@@ -46,7 +49,7 @@ export const BLOG_DATES: Record<string, string> = {
   "teen-patti-master-download-guide": "2026-12-03",
   "teen-patti-master-kaise-khele": "2026-11-18",
   "teen-patti-ghar-par-kaise-khele": "2026-11-17",
-  "teen-patti-probability": "2026-12-05",
+  "teen-patti-probability": "2026-12-09",
   "teen-patti-probability-hindi": "2026-12-02",
   "teen-patti-history": "2026-12-05",
   "teen-patti-history-hindi": "2026-11-26",
@@ -54,10 +57,10 @@ export const BLOG_DATES: Record<string, string> = {
   "teen-patti-vs-poker-hindi": "2026-12-02",
   "is-teen-patti-master-legal": "2026-11-18",
   "teen-patti-variations": "2026-11-26",
-  "muflis-teen-patti": "2026-12-02",
-  "muflis-teen-patti-hindi": "2026-12-02",
-  "ak47-teen-patti": "2026-12-02",
-  "ak47-teen-patti-hindi": "2026-12-02",
+  "muflis-teen-patti": "2026-12-09",
+  "muflis-teen-patti-hindi": "2026-12-09",
+  "ak47-teen-patti": "2026-12-09",
+  "ak47-teen-patti-hindi": "2026-12-09",
   "joker-teen-patti": "2026-11-26",
   "joker-teen-patti-hindi": "2026-11-26",
   "999-teen-patti": "2026-12-02",

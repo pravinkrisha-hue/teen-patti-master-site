@@ -107,8 +107,9 @@ export default function Ak47TeenPattiHindi() {
         <p>
           <strong className="text-white">AK47 Teen Patti</strong> में हर{" "}
           <strong className="text-white">Ace, King, 4 और 7</strong> joker होता है, जो किसी भी पत्ते की जगह ले सकता है, यानी
-          deck में 16 wild card। Hand ranking, betting, Side Show और Show सब classic Teen Patti जैसे ही चलते हैं, बस Trail और
-          sequence बहुत ज़्यादा बार बनते हैं, इसलिए बड़ा Pair यहाँ सिर्फ़ औसत हाथ है।
+          deck में 16 wild card। Hand ranking, betting, Side Show और Show सब classic Teen Patti जैसे ही चलते हैं, बस Trail{" "}
+          <strong className="text-white">लगभग हर 4 में से 1 हाथ (26.15%)</strong> में बनता है, जबकि classic में 425 में से 1 बार।
+          इसलिए बड़ा Pair यहाँ सिर्फ़ औसत हाथ है।
         </p>
       </section>
 

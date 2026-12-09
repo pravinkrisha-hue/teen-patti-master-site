@@ -171,16 +171,17 @@ export default function TeenPattiProbability() {
               <tr><th className="p-3">Opponents</th><th className="p-3">Pair or better</th><th className="p-3">Colour or better</th><th className="p-3">Sequence or better</th><th className="p-3">Trail</th></tr>
             </thead>
             <tbody className="divide-y divide-slate-800">
-              <tr><td className="p-3 text-white font-semibold">2</td><td className="p-3">45%</td><td className="p-3">17%</td><td className="p-3">7%</td><td className="p-3">0.5%</td></tr>
-              <tr><td className="p-3 text-white font-semibold">3</td><td className="p-3">59%</td><td className="p-3">24%</td><td className="p-3">11%</td><td className="p-3">0.7%</td></tr>
-              <tr><td className="p-3 text-white font-semibold">4</td><td className="p-3">69%</td><td className="p-3">30%</td><td className="p-3">14%</td><td className="p-3">0.9%</td></tr>
-              <tr><td className="p-3 text-white font-semibold">5</td><td className="p-3">77%</td><td className="p-3">36%</td><td className="p-3">17%</td><td className="p-3">1.2%</td></tr>
-              <tr><td className="p-3 text-white font-semibold">6</td><td className="p-3">83%</td><td className="p-3">42%</td><td className="p-3">20%</td><td className="p-3">1.4%</td></tr>
+              <tr><td className="p-3 text-white font-semibold">2</td><td className="p-3">45%</td><td className="p-3">17%</td><td className="p-3">7%</td><td className="p-3">0.47%</td></tr>
+              <tr><td className="p-3 text-white font-semibold">3</td><td className="p-3">59%</td><td className="p-3">24%</td><td className="p-3">11%</td><td className="p-3">0.70%</td></tr>
+              <tr><td className="p-3 text-white font-semibold">4</td><td className="p-3">69%</td><td className="p-3">30%</td><td className="p-3">14%</td><td className="p-3">0.94%</td></tr>
+              <tr><td className="p-3 text-white font-semibold">5</td><td className="p-3">77%</td><td className="p-3">36%</td><td className="p-3">17%</td><td className="p-3">1.17%</td></tr>
+              <tr><td className="p-3 text-white font-semibold">6</td><td className="p-3">83%</td><td className="p-3">42%</td><td className="p-3">20%</td><td className="p-3">1.40%</td></tr>
             </tbody>
           </table>
         </div>
         <p>
-          These are rounded estimates from a computer simulation of random deals. That is why a small pair is strong against
+          The Trail column is exact, counted over every way the deck can be dealt; the other columns are rounded estimates from
+          a computer simulation of random deals. That is why a small pair is strong against
           one player but only average at a full table.
         </p>
       </section>

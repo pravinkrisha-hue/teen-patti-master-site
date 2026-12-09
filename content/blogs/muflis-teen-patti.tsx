@@ -30,12 +30,12 @@ const faqs = [
 ];
 
 const ranking = [
-  { pos: 1, hand: "High Card", note: "Best Muflis hand type. No pair, sequence or colour; lower cards are better" },
-  { pos: 2, hand: "Pair", note: "Two cards of the same rank" },
-  { pos: 3, hand: "Colour", note: "Three cards of one suit, not in order" },
-  { pos: 4, hand: "Sequence", note: "Three cards in order, mixed suits" },
-  { pos: 5, hand: "Pure Sequence", note: "Three cards in order, all one suit" },
-  { pos: 6, hand: "Trail", note: "Three cards of the same rank. Worst Muflis hand type" },
+  { pos: 1, hand: "High Card", note: "Best Muflis hand type. No pair, sequence or colour; lower cards are better", count: 16440 },
+  { pos: 2, hand: "Pair", note: "Two cards of the same rank", count: 3744 },
+  { pos: 3, hand: "Colour", note: "Three cards of one suit, not in order", count: 1096 },
+  { pos: 4, hand: "Sequence", note: "Three cards in order, mixed suits", count: 720 },
+  { pos: 5, hand: "Pure Sequence", note: "Three cards in order, all one suit", count: 48 },
+  { pos: 6, hand: "Trail", note: "Three cards of the same rank. Worst Muflis hand type", count: 52 },
 ];
 
 export default function MuflisTeenPatti() {
@@ -105,7 +105,7 @@ export default function MuflisTeenPatti() {
         <div className="overflow-x-auto rounded-2xl border border-slate-800">
           <table className="w-full text-left text-sm min-w-[480px]">
             <thead className="bg-slate-900 text-amber-300">
-              <tr><th className="p-3">#</th><th className="p-3">Hand</th><th className="p-3">What it means in Muflis</th></tr>
+              <tr><th className="p-3">#</th><th className="p-3">Hand</th><th className="p-3">What it means in Muflis</th><th className="p-3 text-right">Dealt in (of 22,100)</th></tr>
             </thead>
             <tbody className="divide-y divide-slate-800">
               {ranking.map((r) => (
@@ -113,11 +113,17 @@ export default function MuflisTeenPatti() {
                   <td className="p-3 text-amber-400 font-bold">{r.pos}</td>
                   <td className="p-3 font-semibold text-white">{r.hand}</td>
                   <td className="p-3">{r.note}</td>
+                  <td className="p-3 text-right tabular-nums whitespace-nowrap">{r.count.toLocaleString("en-IN")} ({((100 * r.count) / 22100).toFixed(2)}%)</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
+        <p>
+          Three out of four hands are High Card hands, so in Muflis most rounds are decided by who holds the{" "}
+          <strong className="text-white">lowest top card</strong>. A Pure Sequence (48 hands) is rarer than a Trail (52), but
+          Muflis keeps the classic order and simply reverses it.
+        </p>
         <p className="text-sm text-slate-400">
           Apps can differ on small details, such as tie-breaks and whether A-2-3 counts as a sequence in Muflis. The rules
           screen at your table shows the exact setting.

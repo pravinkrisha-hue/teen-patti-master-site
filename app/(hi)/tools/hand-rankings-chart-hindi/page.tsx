@@ -4,6 +4,8 @@ import Breadcrumbs from "@/app/components/Breadcrumbs";
 import HandRankingVisual from "@/app/components/HandRankingVisual";
 import { SITE_NAME, SITE_URL } from "@/app/siteTeam";
 import { SHARE_IMAGE } from "@/app/shareImage";
+import { PAGE_DATES } from "@/content/pageDates";
+import { updatedDay } from "@/content/blogs/pageInfo";
 
 const URL_PATH = "/tools/hand-rankings-chart-hindi";
 const EN_PATH = "/tools/hand-rankings-chart";
@@ -19,6 +21,22 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
 };
 
+const UPDATED = PAGE_DATES["/tools/hand-rankings-chart-hindi"] ?? PAGE_DATES["/tools"];
+
+const faqs = [
+  { q: "Teen Patti में सबसे बड़ा हाथ कौन सा है?", a: "तीन इक्कों का Trail (A-A-A)। यह 22,100 में से सिर्फ़ 4 हाथों में आता है।" },
+  { q: "Sequence बड़ा है या Colour?", a: "Sequence बड़ा है। 22,100 हाथों में sequence 720 बार बनता है और colour 1,096 बार, इसलिए sequence की rank ऊपर है।" },
+  { q: "सबसे बड़ा sequence A-K-Q है या A-2-3?", a: "A-K-Q सबसे बड़ा sequence है, उसके बाद A-2-3, फिर K-Q-J। कुछ घरेलू खेलों में A-2-3 को सबसे ऊपर मानते हैं, इसलिए पहली बाज़ी से पहले तय कर लें।" },
+  { q: "Trail कितनी बार आता है?", a: "आपको लगभग 425 हाथों में एक बार Trail मिलता है। 6 खिलाड़ियों की table पर किसी एक के पास Trail होने का chance 1.40% है, यानी लगभग 71 deal में एक बार।" },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  inLanguage: "hi-IN",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+
 const schema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
@@ -26,6 +44,7 @@ const schema = {
   url: `${SITE_URL}${URL_PATH}`,
   inLanguage: "hi-IN",
   description: DESCRIPTION,
+  dateModified: UPDATED,
   isPartOf: { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: SITE_NAME, url: SITE_URL },
   mainEntity: {
     "@type": "ItemList",
@@ -41,13 +60,13 @@ const schema = {
 export default function HandRankingsChartHindiPage() {
   return (
     <div className="min-h-screen bg-slate-950 text-white py-10 px-4 sm:px-6 md:px-8 font-sans">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([schema, faqSchema]) }} />
       <div lang="hi" className="max-w-4xl mx-auto space-y-8 text-slate-300 leading-relaxed">
         <Breadcrumbs items={[{ name: "Free Tools", href: "/tools/teen-patti-calculator" }, { name: "Hand Rankings Chart (हिंदी)", href: URL_PATH }]} />
 
         <header className="space-y-4">
           <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">
-            मुफ़्त chart • हिंदी
+            मुफ़्त chart • हिंदी • अपडेट {updatedDay(UPDATED)}
           </span>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
             Teen Patti Hand Rankings Chart: सबसे बड़े से सबसे छोटे हाथ तक
@@ -61,6 +80,15 @@ export default function HandRankingsChartHindiPage() {
             <Link href={EN_PATH} hrefLang="en-IN" className="text-amber-400 underline">Teen Patti hand rankings chart</Link>
           </p>
         </header>
+
+        <section className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6 space-y-2" aria-labelledby="short-answer">
+          <h2 id="short-answer" className="text-xl font-bold text-amber-300">छोटा जवाब</h2>
+          <p>
+            Teen Patti में हाथों का क्रम है: <strong className="text-white">Trail &gt; Pure Sequence &gt; Sequence &gt; Colour &gt; Pair &gt; High Card</strong>।
+            सबसे बड़ा हाथ A-A-A है। सबसे बड़ा sequence <strong className="text-white">A-K-Q, फिर A-2-3</strong>, फिर K-Q-J, और सबसे छोटा 4-3-2।
+            पत्तों का क्रम A (सबसे बड़ा), K, Q, J, 10 से 2 तक है; suit की कोई rank नहीं होती।
+          </p>
+        </section>
 
         <HandRankingVisual lang="hi" />
 
@@ -87,6 +115,18 @@ export default function HandRankingsChartHindiPage() {
             या पूरी{" "}
             <Link href="/blog/teen-patti-sequence-list" className="text-amber-400 underline">Teen Patti sequence list</Link> पढ़ें।
           </p>
+        </section>
+
+        <section className="space-y-3" aria-labelledby="faq">
+          <h2 id="faq" className="text-2xl sm:text-3xl font-bold text-white">अक्सर पूछे जाने वाले सवाल</h2>
+          <div className="space-y-3">
+            {faqs.map((f) => (
+              <div key={f.q} className="bg-slate-900/60 p-5 rounded-xl border border-slate-800">
+                <h3 className="font-semibold text-white mb-1">{f.q}</h3>
+                <p className="text-sm text-slate-400">{f.a}</p>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section className="space-y-3">

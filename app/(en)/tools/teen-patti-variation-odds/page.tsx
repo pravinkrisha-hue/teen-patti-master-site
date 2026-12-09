@@ -5,6 +5,8 @@ import CopyBox from "@/app/components/tools/CopyBox";
 import { SITE_NAME, SITE_URL } from "@/app/siteTeam";
 import { SHARE_IMAGE } from "@/app/shareImage";
 import { HANDS, VARIATIONS, pct } from "./oddsData";
+import { PAGE_DATES } from "@/content/pageDates";
+import { updatedDay } from "@/content/blogs/pageInfo";
 
 const URL_PATH = "/tools/teen-patti-variation-odds";
 const TITLE = "Teen Patti Variation Odds: AK47, Joker, Best of Four (Data)";
@@ -23,6 +25,21 @@ export const metadata: Metadata = {
 const EMBED_CODE = `<iframe src="${SITE_URL}/embed/teen-patti-variation-odds.html" title="Teen Patti variation odds" width="100%" height="520" style="border:0;max-width:760px" loading="lazy"></iframe>
 <p style="font-size:13px">Data: <a href="${SITE_URL}${URL_PATH}">Teen Patti variation odds</a> by ${SITE_NAME}</p>`;
 
+const UPDATED = PAGE_DATES["/tools/teen-patti-variation-odds"] ?? "2026-12-03";
+
+const faqs = [
+  { q: "How often do you get a Trail in AK47 Teen Patti?", a: "In 26.15% of hands, about 1 in 4 (5,780 of 22,100). In classic Teen Patti a Trail comes once in 425 hands, so AK47 Trails are over 100 times as common." },
+  { q: "What is the most common hand in AK47?", a: "A Pair, in 29.54% of hands, followed by Trail at 26.15%. High Card drops to 22.0%, against 74.39% in classic play." },
+  { q: "What is the Muflis ranking, from best to worst?", a: "High Card, Pair, Colour, Sequence, Pure Sequence, Trail. The best hand type, High Card, is dealt in 16,440 of 22,100 hands (74.39%). The worst, Trail, comes in just 52." },
+  { q: "Can you get a High Card hand in Joker Teen Patti?", a: "No. In Lowest Joker and Highest Joker your joker always pairs with another card, so every hand is at least a Pair, and 17.18% are Trails." },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+
 const CITE = `Teen Patti Variation Odds. ${SITE_NAME}, December 2026. ${SITE_URL}${URL_PATH}`;
 
 const schema = {
@@ -35,6 +52,7 @@ const schema = {
   license: "https://creativecommons.org/licenses/by/4.0/",
   isAccessibleForFree: true,
   datePublished: "2026-12-03",
+  dateModified: UPDATED,
   keywords: ["Teen Patti", "AK47", "Joker", "Best of Four", "probability", "odds"],
   variableMeasured: "Share of all possible hands in each Teen Patti hand category",
   distribution: [{ "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${SITE_URL}${CSV_PATH}` }],
@@ -43,13 +61,13 @@ const schema = {
 export default function VariationOddsPage() {
   return (
     <div className="min-h-screen bg-slate-950 text-white py-10 px-4 sm:px-6 md:px-8 font-sans">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([schema, faqSchema]) }} />
       <div className="max-w-5xl mx-auto space-y-8 text-slate-300 leading-relaxed">
         <Breadcrumbs items={[{ name: "Free Tools", href: "/tools/teen-patti-calculator" }, { name: "Variation Odds", href: URL_PATH }]} />
 
         <header className="space-y-4">
           <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">
-            Free data
+            Free data • Updated {updatedDay(UPDATED)}
           </span>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">Teen Patti Variation Odds</h1>
           <p className="text-base sm:text-lg text-slate-400">
@@ -57,6 +75,15 @@ export default function VariationOddsPage() {
             three-card hands, and 270,725 four-card hands for Best of Four. Jokers are always used in the best way.
           </p>
         </header>
+
+        <section className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6 space-y-2" aria-labelledby="short-answer">
+          <h2 id="short-answer" className="text-xl font-bold text-amber-300">Short answer</h2>
+          <p>
+            Jokers change everything. A Trail comes in <strong className="text-white">about 1 in 4 AK47 hands (26.15%)</strong> against
+            1 in 425 in Classic, and Joker games never deal a plain High Card. Muflis deals the same hands as Classic but reverses
+            the order, so High Card (74.39% of hands) is the best hand type.
+          </p>
+        </section>
 
         <section className="space-y-3" aria-labelledby="key-facts">
           <h2 id="key-facts" className="text-2xl sm:text-3xl font-bold text-white">Key facts</h2>
@@ -136,6 +163,18 @@ export default function VariationOddsPage() {
             Ace is high, and A-2-3 also counts as a run. With a joker, the hand takes whichever card gives the highest category.
             Nothing is simulated or estimated, so the numbers are exact.
           </p>
+        </section>
+
+        <section className="space-y-3" aria-labelledby="faq">
+          <h2 id="faq" className="text-2xl sm:text-3xl font-bold text-white">Frequently asked questions</h2>
+          <div className="space-y-3">
+            {faqs.map((f) => (
+              <div key={f.q} className="bg-slate-900/60 p-5 rounded-xl border border-slate-800">
+                <h3 className="font-semibold text-white mb-1">{f.q}</h3>
+                <p className="text-sm text-slate-400">{f.a}</p>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section className="space-y-4" aria-labelledby="use">

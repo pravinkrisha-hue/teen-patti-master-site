@@ -17,11 +17,15 @@
 - [Teen Patti Hand Rankings Chart](https://www.techtonis.com/tools/hand-rankings-chart): All six hands with odds, free to embed
 - [Teen Patti Odds Calculator (Hindi)](https://www.techtonis.com/tools/teen-patti-calculator-hindi): The odds calculator in Hindi
 - [Teen Patti Hand Rankings Chart (Hindi)](https://www.techtonis.com/tools/hand-rankings-chart-hindi): All six hands with odds, in Hindi
+- [Teen Patti Variation Odds](https://www.techtonis.com/tools/teen-patti-variation-odds): Exact odds of every hand in Classic, AK47, Lowest Joker, Highest Joker and Best of Four, with CSV download (CC BY 4.0)
 
 ## Key facts
 - Teen Patti hand ranking, highest to lowest: Trail (three of a kind) > Pure Sequence > Sequence > Colour > Pair > High Card.
 - Highest sequence is A-K-Q, then A-2-3 on most tables, then K-Q-J down to 4-3-2 (the lowest).
 - There are 22,100 possible three-card hands; a Trail appears about once in 425 hands and three hands in four are High Card.
+- In AK47 Teen Patti (A, K, 4, 7 wild) a Trail comes in 26.15% of hands (5,780 of 22,100), about 1 in 4.
+- In Muflis the order is reversed: High Card (16,440 of 22,100 hands, 74.39%) is the best hand type and Trail the worst.
+- At a 6-player table, someone is dealt a Trail in 1.40% of deals (about once in 71); with 2 players, 0.47%.
 - Blind players bet half of what Seen (Chaal) players bet; a Seen player can ask the previous Seen player for a side show.
 - Teen Patti Master works on Android and iPhone. On Android it installs from an APK file (Android 5.0 or newer); on iPhone the download button opens its App Store page.
 - The ₹51 welcome bonus is claimed by binding a 10-digit mobile number and verifying the OTP; winnings from it become withdrawable after the app's wagering requirement.
