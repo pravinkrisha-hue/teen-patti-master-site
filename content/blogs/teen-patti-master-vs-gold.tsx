@@ -94,6 +94,7 @@ export default function TeenPattiMasterVsGoldPage() {
         },
         "publisher": {
           "@type": "Organization",
+          "@id": "https://www.techtonis.com/#organization",
           "name": "Techtonis",
         },
       },

@@ -84,6 +84,7 @@ const schemaMarkup = {
       },
       "publisher": {
         "@type": "Organization",
+        "@id": "https://www.techtonis.com/#organization",
         "name": "Techtonis",
         "logo": {
           "@type": "ImageObject",

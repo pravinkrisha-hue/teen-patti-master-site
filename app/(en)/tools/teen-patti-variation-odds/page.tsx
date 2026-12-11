@@ -40,6 +40,8 @@ const faqSchema = {
   mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
 };
 
+const GITHUB_URL = "https://github.com/vihanpatel1245-maker/teen-patti-variation-odds";
+
 const CITE = `Teen Patti Variation Odds. ${SITE_NAME}, December 2026. ${SITE_URL}${URL_PATH}`;
 
 const schema = {
@@ -48,7 +50,8 @@ const schema = {
   name: "Teen Patti hand odds by variation",
   description: DESCRIPTION,
   url: `${SITE_URL}${URL_PATH}`,
-  creator: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+  creator: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL },
+  sameAs: GITHUB_URL,
   license: "https://creativecommons.org/licenses/by/4.0/",
   isAccessibleForFree: true,
   datePublished: "2026-12-03",
@@ -162,6 +165,11 @@ export default function VariationOddsPage() {
             A computer dealt every possible hand from a 52-card deck, once each, and placed it in the best category it can make.
             Ace is high, and A-2-3 also counts as a run. With a joker, the hand takes whichever card gives the highest category.
             Nothing is simulated or estimated, so the numbers are exact.
+          </p>
+          <p>
+            Check it yourself: the counting script and the data are on{" "}
+            <a href={GITHUB_URL} className="text-amber-400 underline" target="_blank" rel="noopener noreferrer">GitHub</a>.
+            Run it with Python and it recounts every hand.
           </p>
         </section>
 

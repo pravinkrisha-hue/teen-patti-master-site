@@ -67,8 +67,8 @@ export default function TeenPattiMasterUpdateKaiseKare() {
               image: "https://www.techtonis.com/teen-patti-master-2027.webp",
               datePublished: "2026-10-16",
               dateModified: BLOG_DATES["teen-patti-master-update-kaise-kare"],
-              author: { "@type": "Person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
-              publisher: { "@type": "Organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
+              author: { "@type": "Person", "@id": "https://www.techtonis.com/authors/rohan-mehta#person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
+              publisher: { "@type": "Organization", "@id": "https://www.techtonis.com/#organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
             },
             {
               "@context": "https://schema.org",

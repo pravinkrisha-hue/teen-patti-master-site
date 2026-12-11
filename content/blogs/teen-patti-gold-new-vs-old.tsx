@@ -83,11 +83,13 @@ const articleSchema = {
       "image": "https://www.techtonis.com/teen-patti-gold-old-vs-new.webp",
       "author": {
         "@type": "Person",
+        "@id": "https://www.techtonis.com/authors/rohan-mehta#person",
         "name": "Rohan Mehta",
         "url": "https://www.techtonis.com/authors/rohan-mehta",
       },
       "publisher": {
         "@type": "Organization",
+        "@id": "https://www.techtonis.com/#organization",
         "name": "Techtonis",
         "logo": {
           "@type": "ImageObject",

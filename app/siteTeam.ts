@@ -71,6 +71,7 @@ export const SOCIAL_LINKS: { name: string; url: string }[] = [
   { name: "YouTube", url: "https://www.youtube.com/@techtonisguide" },
   { name: "X", url: "https://x.com/techtonisguide" },
   { name: "Pinterest", url: "https://www.pinterest.com/techtonisguide/" },
+  { name: "DEV", url: "https://dev.to/techtonis" },
 ];
 export const SOCIAL_PROFILES: string[] = SOCIAL_LINKS.map((l) => l.url);
 

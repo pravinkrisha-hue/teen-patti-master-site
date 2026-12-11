@@ -66,11 +66,13 @@ export default function TeenPattiMasterVsRummyPage() {
         "image": "https://www.techtonis.com/teen-paatti-master-rummy.webp",
         "author": {
           "@type": "Person",
+          "@id": "https://www.techtonis.com/authors/rohan-mehta#person",
           "name": "Rohan Mehta",
           "jobTitle": "Lead Gaming Editor",
         },
         "publisher": {
           "@type": "Organization",
+          "@id": "https://www.techtonis.com/#organization",
           "name": "Techtonis",
           "url": "https://www.techtonis.com",
         },

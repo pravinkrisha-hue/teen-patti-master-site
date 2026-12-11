@@ -145,7 +145,7 @@ export default function TeenPattiMasterVungoSafeBonus() {
               </div>
               <div>
                 <p className="font-bold text-[#0f172a] text-sm">
-                  Rohan Mehta <span className="font-normal text-[#64748b]">• Gaming Research Specialist</span>
+                  Rohan Mehta <span className="font-normal text-[#64748b]">• Lead Gaming Editor</span>
                 </p>
                 <p>Updated {updatedMonth("teen-patti-master-vungo")} • Technical &amp; Feature Review</p>
               </div>

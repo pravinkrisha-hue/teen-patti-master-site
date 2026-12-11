@@ -96,6 +96,7 @@ export default function TeenPattiMasterPage() {
         },
         "publisher": {
           "@type": "Organization",
+          "@id": "https://www.techtonis.com/#organization",
           "name": "Techtonis",
         },
       },

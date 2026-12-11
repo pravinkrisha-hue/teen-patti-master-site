@@ -66,6 +66,7 @@ export default function TeenPattiMasterVsYonoGame() {
         },
         "publisher": {
           "@type": "Organization",
+          "@id": "https://www.techtonis.com/#organization",
           "name": "Techtonis",
         },
         "datePublished": "2026-10-02T10:00:00+05:30",
