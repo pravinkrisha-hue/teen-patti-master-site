@@ -29,8 +29,8 @@ export const AUTHOR = {
   image: "/rohan.webp",
   bio: "Rohan covers Indian card games — Teen Patti, Rummy and Poker — with a focus on rules, hand probabilities, app installation safety and responsible bankroll habits.",
   expertise: ["Teen Patti and Rummy rules", "Hand probabilities and odds", "APK installation safety", "India's 2025 online gaming law"],
-  // TODO: add Rohan's real public profile links.
-  sameAs: [] as string[],
+  // His LinkedIn is under his real name, with the headline "writes as Rohan Mehta" and a link back to this page.
+  sameAs: ["https://www.linkedin.com/in/bhanbhai-aditya-724100344/"] as string[],
 } satisfies TeamMember;
 
 export const REVIEWER = {

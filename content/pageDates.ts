@@ -83,7 +83,7 @@ export const BLOG_DATES: Record<string, string> = {
   "teen-patti-master-withdrawal-pending": "2026-11-26",
   "teen-patti-master-add-cash-problem": "2026-11-26",
   "teen-patti-master-account-blocked": "2026-11-26",
-  "how-to-play-rummy": "2026-11-26",
+  "how-to-play-rummy": "2026-12-11",
   "teen-patti-terms": "2026-11-28",
   "teen-patti-terms-hindi": "2026-11-28",
   "teen-patti-side-show": "2026-12-02",

@@ -27,6 +27,10 @@ const faqs = [
     a: "Yes. A-2-3 and Q-K-A are both valid sequences. K-A-2 is not, because a sequence cannot wrap around from King to 2.",
   },
   {
+    q: "What are the best 13 card rummy tricks?",
+    a: "Build your pure sequence first, keep middle cards such as 5, 6 and 7 that fit more runs, throw away unused face cards early because they count 10 points each, watch what opponents pick from the open pile, and check every group before you declare.",
+  },
+  {
     q: "What happens if I declare wrongly?",
     a: "A wrong show, such as declaring without a pure sequence, counts as a full 80-point loss for that deal, so check every group before you declare.",
   },
@@ -196,7 +200,7 @@ export default function HowToPlayRummy() {
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-2xl sm:text-3xl font-bold text-white">6 tips for your first rummy games</h2>
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">13 card rummy tricks for beginners</h2>
         <ol className="space-y-2 list-decimal pl-6">
           <li><strong className="text-white">Make the pure sequence first.</strong> Without it, no hand can be declared.</li>
           <li><strong className="text-white">Keep middle cards.</strong> 5, 6 and 7 fit more sequences than Aces or Kings.</li>
