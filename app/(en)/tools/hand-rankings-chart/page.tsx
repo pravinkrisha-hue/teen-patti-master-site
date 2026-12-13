@@ -37,6 +37,7 @@ const faqs = [
   { q: "What is the highest hand in Teen Patti?", a: "A Trail of three Aces (A-A-A)." },
   { q: "What is the lowest hand in Teen Patti?", a: "5-3-2 of mixed suits: a High Card hand with no pair, sequence or colour." },
   { q: "Does a sequence beat a colour in Teen Patti?", a: "Yes. A sequence ranks above a colour, because there are 720 possible sequences and 1,096 colours." },
+  { q: "How does colour ranking work in Teen Patti?", a: "When two players both hold a colour (three cards of one suit), compare the highest card first, then the second, then the third. So K-9-4 of hearts beats K-8-6 of spades. The best colour is A-K-J of one suit and the lowest is 5-3-2." },
   { q: "Is A-K-Q or A-2-3 the highest sequence in Teen Patti?", a: "A-K-Q is the highest sequence, and A-2-3 is second, above K-Q-J. The same order applies to pure sequences. A few home tables play A-2-3 as the top run, so agree on it before the first deal." },
   { q: "How often does someone at the table get a Trail?", a: "You get a Trail once in about 425 hands. With 6 players, someone at the table holds one in about 1.40% of deals, or once in 71 deals." },
 ];
@@ -128,7 +129,7 @@ export default function HandRankingsChartPage() {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-2xl sm:text-3xl font-bold text-white">Biggest sequence and colour ranking</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold text-white">Biggest sequence and colour ranking in Teen Patti</h2>
           <p>
             <strong className="text-white">Biggest sequence in 3 Patti:</strong> A-K-Q, followed by A-2-3 on most tables, then
             K-Q-J. The lowest is 4-3-2.

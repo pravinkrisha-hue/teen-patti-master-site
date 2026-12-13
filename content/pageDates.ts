@@ -12,7 +12,7 @@ export const PAGE_DATES: Record<string, string> = {
   "/terms": "2026-11-19",
   "/games": "2026-12-03",
   "/tools": "2026-12-09",
-  "/tools/hand-rankings-chart": "2026-12-09",
+  "/tools/hand-rankings-chart": "2026-12-14",
   "/tools/hand-rankings-chart-hindi": "2026-12-09",
   "/tools/teen-patti-variation-odds": "2026-12-09"
 };
@@ -45,7 +45,7 @@ export const BLOG_DATES: Record<string, string> = {
   "teen-patti-master-offline-hindi": "2026-11-26",
   "teen-patti-master-offline": "2026-11-26",
   "teen-patti-master-customer-care": "2026-11-26",
-  "teen-patti-master-game": "2026-11-18",
+  "teen-patti-master-game": "2026-12-14",
   "teen-patti-master-download-guide": "2026-12-03",
   "teen-patti-master-kaise-khele": "2026-11-18",
   "teen-patti-ghar-par-kaise-khele": "2026-11-17",

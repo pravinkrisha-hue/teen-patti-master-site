@@ -28,6 +28,10 @@ export const metadata: Metadata = {
 // Visible FAQ text, reused for the FAQPage schema
 const PAGE_FAQS: { q: string; a: string }[] = [
   {
+    "q": "What are the rules of Teen Patti Master?",
+    "a": "Each player puts the boot amount in the pot and gets 3 cards face down. You play Blind or Seen, then on each turn you Chaal (bet) or Pack (fold). A Seen bet is at least twice the Blind bet. When two players are left, either can ask for a show, and the stronger hand wins: Trail, Pure Sequence, Sequence, Colour, Pair, then High Card."
+  },
+  {
     "q": "Is the Teen Patti Master game free?",
     "a": "Yes, free guest access and regular daily rewards are available."
   },
@@ -167,8 +171,20 @@ export default function TeenPattiMasterGameArticle() {
         {/* Section 4 - Hand Rankings Table with Added Image */}
         <section id="rules" className="space-y-6">
           <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-            The Basic Rules and Rankings for Card Hands
+            Teen Patti Master rules and hand rankings
           </h2>
+
+          <div className="space-y-3">
+            <h3 className="text-lg font-bold text-amber-300">Teen Patti Master rules in short</h3>
+            <ol className="list-decimal pl-6 space-y-2 text-slate-300">
+              <li>Every player puts the <strong className="text-white">boot amount</strong> into the pot, and each player gets 3 cards face down.</li>
+              <li>You can play <strong className="text-white">Blind</strong> (without looking at your cards) or <strong className="text-white">Seen</strong> (after looking). A Seen bet is at least twice the Blind bet.</li>
+              <li>On your turn, <strong className="text-white">Chaal</strong> to stay in by placing a bet, or <strong className="text-white">Pack</strong> to fold your cards.</li>
+              <li>A Seen player can ask the Seen player before them for a <strong className="text-white">side show</strong>, a private comparison of the two hands.</li>
+              <li>When only two players are left, either can ask for a <strong className="text-white">show</strong>. Both hands are opened and the stronger hand wins the pot.</li>
+            </ol>
+            <p className="text-slate-300">The hands rank from strongest to weakest as below.</p>
+          </div>
 
           <div className="bg-[#0b1329] border border-slate-800 rounded-2xl p-6 shadow-2xl space-y-4">
             <div className="flex items-center justify-between py-3 border-b border-slate-800 text-sm sm:text-base">
