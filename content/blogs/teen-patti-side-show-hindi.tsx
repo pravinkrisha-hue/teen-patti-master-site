@@ -23,6 +23,10 @@ const faqs = [
     q: "Side show में बराबर के हाथ पर क्या होता है?",
     a: "इस गाइड में बराबरी का नियम या side show की लागत तय नहीं की गई है, क्योंकि tables अलग हो सकते हैं। उस table का rules screen खोलकर देखें कि वहाँ दोनों बातें कैसे चलती हैं।",
   },
+  {
+    q: "Side show जीतने का मेरा chance कितना है?",
+    a: "एक random हाथ के ख़िलाफ़, अलग suit का 9-8-7 Sequence 97.7% बार जीतता है, A-A-7 91.1%, 2-2-5 74.2% और अलग suit का K-9-5 49.5% बार। जो seen खिलाड़ी खेल में टिका है, उसका हाथ आमतौर पर random से बेहतर होता है, इसलिए इन्हें सबसे अच्छी स्थिति मानें।",
+  },
 ];
 
 const comparison: [string, string, string][] = [
@@ -74,7 +78,9 @@ export default function TeenPattiSideShowHindi() {
         <p>
           एक seen खिलाड़ी, अपने ठीक पहले वाले seen खिलाड़ी से side show माँग सकता है। अगर वो मान ले, तो{" "}
           <strong className="text-white">दोनों cards privately compare करते हैं, कमज़ोर हाथ Pack होता है और मज़बूत हाथ खेल में रहता है</strong>।
-          दूसरा खिलाड़ी माँग को मना भी कर सकता है।
+          दूसरा खिलाड़ी माँग को मना भी कर सकता है। आमतौर पर मज़बूत हाथ ही जीतता है: इक्कों का Pair उन{" "}
+          <strong className="text-white">91.1%</strong> हाथों को हराता है जो opponent के पास हो सकते हैं, जबकि King-high हाथ सिर्फ़{" "}
+          <strong className="text-white">49.5%</strong> को।
         </p>
       </section>
 

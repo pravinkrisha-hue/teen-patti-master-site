@@ -7,6 +7,10 @@ const SLUG = "rummy-joker-rules";
 
 const faqs = [
   {
+    q: "What are the joker rules in rummy?",
+    a: "The main joker rules in rummy: the wild joker rank is picked at the start of each deal, every card of that rank and every printed joker can replace a missing card in an impure sequence or a set, no joker can complete a pure sequence, and every joker counts 0 points.",
+  },
+  {
     q: "What is a wild joker in rummy?",
     a: "The wild joker is a rank chosen at random at the start of each deal. One card is drawn and placed face up, and every card of that rank becomes wild for that deal, in all four suits.",
   },
@@ -89,7 +93,7 @@ export default function RummyJokerRules() {
       </header>
 
       <section className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6 space-y-2">
-        <h2 className="text-xl font-bold text-amber-300">Short answer</h2>
+        <h2 className="text-xl font-bold text-amber-300">Joker rules in rummy: short answer</h2>
         <p>
           In 13 card rummy, the <strong className="text-white">wild joker</strong> is a rank chosen at the start of each
           deal, and every card of that rank becomes wild. A <strong className="text-white">printed joker</strong> is a joker

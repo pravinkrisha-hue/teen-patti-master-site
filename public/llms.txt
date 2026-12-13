@@ -26,6 +26,9 @@
 - In AK47 Teen Patti (A, K, 4, 7 wild) a Trail comes in 26.15% of hands (5,780 of 22,100), about 1 in 4.
 - In Muflis the order is reversed: High Card (16,440 of 22,100 hands, 74.39%) is the best hand type and Trail the worst.
 - At a 6-player table, someone is dealt a Trail in 1.40% of deals (about once in 71); with 2 players, 0.47%.
+- In Joker Teen Patti with an open joker (one face-up card; its rank is wild) a Trail comes in 1.96% of hands, about once in 51; in Lowest/Highest Joker 17.18%, and no hand is High Card.
+- In Best of Four (best 3 of 4 cards) 54.3% of hands are a Pair or better, against 25.6% in classic.
+- Unseen (blind) cards are a Pair or better 25.61% of the time; a side show with A-A-7 beats 91.1% of possible opposing hands.
 - Blind players bet half of what Seen (Chaal) players bet; a Seen player can ask the previous Seen player for a side show.
 - Teen Patti Master works on Android and iPhone. On Android it installs from an APK file (Android 5.0 or newer); on iPhone the download button opens its App Store page.
 - The ₹51 welcome bonus is claimed by binding a 10-digit mobile number and verifying the OTP; winnings from it become withdrawable after the app's wagering requirement.

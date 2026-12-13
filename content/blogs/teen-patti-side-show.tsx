@@ -26,6 +26,10 @@ const faqs = [
     q: "How is a tie handled in a side show?",
     a: "This guide does not set out a tie rule or the cost of a side show, because tables may differ. Open the table's rules screen to see how that table handles both.",
   },
+  {
+    q: "What are my chances of winning a side show?",
+    a: "Against one random hand, a mixed 9-8-7 Sequence wins 97.7% of the time, A-A-7 wins 91.1%, 2-2-5 wins 74.2% and K-9-5 of mixed suits wins 49.5%. A seen player who stays in usually holds better than a random hand, so treat these as the best case.",
+  },
 ];
 
 const comparison: [string, string, string][] = [
@@ -77,7 +81,9 @@ export default function TeenPattiSideShow() {
         <p>
           A seen player can ask the seen player just before them for a side show. If that player accepts, the two{" "}
           <strong className="text-white">compare cards privately, the weaker hand folds and the stronger hand stays in</strong>.
-          The other player may refuse the request.
+          The other player may refuse the request. The stronger hand usually decides it: a Pair of Aces beats{" "}
+          <strong className="text-white">91.1%</strong> of the hands an opponent could hold, while a King-high hand beats only{" "}
+          <strong className="text-white">49.5%</strong>.
         </p>
       </section>
 

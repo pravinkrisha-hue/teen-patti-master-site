@@ -23,6 +23,10 @@ const faqs = [
     a: "No. The classic order stays the same: Trail, Pure Sequence, Sequence, Colour, Pair, High Card. Betting, blind and seen play, side show and show also work the same as in classic Teen Patti.",
   },
   {
+    q: "How often do you get a Trail in Joker Teen Patti?",
+    a: "With an open joker (hukam), a Trail comes in 1.96% of hands, about once in 51, against once in 425 in classic Teen Patti. In Lowest Joker and Highest Joker it is 17.18%, about 1 in 6, and there are no High Card hands at all.",
+  },
+  {
     q: "Does a joker-made Trail beat a natural Trail?",
     a: "It depends on the app. Some tables rank a natural Trail higher and some treat them the same. Check the rules screen of your table before you play.",
   },
@@ -69,7 +73,9 @@ export default function JokerTeenPatti() {
           In <strong className="text-white">Joker Teen Patti</strong>, one card is turned face up before the deal and every card
           of that rank becomes wild for everyone. In <strong className="text-white">Lowest Joker</strong> your lowest card is
           wild, and in <strong className="text-white">Highest Joker</strong> your highest card is wild. Hand rankings, betting,
-          side show and show stay the same as classic Teen Patti.
+          side show and show stay the same as classic Teen Patti. With an open joker, a Trail comes{" "}
+          <strong className="text-white">about once in 51 hands (1.96%)</strong>, eight times as often as in classic play; in Low
+          and High Joker it is <strong className="text-white">about 1 in 6 (17.18%)</strong>.
         </p>
       </section>
 
@@ -211,6 +217,29 @@ export default function JokerTeenPatti() {
             still beats a Colour. Only the way you build those hands changes.
           </li>
         </ul>
+        <h3 className="text-xl font-semibold text-white">Exact odds of each hand, by joker type</h3>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm min-w-[600px]">
+            <caption className="sr-only">Share of all possible hands in each category, classic against three joker games</caption>
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th scope="col" className="p-3">Hand</th><th scope="col" className="p-3 text-right">Classic</th><th scope="col" className="p-3 text-right">Open joker</th><th scope="col" className="p-3 text-right">Low Joker</th><th scope="col" className="p-3 text-right">High Joker</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800 tabular-nums">
+              <tr><th scope="row" className="p-3 text-white font-semibold">Trail</th><td className="p-3 text-right">0.24%</td><td className="p-3 text-right">1.96%</td><td className="p-3 text-right">17.18%</td><td className="p-3 text-right">17.18%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Pure Sequence</th><td className="p-3 text-right">0.22%</td><td className="p-3 text-right">1.40%</td><td className="p-3 text-right">8.83%</td><td className="p-3 text-right">8.76%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Sequence</th><td className="p-3 text-right">3.26%</td><td className="p-3 text-right">6.32%</td><td className="p-3 text-right">26.50%</td><td className="p-3 text-right">26.28%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Colour</th><td className="p-3 text-right">4.96%</td><td className="p-3 text-right">6.63%</td><td className="p-3 text-right">11.87%</td><td className="p-3 text-right">11.95%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Pair</th><td className="p-3 text-right">16.94%</td><td className="p-3 text-right">22.97%</td><td className="p-3 text-right">35.62%</td><td className="p-3 text-right">35.84%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">High Card</th><td className="p-3 text-right">74.39%</td><td className="p-3 text-right">60.73%</td><td className="p-3 text-right">0%</td><td className="p-3 text-right">0%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-slate-400">
+          We counted every possible hand, with each joker used in the best way. Open joker: one card is turned face up and the
+          other three cards of its rank are wild, averaged over every face-up card (1,082,900 hands). About 1 hand in 6 (16.95%)
+          holds at least one open joker. Compare all variations on the{" "}
+          <Link href="/tools/teen-patti-variation-odds" className="text-amber-400 underline">Teen Patti variation odds</Link> page.
+        </p>
         <p>
           Apps differ on some details. A few pick a joker suit instead of a rank, tie-break rules vary, and some decide
           differently whether a joker-made Trail beats a natural one. Open the table&apos;s rules screen before your first hand

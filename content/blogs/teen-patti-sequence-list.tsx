@@ -55,7 +55,7 @@ export default function TeenPattiSequenceList() {
               headline: "Teen Patti Sequence List: सभी हाथों की पूरी रैंकिंग (हिंदी)",
               inLanguage: "hi-IN",
               url: PAGE_URL,
-              image: "https://www.techtonis.com/teen-patti-master-2027.webp",
+              image: ["https://www.techtonis.com/teen-patti-sequence-list-chart-hindi.webp", "https://www.techtonis.com/teen-patti-master-2027.webp"],
               datePublished: "2026-10-24",
               dateModified: BLOG_DATES["teen-patti-sequence-list"],
               author: { "@type": "Person", "@id": "https://www.techtonis.com/authors/rohan-mehta#person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
@@ -170,6 +170,20 @@ export default function TeenPattiSequenceList() {
           <li>ज़्यादातर टेबल पर A-2-3 दूसरा सबसे बड़ा सीक्वेंस है। कुछ घरेलू खेलों में इसे सबसे छोटा माना जाता है — इसलिए ऐप में टेबल के नियम एक बार देख लें।</li>
           <li>कोई भी प्योर सीक्वेंस, किसी भी साधारण सीक्वेंस से बड़ा होता है — 4♥ 3♥ 2♥ भी A♠ K♦ Q♣ को हरा देता है।</li>
         </ul>
+        <figure className="space-y-2">
+          <Image
+            src="/teen-patti-sequence-list-chart-hindi.webp"
+            alt="Teen Patti सीक्वेंस लिस्ट चार्ट: ट्रेल से हाई कार्ड तक और A-K-Q से 4-3-2 तक सभी सीक्वेंस"
+            width={1200}
+            height={1500}
+            sizes="(max-width: 560px) 100vw, 512px"
+            className="w-full max-w-[512px] h-auto mx-auto rounded-2xl border border-slate-800"
+          />
+          <figcaption className="text-sm text-slate-400 text-center">
+            पूरी सीक्वेंस लिस्ट एक चार्ट में।{" "}
+            <a href="/teen-patti-sequence-list-chart-hindi.webp" download className="text-amber-400 underline">चार्ट सेव करें</a>
+          </figcaption>
+        </figure>
       </section>
 
       <section className="space-y-4">

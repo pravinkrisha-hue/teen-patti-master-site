@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: "Are hands stronger in Best of Four?",
-    a: "Yes, on average. The extra card gives you more ways to build a good hand, so expect stronger hands at the table than in classic Teen Patti.",
+    a: "Yes. Counted over all 270,725 four-card hands, 54.3% make a Pair or better (25.6% in classic), 10.73% make a Sequence (3.26% in classic) and 0.93% make a Trail (0.24% in classic).",
   },
 ];
 
@@ -121,7 +121,9 @@ export default function TeenPattiBestOfFour() {
         <p>
           In Teen Patti Best of Four, each player gets <strong className="text-white">four cards and plays the best three</strong>;
           the fourth card is ignored. Hand rankings, blind and seen play, side show and show all work the same as classic Teen
-          Patti. The skill is picking the right three, so check all four possible combinations before you bet.
+          Patti. The skill is picking the right three, so check all four possible combinations before you bet. With four cards,{" "}
+          <strong className="text-white">54.3% of hands make a Pair or better</strong>, against 25.6% in classic, and a Trail comes
+          about once in 108 hands (0.93%).
         </p>
       </section>
 

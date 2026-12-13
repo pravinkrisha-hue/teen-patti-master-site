@@ -787,7 +787,7 @@ export default function Home() {
             Teen Patti Master APK Download: <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-yellow-200">The Complete Guide &amp; Latest Version</span>
           </h2>
           <p className="text-base sm:text-lg leading-relaxed text-gray-300">
-            Card games in India have moved from family gatherings to mobile screens, and <strong>Teen Patti Master</strong> is one of the best-known 3 Patti apps. It brings classic Blind and Chaal tables, rummy and casino-style modes together in one Android app, with smooth real-time multiplayer play.
+            Card games in India have moved from family gatherings to mobile screens, and <strong>Teen Patti Master</strong>, also known as <strong>3 Patti Master</strong>, is one of the best-known 3 Patti apps. It brings classic Blind and Chaal tables, rummy and casino-style modes together in one Android app, with smooth real-time multiplayer play.
           </p>
           <p className="text-sm sm:text-base leading-relaxed text-gray-400">
             New here? Start with{" "}

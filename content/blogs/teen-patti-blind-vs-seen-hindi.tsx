@@ -22,6 +22,10 @@ const faqs = [
     q: "Teen Patti में chaal का क्या मतलब है?",
     a: "Chaal, seen bet का नाम है, जो आप पत्ते देखने के बाद लगाते हैं। उसी table पर seen की रकम blind की रकम से कम से कम दोगुनी होती है।",
   },
+  {
+    q: "मेरे blind पत्ते अच्छे होने का chance कितना है?",
+    a: "तीन बिना देखे पत्ते 25.61% बार Pair या बेहतर होते हैं (लगभग 4 में 1), 8.67% बार Colour या बेहतर और 3.71% बार Sequence या बेहतर (लगभग 27 में 1)। बाकी 74.39% High Card हाथ होते हैं।",
+  },
 ];
 
 const compare: [string, string, string][] = [
@@ -81,7 +85,8 @@ export default function TeenPattiBlindVsSeenHindi() {
         <p>
           <strong className="text-white">Blind</strong> का मतलब है पत्ते देखे बिना bet लगाना।{" "}
           <strong className="text-white">Seen (chaal)</strong> का मतलब है पत्ते देखने के बाद bet लगाना। Blind bet, seen
-          खिलाड़ी की bet का आधा खर्च होता है, इसलिए शुरुआत में हाथ में बने रहने का यह कम खर्च वाला तरीका है।
+          खिलाड़ी की bet का आधा खर्च होता है, इसलिए शुरुआत में हाथ में बने रहने का यह कम खर्च वाला तरीका है। बिना देखे पत्ते{" "}
+          <strong className="text-white">सिर्फ़ 4 में से 1 बार (25.61%) Pair या उससे बेहतर</strong> होते हैं; बाकी 3 बार High Card।
         </p>
       </section>
 
@@ -180,6 +185,33 @@ export default function TeenPattiBlindVsSeenHindi() {
           Round 1 में Priya blind रहती है और ₹10 देती है। Round 2 में वह पत्ते देखती है और seen bet ₹20 देती है। इन दो rounds
           में blind चुनने से उसकी ₹10 की बचत हुई, जो उसे उस round में देनी पड़ती। यह सिर्फ़ एक उदाहरण है। रकम और boot के
           पहली bet से जुड़ने का तरीका अलग-अलग app में बदल सकता है, इसलिए table की rules screen जरूर देखें।
+        </p>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">आपके blind पत्ते क्या होने की संभावना है?</h2>
+        <p>
+          Blind खेलने का मतलब है बिना देखे पत्तों पर bet लगाना। सभी 22,100 संभव हाथ गिनकर, पत्ते देखने पर आपको क्या मिलेगा, इसके
+          सटीक chances:
+        </p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm min-w-[480px]">
+            <caption className="sr-only">तीन बिना देखे पत्ते कम से कम यह हाथ बनाएँ, इसका chance</caption>
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th scope="col" className="p-3">आपके पत्ते कम से कम</th><th scope="col" className="p-3 text-right">Chance</th><th scope="col" className="p-3 text-right">लगभग 1 in</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800 tabular-nums">
+              <tr><th scope="row" className="p-3 text-white font-semibold">Pair या बेहतर</th><td className="p-3 text-right">25.61%</td><td className="p-3 text-right">4</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Colour या बेहतर</th><td className="p-3 text-right">8.67%</td><td className="p-3 text-right">12</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Sequence या बेहतर</th><td className="p-3 text-right">3.71%</td><td className="p-3 text-right">27</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Pure Sequence या बेहतर</th><td className="p-3 text-right">0.45%</td><td className="p-3 text-right">221</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Trail</th><td className="p-3 text-right">0.24%</td><td className="p-3 text-right">425</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          यानी blind खिलाड़ी के पास ज़्यादातर High Card हाथ होता है। इसीलिए blind की रकम कम होती है: बिना जानकारी के bet पर आप कम
+          देते हैं।
         </p>
       </section>
 

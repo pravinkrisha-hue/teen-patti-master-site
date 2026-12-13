@@ -131,7 +131,7 @@ export const BLOG_DESCRIPTIONS: Record<string, string> = {
   "teen-patti-bluffing-tips-hindi": "Bluff क्या है, कब अच्छे से चलता है, table कैसे पढ़ें, blind खेलकर दबाव कैसे बनाएँ, bets बजट में कैसे रखें और आम गलतियों से कैसे बचें।",
   "teen-patti-faceoff-potluck-revolving-joker": "How Faceoff, Potluck and Revolving Joker work in Octro's Teen Patti app: limited cards, pack, blind and seen choices, changing jokers and a comparison table.",
   "teen-patti-faceoff-potluck-revolving-joker-hindi": "Octro के Faceoff, Potluck और Revolving Joker को आसान हिंदी में समझें: सीमित पत्ते, Pack, Blind और Seen के विकल्प, बदलते joker और तुलना वाली table।",
-  "points-rummy": "Learn points rummy rules: one deal, the table's point value, how the winner collects, first and middle drops, wrong show, and a 3 player ₹1 example.",
+  "points-rummy": "Points rummy rules and how points in rummy are counted: card values, the table's point value, how the winner collects, drops, wrong show and a ₹1 example.",
   "points-rummy-hindi": "Points rummy के नियम आसान हिंदी में: एक deal, point value, जीतने वाला पैसे कैसे लेता है, drop, wrong show और ₹1 प्रति point का पूरा उदाहरण।",
   "deals-rummy": "Deals rummy rules: a fixed number of deals, equal starting chips, points paid in chips to each deal winner, and a full 3 player example with chip totals.",
   "deals-rummy-hindi": "Deals rummy के नियम हिंदी में: तय संख्या के deals, बराबर शुरुआती chips, हर deal के बाद chips का हिसाब और 3 खिलाड़ियों का पूरा उदाहरण।",

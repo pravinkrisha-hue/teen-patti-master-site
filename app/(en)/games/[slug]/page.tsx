@@ -1947,6 +1947,7 @@ export default async function GameDetailPage({
               url: `${SITE_URL}/games/${slug}`,
               mainEntityOfPage: `${SITE_URL}/games/${slug}`,
               image: `${SITE_URL}${game.icon}`,
+              datePublished: "2026-09-26",
               dateModified: PAGE_DATES["/games"] ?? LAST_REVIEWED,
               author: personSchema(AUTHOR),
               reviewedBy: personSchema(REVIEWER),

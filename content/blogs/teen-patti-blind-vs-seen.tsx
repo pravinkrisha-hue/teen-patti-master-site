@@ -25,6 +25,10 @@ const faqs = [
     q: "What does chaal mean in Teen Patti?",
     a: "Chaal is the word for a seen bet, which you place after looking at your cards. The seen amount is at least twice the blind amount at the same table.",
   },
+  {
+    q: "What are the chances my blind cards are good?",
+    a: "Three unseen cards are a Pair or better 25.61% of the time (about 1 in 4), a Colour or better 8.67% and a Sequence or better 3.71% (about 1 in 27). The other 74.39% are High Card hands.",
+  },
 ];
 
 const compare: [string, string, string][] = [
@@ -83,7 +87,8 @@ export default function TeenPattiBlindVsSeen() {
         <p>
           <strong className="text-white">Blind</strong> means betting without looking at your cards.{" "}
           <strong className="text-white">Seen (chaal)</strong> means betting after you have looked. A blind bet costs half of a
-          seen player&apos;s bet, so staying blind is the lower-cost way to stay in a hand early on.
+          seen player&apos;s bet, so staying blind is the lower-cost way to stay in a hand early on. Your unseen cards are a{" "}
+          <strong className="text-white">Pair or better only 1 time in 4 (25.61%)</strong>; the other 3 times they are High Card.
         </p>
       </section>
 
@@ -182,6 +187,33 @@ export default function TeenPattiBlindVsSeen() {
           In round 1, Priya stays blind and pays ₹10. In round 2, she looks at her cards and pays the seen bet of ₹20. Over these
           two rounds, the blind choice kept ₹10 in her pocket that she would otherwise have paid. This is only an illustration.
           The amounts and how the boot combines with the first bet can differ by app, so check the table&apos;s rules screen.
+        </p>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">What are your blind cards likely to be?</h2>
+        <p>
+          Playing blind means betting on cards you have not seen. These are the exact chances, counted over all 22,100
+          possible hands, of what you will find when you finally look:
+        </p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm min-w-[480px]">
+            <caption className="sr-only">Chance that three unseen cards make at least this hand</caption>
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th scope="col" className="p-3">Your cards are at least</th><th scope="col" className="p-3 text-right">Chance</th><th scope="col" className="p-3 text-right">About 1 in</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800 tabular-nums">
+              <tr><th scope="row" className="p-3 text-white font-semibold">Pair or better</th><td className="p-3 text-right">25.61%</td><td className="p-3 text-right">4</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Colour or better</th><td className="p-3 text-right">8.67%</td><td className="p-3 text-right">12</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Sequence or better</th><td className="p-3 text-right">3.71%</td><td className="p-3 text-right">27</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Pure Sequence or better</th><td className="p-3 text-right">0.45%</td><td className="p-3 text-right">221</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Trail</th><td className="p-3 text-right">0.24%</td><td className="p-3 text-right">425</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          So a blind player is usually holding a High Card hand. That is why the blind stake is lower: you pay less while you
+          bet without information.
         </p>
       </section>
 

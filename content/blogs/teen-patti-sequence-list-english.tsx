@@ -1,6 +1,7 @@
 import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import HandRankingVisual from "@/app/components/HandRankingVisual";
 
 const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-sequence-list-english";
@@ -71,7 +72,7 @@ export default function TeenPattiSequenceListEnglish() {
               inLanguage: "en-IN",
               datePublished: "2026-11-16",
               dateModified: BLOG_DATES["teen-patti-sequence-list-english"],
-              image: "https://www.techtonis.com/teen-patti-master-2027.webp",
+              image: ["https://www.techtonis.com/teen-patti-sequence-list-chart.webp", "https://www.techtonis.com/teen-patti-master-2027.webp"],
               author: { "@type": "Person", "@id": "https://www.techtonis.com/authors/rohan-mehta#person", name: "Rohan Mehta", url: "https://www.techtonis.com/authors/rohan-mehta" },
               publisher: { "@type": "Organization", "@id": "https://www.techtonis.com/#organization", name: "Techtonis", logo: { "@type": "ImageObject", url: "https://www.techtonis.com/icon.png" } },
             },
@@ -166,6 +167,20 @@ export default function TeenPattiSequenceListEnglish() {
           A few home games treat A-2-3 as the lowest sequence instead of the second highest. Most apps, including Teen Patti
           Master, use the order above.
         </p>
+        <figure className="space-y-2">
+          <Image
+            src="/teen-patti-sequence-list-chart.webp"
+            alt="Teen Patti sequence list chart: Trail, Pure Sequence, Sequence, Colour, Pair, High Card and all sequences from A-K-Q to 4-3-2"
+            width={1200}
+            height={1500}
+            sizes="(max-width: 560px) 100vw, 512px"
+            className="w-full max-w-[512px] h-auto mx-auto rounded-2xl border border-slate-800"
+          />
+          <figcaption className="text-sm text-slate-400 text-center">
+            The whole sequence list on one chart.{" "}
+            <a href="/teen-patti-sequence-list-chart.webp" download className="text-amber-400 underline">Save the chart</a>
+          </figcaption>
+        </figure>
       </section>
 
       <section className="space-y-4">

@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "क्या Best of Four में हाथ ज़्यादा मज़बूत होते हैं?",
-    a: "हाँ, औसतन। Extra पत्ते से अच्छा हाथ बनाने के ज़्यादा रास्ते मिलते हैं, इसलिए classic Teen Patti के मुकाबले table पर मज़बूत हाथ ज़्यादा दिखते हैं।",
+    a: "हाँ। सभी 270,725 चार-पत्ती हाथ गिनने पर 54.3% Pair या बेहतर बनाते हैं (classic में 25.6%), 10.73% Sequence (classic में 3.26%) और 0.93% Trail (classic में 0.24%)।",
   },
 ];
 
@@ -125,7 +125,9 @@ export default function TeenPattiBestOfFourHindi() {
         <p>
           Teen Patti Best of Four में हर खिलाड़ी को <strong className="text-white">चार पत्ते मिलते हैं और वह सबसे अच्छे तीन से
           खेलता है</strong>; चौथा पत्ता गिना नहीं जाता। Hand ranking, Blind और Seen, Side Show और Show सब classic Teen Patti जैसे
-          ही हैं। असली हुनर सही तीन पत्ते चुनना है, इसलिए दाँव लगाने से पहले चारों संभव जोड़ियाँ देख लें।
+          ही हैं। असली हुनर सही तीन पत्ते चुनना है, इसलिए दाँव लगाने से पहले चारों संभव जोड़ियाँ देख लें। चार पत्तों के साथ{" "}
+          <strong className="text-white">54.3% हाथ Pair या बेहतर</strong> बनते हैं, जबकि classic में 25.6%, और Trail लगभग 108
+          हाथों में एक बार (0.93%) आता है।
         </p>
       </section>
 

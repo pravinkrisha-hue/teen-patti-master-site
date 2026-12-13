@@ -6,6 +6,10 @@ const SLUG = "points-rummy";
 
 const faqs = [
   {
+    q: "How are points counted in rummy?",
+    a: "Points in rummy are counted on the cards left outside valid sequences and sets. Ace, King, Queen and Jack count 10 points each, number cards 2 to 10 count their face value, and jokers count 0. The winner scores 0, and no player's score for one deal goes above 80 points.",
+  },
+  {
     q: "What is points rummy?",
     a: "Points rummy is 13 card rummy played as one deal. The winner scores 0 and collects from the other players the points they hold, multiplied by the rupee value per point that the table sets.",
   },
@@ -146,7 +150,7 @@ export default function PointsRummy() {
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-2xl sm:text-3xl font-bold text-white">Points, drops and wrong shows</h2>
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Points in rummy: card values, drops and wrong shows</h2>
         <p>When a player declares, the rest of the table scores like this:</p>
         <div className="overflow-x-auto rounded-2xl border border-slate-800">
           <table className="w-full text-sm min-w-[420px]">

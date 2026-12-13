@@ -7,6 +7,10 @@ const SLUG = "how-to-play-rummy";
 
 const faqs = [
   {
+    q: "What are the rules of 13 card rummy?",
+    a: "Each player gets 13 cards and draws and discards one card per turn. To declare, you need at least two sequences, one of them pure (no joker), and every other card in a valid sequence or set. Jokers can replace any card except inside a pure sequence, and cards left ungrouped count as points against you.",
+  },
+  {
     q: "How do you play rummy step by step?",
     a: "Each player gets 13 cards. On your turn, draw one card from the closed deck or the open pile, then discard one card. Keep arranging your cards into sequences and sets. When all 13 cards are in valid groups, with at least two sequences and one of them pure, discard your last card and declare.",
   },
@@ -152,7 +156,7 @@ export default function HowToPlayRummy() {
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-2xl sm:text-3xl font-bold text-white">Rummy rules you need to know</h2>
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Rules of 13 card rummy you need to know</h2>
         <ul className="space-y-2 list-disc pl-6">
           <li><strong className="text-white">Pure sequence:</strong> three or more consecutive cards of the same suit with no joker, such as 5♥ 6♥ 7♥. You need at least one.</li>
           <li><strong className="text-white">Impure sequence:</strong> consecutive cards of the same suit where a joker stands in for a missing card, such as 8♠ 9♠ joker J♠.</li>

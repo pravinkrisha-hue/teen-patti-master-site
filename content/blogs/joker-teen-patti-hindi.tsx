@@ -20,6 +20,10 @@ const faqs = [
     a: "नहीं। Classic order वही रहता है: Trail, Pure Sequence, Sequence, Colour, Pair, High Card। Betting, Blind और Seen खेल, Side Show और Show भी classic Teen Patti जैसे ही चलते हैं।",
   },
   {
+    q: "Joker Teen Patti में Trail कितनी बार आता है?",
+    a: "Open joker (hukam) में Trail 1.96% हाथों में आता है, यानी लगभग 51 में एक बार, जबकि classic Teen Patti में 425 में एक बार। Lowest Joker और Highest Joker में यह 17.18% है, लगभग 6 में से 1, और वहाँ High Card हाथ बनता ही नहीं।",
+  },
+  {
     q: "क्या joker से बना Trail असली Trail को हराता है?",
     a: "यह ऐप पर निर्भर करता है। कुछ tables असली Trail को ऊपर रखती हैं और कुछ दोनों को बराबर मानती हैं। खेलने से पहले अपनी table की rules screen एक बार देख लें।",
   },
@@ -72,7 +76,9 @@ export default function JokerTeenPattiHindi() {
           <strong className="text-white">Joker Teen Patti</strong> में deal से पहले एक पत्ता खोला जाता है और उस नंबर का हर
           पत्ता सबके लिए wild बन जाता है। <strong className="text-white">Lowest Joker</strong> में आपका सबसे छोटा पत्ता wild
           होता है, और <strong className="text-white">Highest Joker</strong> में आपका सबसे बड़ा पत्ता। Hand ranking, betting,
-          Side Show और Show सब classic Teen Patti जैसे ही रहते हैं।
+          Side Show और Show सब classic Teen Patti जैसे ही रहते हैं। Open joker में Trail{" "}
+          <strong className="text-white">लगभग 51 हाथों में एक बार (1.96%)</strong> आता है, classic से आठ गुना ज़्यादा; Low और High
+          Joker में <strong className="text-white">लगभग 6 में से 1 बार (17.18%)</strong>।
         </p>
       </section>
 
@@ -215,6 +221,29 @@ export default function JokerTeenPattiHindi() {
             Sequence अब भी Colour को। बदलता सिर्फ़ यह है कि ये हाथ बनते कैसे हैं।
           </li>
         </ul>
+        <h3 className="text-xl font-semibold text-white">हर joker game में हर हाथ के सटीक odds</h3>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm min-w-[600px]">
+            <caption className="sr-only">हर category में सभी संभव हाथों का हिस्सा, classic और तीन joker games</caption>
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th scope="col" className="p-3">हाथ</th><th scope="col" className="p-3 text-right">Classic</th><th scope="col" className="p-3 text-right">Open joker</th><th scope="col" className="p-3 text-right">Low Joker</th><th scope="col" className="p-3 text-right">High Joker</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800 tabular-nums">
+              <tr><th scope="row" className="p-3 text-white font-semibold">Trail</th><td className="p-3 text-right">0.24%</td><td className="p-3 text-right">1.96%</td><td className="p-3 text-right">17.18%</td><td className="p-3 text-right">17.18%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Pure Sequence</th><td className="p-3 text-right">0.22%</td><td className="p-3 text-right">1.40%</td><td className="p-3 text-right">8.83%</td><td className="p-3 text-right">8.76%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Sequence</th><td className="p-3 text-right">3.26%</td><td className="p-3 text-right">6.32%</td><td className="p-3 text-right">26.50%</td><td className="p-3 text-right">26.28%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Colour</th><td className="p-3 text-right">4.96%</td><td className="p-3 text-right">6.63%</td><td className="p-3 text-right">11.87%</td><td className="p-3 text-right">11.95%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">Pair</th><td className="p-3 text-right">16.94%</td><td className="p-3 text-right">22.97%</td><td className="p-3 text-right">35.62%</td><td className="p-3 text-right">35.84%</td></tr>
+              <tr><th scope="row" className="p-3 text-white font-semibold">High Card</th><td className="p-3 text-right">74.39%</td><td className="p-3 text-right">60.73%</td><td className="p-3 text-right">0%</td><td className="p-3 text-right">0%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-slate-400">
+          हमने हर संभव हाथ गिना, और joker को हमेशा सबसे अच्छे तरीके से इस्तेमाल किया। Open joker: एक पत्ता खोला जाता है और उस
+          नंबर के बाकी तीन पत्ते wild होते हैं; हर खुले पत्ते पर औसत (1,082,900 हाथ)। लगभग 6 में से 1 हाथ (16.95%) में कम से कम
+          एक open joker होता है। सभी variations की तुलना{" "}
+          <Link href="/tools/teen-patti-variation-odds" className="text-amber-400 underline">Teen Patti variation odds</Link> पेज पर देखें।
+        </p>
         <p>
           कुछ बारीकियों में ऐप्स अलग-अलग होते हैं। कुछ ऐप नंबर की जगह joker suit चुनते हैं, tie-break के नियम अलग हो सकते हैं,
           और joker से बना Trail असली Trail को हराता है या नहीं, यह भी अलग-अलग तय होता है। पहला हाथ खेलने से पहले table की rules
