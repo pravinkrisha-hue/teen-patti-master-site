@@ -167,7 +167,7 @@ export default function RummyTerms() {
           Points, drops and pools all come together in scoring. For a step-by-step example, see the{" "}
           <Link href="/blog/rummy-points-calculation" className="text-amber-400 underline">rummy points calculation guide</Link>,
           and for the pool format, the{" "}
-          <Link href="/blog/pool-rummy" className="text-amber-400 underline">pool rummy rules</Link>.
+          <Link href="/blog/pool-rummy" className="text-amber-400 underline">pool rummy rules</Link>. For the one-deal format, open the <Link href="/blog/points-rummy" className="text-amber-400 underline">points rummy guide</Link>.
         </p>
       </section>
 

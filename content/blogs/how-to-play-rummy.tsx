@@ -183,12 +183,17 @@ export default function HowToPlayRummy() {
             </tbody>
           </table>
         </div>
+        <p>
+          Keeping score at home? Print our free{" "}
+          <a href="/print/rummy-score-sheet.html" className="text-amber-400 underline">rummy score sheet</a>: 6 players, 15 deals
+          and a totals row, with card values, drop points and the 80-point cap printed on the page.
+        </p>
       </section>
 
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Points, Pool and Deals rummy</h2>
         <ul className="space-y-2 list-disc pl-6">
-          <li><strong className="text-white">Points Rummy:</strong> a single quick deal; the winner collects points from the other players. The fastest format.</li>
+          <li><strong className="text-white">Points Rummy:</strong> a single quick deal; the winner collects points from the other players. The fastest format. Read the <Link href="/blog/points-rummy" className="text-amber-400 underline">points rummy rules</Link>.</li>
           <li><strong className="text-white">Pool Rummy:</strong> players stay in across many deals until they reach a points limit, often 101 or 201. The last player left wins. See the full <Link href="/blog/pool-rummy" className="text-amber-400 underline">pool rummy rules</Link>.</li>
           <li><strong className="text-white">Deals Rummy:</strong> a fixed number of deals is played, and the player with the most chips at the end wins.</li>
         </ul>

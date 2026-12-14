@@ -187,6 +187,11 @@ export default function PoolRummy() {
           <li><strong className="text-white">Early, not late:</strong> the first drop costs half of the middle drop, so decide quickly after you see your cards.</li>
           <li><strong className="text-white">With your total in mind:</strong> at 85 in 101 pool, a first drop of 20 would take you to 105, so playing the hand out may be the only way to stay in.</li>
         </ul>
+        <p>
+          Keeping score at home? Print our free{" "}
+          <a href="/print/rummy-score-sheet.html" className="text-amber-400 underline">rummy score sheet</a>: 6 players, 15 deals
+          and a totals row, with card values, drop points and the 80-point cap printed on the page.
+        </p>
       </section>
 
       <section className="space-y-4">
@@ -243,6 +248,7 @@ export default function PoolRummy() {
             </tbody>
           </table>
         </div>
+        <p>New to the one-deal game? See <Link href="/blog/points-rummy" className="text-amber-400 underline">how points rummy is scored</Link>.</p>
         <p>
           Some apps add pool extras, such as rejoining after elimination or splitting the prize when only a few players
           remain. These vary by app, so check the table&apos;s rules screen before you sit down. Curious how rummy compares

@@ -139,7 +139,7 @@ export default function TeenPattiSideShow() {
         <p>
           To judge which hand is stronger, use the{" "}
           <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Teen Patti hand rankings</Link>.
-          Trail is the highest, followed by Pure Sequence, Sequence, Colour, Pair and High Card.
+          Trail is the highest, followed by Pure Sequence, Sequence, Colour, Pair and High Card. The <Link href="/tools/hand-rankings-chart" className="text-amber-400 underline">Teen Patti hand chart</Link> shows each one with cards.
         </p>
       </section>
 

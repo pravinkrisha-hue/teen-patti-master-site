@@ -77,6 +77,7 @@
 - [Rummy Joker Rules: Wild vs Printed Joker Explained](https://www.techtonis.com/blog/rummy-joker-rules): Wild and printed joker rules with valid and invalid groups
 - [Rummy Joker Rules: Wild vs Printed Joker Explained (Hindi)](https://www.techtonis.com/blog/rummy-joker-rules-hindi): Wild and printed joker rules with valid and invalid groups, in Hindi
 - [Rummy Points Calculation: Card Values and 80 Cap](https://www.techtonis.com/blog/rummy-points-calculation): Card values, the 80 cap and worked point totals
+- [Printable Rummy Score Sheet (A4)](https://www.techtonis.com/print/rummy-score-sheet.html): Free score sheet for 13 card rummy, 6 players and 15 deals, with card values, first drop 20, middle drop 40, wrong show 80 and the 80-point cap printed on it
 - [Rummy Points Calculation: Card Values and 80 Cap (Hindi)](https://www.techtonis.com/blog/rummy-points-calculation-hindi): Card values, the 80 cap and worked point totals, in Hindi
 - [Rummy Terms Glossary: Sequence, Set, Drop and More](https://www.techtonis.com/blog/rummy-terms): Glossary of rummy terms
 - [Rummy Terms Glossary: Sequence, Set, Drop and More (Hindi)](https://www.techtonis.com/blog/rummy-terms-hindi): Glossary of rummy terms, in Hindi

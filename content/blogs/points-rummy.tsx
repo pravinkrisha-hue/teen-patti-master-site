@@ -176,6 +176,11 @@ export default function PointsRummy() {
           drop costs 40 points, compared with up to 80 points for a full hand. Drop early if your cards are not coming
           together, and play on if you can see a clear route to a valid declaration.
         </p>
+        <p>
+          Keeping score at home? Print our free{" "}
+          <a href="/print/rummy-score-sheet.html" className="text-amber-400 underline">rummy score sheet</a>: 6 players, 15 deals
+          and a totals row, with card values, drop points and the 80-point cap printed on the page.
+        </p>
       </section>
 
       <section className="space-y-4">

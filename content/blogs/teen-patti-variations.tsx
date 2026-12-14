@@ -209,7 +209,7 @@ export default function TeenPattiVariations() {
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">How to practise a new variation</h2>
         <ol className="space-y-2 list-decimal pl-6">
-          <li>Read the table&apos;s rules screen, especially the hand ranking.</li>
+          <li>Read the table&apos;s rules screen, especially the <Link href="/tools/hand-rankings-chart" className="text-amber-400 underline">hand ranking order</Link>.</li>
           <li>Play on practice or free-chip tables first — our{" "}
             <Link href="/blog/teen-patti-master-offline" className="text-amber-400 underline">offline practice guide</Link> explains how.</li>
           <li>Play 20–30 hands just watching which hands win at Show.</li>

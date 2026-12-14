@@ -208,7 +208,7 @@ export default function Ak47TeenPatti() {
         </div>
         <p className="text-sm text-slate-400">
           Exact counts over all 22,100 hands, with jokers used in the best way. Compare every variation on the{" "}
-          <Link href="/tools/teen-patti-variation-odds" className="text-amber-400 underline">Teen Patti variation odds</Link> page.
+          <Link href="/tools/teen-patti-variation-odds" className="text-amber-400 underline">Teen Patti variation odds</Link> page. For the game without jokers, see <Link href="/blog/teen-patti-probability" className="text-amber-400 underline">classic Teen Patti probability</Link>.
         </p>
         <p>
           For the exact order of every sequence and the classic tie-break rules, see our{" "}

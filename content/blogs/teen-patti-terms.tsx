@@ -120,7 +120,7 @@ export default function TeenPattiTerms() {
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Hand ranking terms, from highest to lowest</h2>
         <p>
-          A stronger hand always beats a weaker one. The order is trail, pure sequence, sequence, colour, pair and high card.
+          A stronger hand always beats a weaker one. The order is trail, pure sequence, sequence, colour, pair and high card. See them as cards on the <Link href="/tools/hand-rankings-chart" className="text-amber-400 underline">hand rankings chart</Link>.
         </p>
         <div className="overflow-x-auto rounded-2xl border border-slate-800">
           <table className="w-full text-sm min-w-[520px]">

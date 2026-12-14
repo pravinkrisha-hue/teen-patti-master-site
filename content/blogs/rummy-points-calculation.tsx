@@ -289,6 +289,11 @@ export default function RummyPointsCalculation() {
           totals match. For strategy on when to drop and when to play on, read{" "}
           <Link href="/blog/how-to-win-rummy" className="text-amber-400 underline">how to win at rummy</Link>.
         </p>
+        <p>
+          Keeping score at home? Print our free{" "}
+          <a href="/print/rummy-score-sheet.html" className="text-amber-400 underline">rummy score sheet</a>: 6 players, 15 deals
+          and a totals row, with card values, drop points and the 80-point cap printed on the page.
+        </p>
       </section>
 
       <section className="space-y-4">

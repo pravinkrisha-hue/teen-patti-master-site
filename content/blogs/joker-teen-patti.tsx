@@ -238,7 +238,7 @@ export default function JokerTeenPatti() {
           We counted every possible hand, with each joker used in the best way. Open joker: one card is turned face up and the
           other three cards of its rank are wild, averaged over every face-up card (1,082,900 hands). About 1 hand in 6 (16.95%)
           holds at least one open joker. Compare all variations on the{" "}
-          <Link href="/tools/teen-patti-variation-odds" className="text-amber-400 underline">Teen Patti variation odds</Link> page.
+          <Link href="/tools/teen-patti-variation-odds" className="text-amber-400 underline">Teen Patti variation odds</Link> page. You can also check <Link href="/blog/teen-patti-probability" className="text-amber-400 underline">how often each hand comes without jokers</Link>.
         </p>
         <p>
           Apps differ on some details. A few pick a joker suit instead of a rank, tie-break rules vary, and some decide
