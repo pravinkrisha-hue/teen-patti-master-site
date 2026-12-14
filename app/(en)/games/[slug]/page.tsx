@@ -12,8 +12,6 @@ import AuthorBox from "@/app/components/AuthorBox";
 import DownloadBar from "@/app/components/DownloadBar";
 import { hindiTwinOf } from "@/content/games/hindiGames";
 
-// Affiliate Download Link
-const MAIN_DOWNLOAD_URL = "https://www.earntp.com/m/ya5rcx?scene=&f=w&p=wa&l=en&tp=m173";
 
 // 1. SEO-Optimized, Humanized & Keyword-Targeted Metadata for all 9 Pages (Zero Design Alteration)
 export async function generateMetadata({
@@ -113,7 +111,6 @@ const gamesData: Record<string, {
   icon: string;
   description: string;
   features: string[];
-  downloadUrl: string;
 }> = {
   "teen-patti-master": {
     name: "Teen Patti Master",
@@ -122,8 +119,7 @@ const gamesData: Record<string, {
     size: "",
     icon: "/teen-patti-master.webp",
     description: "India's favourite 3 Patti card game, with classic Blind and Chaal tables plus rummy in one lobby.",
-    features: ["Classic Blind & Chaal Tables", "Muflis & AK47 Variations", "Rummy & Quick Games", "UPI Add Cash & Withdraw"],
-    downloadUrl: MAIN_DOWNLOAD_URL
+    features: ["Classic Blind & Chaal Tables", "Muflis & AK47 Variations", "Rummy & Quick Games", "UPI Add Cash & Withdraw"]
   },
   "teen-patti-gold": {
     name: "Teen Patti Gold",
@@ -132,8 +128,7 @@ const gamesData: Record<string, {
     size: "38 MB",
     icon: "/teen-patti-gold.webp",
     description: "Play live on private tables with friends featuring a classic premium gold theme.",
-    features: ["Private Tables", "Classic Gold Theme", "Smooth Performance", "Free Daily Chips"],
-    downloadUrl: MAIN_DOWNLOAD_URL
+    features: ["Private Tables", "Classic Gold Theme", "Smooth Performance", "Free Daily Chips"]
   },
   "rummy-circle": {
     name: "Rummy Circle",
@@ -142,8 +137,7 @@ const gamesData: Record<string, {
     size: "52 MB",
     icon: "/rummy-cirkal.webp",
     description: "Play 13-card rummy against real players, with daily tournaments and practice tables.",
-    features: ["13-Card Formats", "Daily Tournaments", "Fair Play Rules", "Quick Matching"],
-    downloadUrl: MAIN_DOWNLOAD_URL
+    features: ["13-Card Formats", "Daily Tournaments", "Fair Play Rules", "Quick Matching"]
   },
   "junglee-rummy": {
     name: "Junglee Rummy",
@@ -152,8 +146,7 @@ const gamesData: Record<string, {
     size: "41 MB",
     icon: "/junglee-rummy.webp",
     description: "Popular 13-card rummy app with Points, Pool and Deals formats in a clean, simple layout.",
-    features: ["Points, Pool & Deals", "Practice Tables", "13-Card Rummy"],
-    downloadUrl: MAIN_DOWNLOAD_URL
+    features: ["Points, Pool & Deals", "Practice Tables", "13-Card Rummy"]
   },
   "poker-stars-india": {
     name: "Poker Stars India",
@@ -162,8 +155,7 @@ const gamesData: Record<string, {
     size: "60 MB",
     icon: "/poker-stars.webp",
     description: "World-class poker experience featuring Texas Hold’em and tournaments for every skill level.",
-    features: ["Texas Hold'em", "Pot Limit Omaha", "Tournaments", "Play Money Tables"],
-    downloadUrl: MAIN_DOWNLOAD_URL
+    features: ["Texas Hold'em", "Pot Limit Omaha", "Tournaments", "Play Money Tables"]
   },
   "winzo-games": {
     name: "WinZO Games",
@@ -172,8 +164,7 @@ const gamesData: Record<string, {
     size: "95 MB",
     icon: "/winzo-game.webp",
     description: "Over 100+ popular casual games like Ludo, Carrom, Cricket, and card games in one app.",
-    features: ["100+ Games in 1 App", "Ludo & Carrom", "Micro Contests"],
-    downloadUrl: MAIN_DOWNLOAD_URL
+    features: ["100+ Games in 1 App", "Ludo & Carrom", "Micro Contests"]
   },
   "teen-patti-star": {
     name: "Teen Patti Star",
@@ -182,8 +173,7 @@ const gamesData: Record<string, {
     size: "42 MB",
     icon: "/teen-patti-star.webp", // file name without spaces
     description: "Enjoy VIP tables, free daily chips and real-time card action at any hour.",
-    features: ["VIP Lounge", "Hourly Chips", "Non-stop Action"],
-    downloadUrl: MAIN_DOWNLOAD_URL
+    features: ["VIP Lounge", "Hourly Chips", "Non-stop Action"]
   },
   "yono-games": {
     name: "Yono Games",
@@ -192,8 +182,7 @@ const gamesData: Record<string, {
     size: "58 MB",
     icon: "/yono-game.webp",
     description: "Casino-style slots, roulette and card games together in one colourful app.",
-    features: ["Jackpot Slots", "Roulette Tables", "Teen Patti Tables"],
-    downloadUrl: MAIN_DOWNLOAD_URL
+    features: ["Jackpot Slots", "Roulette Tables", "Teen Patti Tables"]
   }
 };
 
@@ -230,7 +219,11 @@ export default async function GameDetailPage({
   const isYono = slug === "yono-games";
   const isOldVersion = false;
   // Only these pages are about the app our download link actually installs
-  const sellsOwnApp = isMaster || isOldVersion;
+  const rulesLink = isRummy || isJunglee
+    ? { href: "/blog/how-to-play-rummy", label: "Learn How to Play Rummy 🃏" }
+    : isPoker
+    ? { href: "/blog/teen-patti-vs-poker", label: "Teen Patti vs Poker: Rules Compared 🃏" }
+    : { href: "/blog/teen-patti-master-kaise-khele", label: "Learn the Rules and Hand Rankings 🃏" };
 
   let pageBg = "bg-slate-950 text-white";
   let linkColor = "text-amber-400 hover:underline";
@@ -439,10 +432,9 @@ export default async function GameDetailPage({
             </ul>
           </div>
 
-          <a
-            href={game.downloadUrl}
-            target="_blank"
-            rel="nofollow sponsored noopener noreferrer"
+          <Link
+            href={rulesLink.href}
+            prefetch={false}
             className={`block text-center w-full py-4 font-black text-base sm:text-lg rounded-2xl transition transform hover:scale-[1.01] ${
               isGold 
                 ? "bg-gradient-to-r from-yellow-500 via-amber-400 to-yellow-600 hover:from-yellow-400 hover:to-amber-500 text-slate-950 shadow-[0_0_25px_rgba(234,179,8,0.5)] border border-yellow-200" 
@@ -463,14 +455,8 @@ export default async function GameDetailPage({
                 : "bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-950 shadow-lg"
             }`}
           >
-            {sellsOwnApp ? `Download ${game.name} Now 🚀` : "Try Teen Patti Master 🚀"}
-          </a>
-          {!sellsOwnApp && (
-            <p className="text-xs text-center text-slate-400 mt-3">
-              This button installs <strong>Teen Patti Master</strong>, a different 3-card game. We don&apos;t distribute {game.name};
-              download it only from its developer&apos;s own website or app store.
-            </p>
-          )}
+            {rulesLink.label}
+          </Link>
         </div>
 
         {/* 1. TEEN PATTI MASTER ARTICLE */}

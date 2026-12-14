@@ -9,10 +9,10 @@ import { SHARE_IMAGE } from "@/app/shareImage";
 export const metadata: Metadata = {
   title: "Disclaimer | Techtonis",
   description:
-    "Techtonis (techtonis.com) is an independent guide. How we earn through affiliate links, how to play smart, and how we keep our guides current.",
+    "Techtonis (techtonis.com) is an independent guide. What we cover, how to play smart, and how we keep our guides current.",
   alternates: { canonical: "/disclaimer" },
-  openGraph: { type: "website", url: "/disclaimer", siteName: "Techtonis", locale: "en_IN", title: "Disclaimer | Techtonis", description: "Techtonis (techtonis.com) is an independent guide. How we earn through affiliate links, how to play smart, and how we keep our guides current.", images: [SHARE_IMAGE] },
-  twitter: { card: "summary_large_image", title: "Disclaimer | Techtonis", description: "Techtonis (techtonis.com) is an independent guide. How we earn through affiliate links, how to play smart, and how we keep our guides current.", images: [SHARE_IMAGE] },
+  openGraph: { type: "website", url: "/disclaimer", siteName: "Techtonis", locale: "en_IN", title: "Disclaimer | Techtonis", description: "Techtonis (techtonis.com) is an independent guide. What we cover, how to play smart, and how we keep our guides current.", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: "Disclaimer | Techtonis", description: "Techtonis (techtonis.com) is an independent guide. What we cover, how to play smart, and how we keep our guides current.", images: [SHARE_IMAGE] },
 };
 
 export default function DisclaimerPage() {
@@ -22,7 +22,7 @@ export default function DisclaimerPage() {
       intro="This page explains what Techtonis (techtonis.com) is, what it is not, and what you should know before using the information on this site."
       updated={updatedDay(PAGE_DATES["/disclaimer"] ?? "2026-11-18")}
     >
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"WebPage","name":"Disclaimer | Techtonis","url":"https://www.techtonis.com/disclaimer","description":"Techtonis (techtonis.com) is an independent guide. How we earn through affiliate links, how to play smart, and how we keep our guides current.","inLanguage":"en-IN","isPartOf":{"@type":"WebSite","@id":"https://www.techtonis.com/#website","name":"Techtonis","url":"https://www.techtonis.com"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"WebPage","name":"Disclaimer | Techtonis","url":"https://www.techtonis.com/disclaimer","description":"Techtonis (techtonis.com) is an independent guide. What we cover, how to play smart, and how we keep our guides current.","inLanguage":"en-IN","isPartOf":{"@type":"WebSite","@id":"https://www.techtonis.com/#website","name":"Techtonis","url":"https://www.techtonis.com"}}) }} />
       <section>
         <h2>We are an independent guide</h2>
         <p>
@@ -41,13 +41,12 @@ export default function DisclaimerPage() {
       </section>
 
       <section>
-        <h2>Affiliate links</h2>
+        <h2>No affiliate links</h2>
         <p>
-          Some download buttons and links on this site are affiliate links. If you install or sign up for an app
-          through one of them, we may earn a commission. This costs you nothing extra.
+          Techtonis does not use affiliate links and is not paid by any game app or publisher. Our guides
+          explain rules, odds and how apps work.
         </p>
         <p className="mt-3">
-          Affiliate links are marked as sponsored. Earning a commission does not change what we write about an app.
           We always recommend reading each app&apos;s own terms before you sign up.
         </p>
       </section>

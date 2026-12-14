@@ -7,7 +7,6 @@ import AuthorBox from "@/app/components/AuthorBox";
 import { AUTHOR, REVIEWER, LAST_REVIEWED, SITE_NAME, SITE_URL, personSchema, publisherRef } from "@/app/siteTeam";
 import { SHARE_IMAGE } from "@/app/shareImage";
 
-const DOWNLOAD_URL = "https://www.earntp.com/m/ya5rcx?scene=&f=w&p=wa&l=en&tp=m173";
 const TITLE = "टीन पट्टी मास्टर (Teen Patti Master): डाउनलोड, बोनस, नियम";
 const DESCRIPTION =
   "टीन पट्टी मास्टर की आसान हिंदी गाइड: ऐप क्या है, APK सुरक्षित तरीके से कैसे डाउनलोड करें, बोनस की सच्चाई, UPI विड्रॉल, खेल के नियम और कानूनी स्थिति।";
@@ -159,15 +158,13 @@ export default function HindiPillarPage() {
             <Link href="/blog/teen-patti-master-update-kaise-kare" className="text-amber-400 underline">Teen Patti Master update kaise kare</Link>।
           </p>
           <div className="text-center pt-2">
-            <a
-              href={DOWNLOAD_URL}
-              target="_blank"
-              rel="nofollow sponsored noopener noreferrer"
+            <Link
+              href="/tools/hand-rankings-chart-hindi"
+              prefetch={false}
               className="inline-block bg-gradient-to-r from-amber-500 to-yellow-400 text-slate-950 font-extrabold px-8 py-3.5 rounded-xl shadow-lg transition hover:scale-105"
             >
-              टीन पट्टी मास्टर डाउनलोड करें
-            </a>
-            <p className="text-xs text-slate-400 mt-2">यह एक affiliate लिंक है। इससे इंस्टॉल करने पर हमें कमीशन मिल सकता है।</p>
+              हाथों की रैंकिंग देखें
+            </Link>
           </div>
         </section>
 

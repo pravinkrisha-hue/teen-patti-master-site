@@ -7,10 +7,10 @@ import { SHARE_IMAGE } from "@/app/shareImage";
 export const metadata: Metadata = {
   title: "Privacy Policy | Techtonis",
   description:
-    "How Techtonis (techtonis.com) handles visitor data, cookies, affiliate links and third-party services.",
+    "How Techtonis (techtonis.com) handles visitor data, cookies, external links and third-party services.",
   alternates: { canonical: "/privacy-policy" },
-  openGraph: { type: "website", url: "/privacy-policy", siteName: "Techtonis", locale: "en_IN", title: "Privacy Policy | Techtonis", description: "How Techtonis (techtonis.com) handles visitor data, cookies, affiliate links and third-party services.", images: [SHARE_IMAGE] },
-  twitter: { card: "summary_large_image", title: "Privacy Policy | Techtonis", description: "How Techtonis (techtonis.com) handles visitor data, cookies, affiliate links and third-party services.", images: [SHARE_IMAGE] },
+  openGraph: { type: "website", url: "/privacy-policy", siteName: "Techtonis", locale: "en_IN", title: "Privacy Policy | Techtonis", description: "How Techtonis (techtonis.com) handles visitor data, cookies, external links and third-party services.", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: "Privacy Policy | Techtonis", description: "How Techtonis (techtonis.com) handles visitor data, cookies, external links and third-party services.", images: [SHARE_IMAGE] },
 };
 
 export default function PrivacyPolicyPage() {
@@ -20,7 +20,7 @@ export default function PrivacyPolicyPage() {
       intro="This policy explains what information is collected when you visit techtonis.com (Techtonis) and how it is used."
       updated="1 December 2026"
     >
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy Policy | Techtonis", "url": "https://www.techtonis.com/privacy-policy", "description": "How Techtonis (techtonis.com) handles visitor data, cookies, affiliate links and third-party services.", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "@id": "https://www.techtonis.com/#website", "name": "Techtonis", "url": "https://www.techtonis.com"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy Policy | Techtonis", "url": "https://www.techtonis.com/privacy-policy", "description": "How Techtonis (techtonis.com) handles visitor data, cookies, external links and third-party services.", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "@id": "https://www.techtonis.com/#website", "name": "Techtonis", "url": "https://www.techtonis.com"}}) }} />
       <section>
         <h2>Information we collect</h2>
         <ul>
@@ -52,9 +52,9 @@ export default function PrivacyPolicyPage() {
       </section>
 
       <section>
-        <h2>Affiliate and external links</h2>
+        <h2>External links</h2>
         <p>
-          Some download buttons are affiliate links to third-party apps and websites. When you click them you leave our
+          Some pages link to third-party apps and websites. When you click those links you leave our
           site, and any data you give those apps (phone number, KYC, payments) is handled by them under their own
           privacy policies, not ours. Please read their policies before signing up.
         </p>

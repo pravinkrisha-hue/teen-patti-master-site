@@ -13,7 +13,6 @@ const POSTS_SHOWN_BY_DEFAULT = 7;
 export default function Home() {
 
   // Verified Direct Download Link
-  const DOWNLOAD_URL = "https://www.earntp.com/m/ya5rcx?scene=&f=w&p=wa&l=en&tp=m173";
 
   // Trending apps grid (9 cards). Each card opens its /games page, except Old Version, whose page was merged
   // into the Old vs New guide (see its href).
@@ -630,7 +629,7 @@ export default function Home() {
           Teen Patti Master APK Download: New Version 2026, Rules &amp; Bonus
         </h1>
         <p className="text-gray-100 text-base md:text-lg max-w-2xl mx-auto mb-8">
-          Your complete Teen Patti Master guide: download and install the latest APK, learn the rules and hand rankings in English or Hindi, and claim the ₹51 welcome bonus.
+          Your complete Teen Patti Master guide: download and install the latest APK, learn the rules and hand rankings in English or Hindi, and get clear answers on bonus, login and withdrawal questions.
         </p>
         <p className="-mt-5 mb-6 text-sm">
           <Link href="/hi" prefetch={false} hrefLang="hi-IN" className="text-amber-300 hover:underline">टीन पट्टी मास्टर — हिंदी में पढ़ें →</Link>
@@ -642,17 +641,16 @@ export default function Home() {
 
           {/* Main Hero Download Button */}
           <div className="flex justify-center mt-6">
-            <a 
-              href={DOWNLOAD_URL}
-              target="_blank"
-              rel="nofollow sponsored noopener noreferrer"
+            <Link
+              href="/tools/hand-rankings-chart"
+              prefetch={false}
               className="px-8 py-3 text-lg font-bold text-white bg-gradient-to-r from-yellow-500 to-orange-600 rounded-full shadow-[0_0_20px_rgba(234,179,8,0.6)] hover:scale-105 transition-all duration-300 border-2 border-yellow-300 inline-block"
             >
-              Download App Now 🚀
-            </a>
+              See the Hand Rankings 🃏
+            </Link>
           </div>
           <p className="mt-3 text-xs text-gray-400">
-            18+ only · Affiliate link · Online money games are restricted in India under the 2025 Online Gaming Act —{" "}
+            18+ only · Independent guide, not linked to any app ·{" "}
             <Link href="/blog/is-teen-patti-master-legal" className="text-amber-300 underline">is it legal?</Link>
           </p>
         </div>
@@ -911,7 +909,7 @@ export default function Home() {
             How to Safely Download &amp; Install Teen Patti Master APK
           </h3>
           <p className="text-sm sm:text-base text-gray-300">
-            Install the app in four quick steps and claim your ₹51 welcome bonus:
+            How installing the app and the ₹51 welcome bonus work, in four steps:
           </p>
           <div className="space-y-4">
             <div className="bg-slate-900 border border-slate-800 p-5 rounded-2xl flex items-start gap-4">

@@ -96,9 +96,8 @@ export default function AboutPage() {
       <section>
         <h2>How we make money</h2>
         <p>
-          Some download buttons on this site are affiliate links. If you install an app through them we may earn a
-          commission, at no extra cost to you. These links are marked as sponsored, and they never change what we
-          write about an app.
+          Techtonis is an independent guide. We do not use affiliate links and we are not paid by any game app, so
+          nothing on this site is a paid recommendation.
         </p>
       </section>
 

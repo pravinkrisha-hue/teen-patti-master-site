@@ -93,10 +93,9 @@ export default function TermsPage() {
       </section>
 
       <section>
-        <h2>6. Affiliate links and other websites</h2>
+        <h2>6. Other websites</h2>
         <p>
-          Some links on the Site are affiliate links, and we may earn a commission if you use them. See our{" "}
-          <Link href="/disclaimer">Disclaimer</Link> for details.
+          The Site does not use affiliate links. See our{" "}<Link href="/disclaimer">Disclaimer</Link> for details.
         </p>
         <p className="mt-3">
           The Site links to apps and websites that we do not control. When you leave the Site, their own terms and
