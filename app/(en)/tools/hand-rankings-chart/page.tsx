@@ -36,6 +36,7 @@ const TABLE_TRAIL_ODDS = [
 const faqs = [
   { q: "What is the highest hand in Teen Patti?", a: "A Trail of three Aces (A-A-A)." },
   { q: "What is the lowest hand in Teen Patti?", a: "5-3-2 of mixed suits: a High Card hand with no pair, sequence or colour." },
+  { q: "Is 2-3-5 bigger than A-A-A in Teen Patti?", a: "No. In normal Teen Patti, A-A-A (a Trail of Aces) is the best hand and 2-3-5 of mixed suits is the lowest. 2-3-5 only wins in Muflis, where the ranking is reversed and the lowest hand wins." },
   { q: "Does a sequence beat a colour in Teen Patti?", a: "Yes. A sequence ranks above a colour, because there are 720 possible sequences and 1,096 colours." },
   { q: "How does colour ranking work in Teen Patti?", a: "When two players both hold a colour (three cards of one suit), compare the highest card first, then the second, then the third. So K-9-4 of hearts beats K-8-6 of spades. The best colour is A-K-J of one suit and the lowest is 5-3-2." },
   { q: "Is A-K-Q or A-2-3 the highest sequence in Teen Patti?", a: "A-K-Q is the highest sequence, and A-2-3 is second, above K-Q-J. The same order applies to pure sequences. A few home tables play A-2-3 as the top run, so agree on it before the first deal." },

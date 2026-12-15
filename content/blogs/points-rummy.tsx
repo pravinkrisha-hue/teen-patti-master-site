@@ -37,6 +37,10 @@ const faqs = [
     q: "Is points rummy the same as pool rummy?",
     a: "No. Points rummy is settled after one deal. Pool rummy runs many deals, keeps a running total for each player, and the last player under the limit (usually 101 or 201 points) wins the pool.",
   },
+  {
+    q: "Is an Ace 5, 10 or 15 points in rummy?",
+    a: "In 13 card Indian rummy, including points rummy, an Ace left outside a group counts 10 points, the same as a King, Queen or Jack. The 5 and 15 point Ace values belong to other card games, such as Rummy 500, that use different scoring.",
+  },
 ];
 
 const scoring: [string, string][] = [

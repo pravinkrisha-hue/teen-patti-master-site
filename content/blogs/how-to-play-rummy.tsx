@@ -38,6 +38,14 @@ const faqs = [
     q: "What happens if I declare wrongly?",
     a: "A wrong show, such as declaring without a pure sequence, counts as a full 80-point loss for that deal, so check every group before you declare.",
   },
+  {
+    q: "Which are the 13 cards in 13 card rummy?",
+    a: "There is no fixed set. Each player is dealt any 13 cards at random from the shuffled decks, and the aim is to arrange those 13 cards into valid sequences and sets.",
+  },
+  {
+    q: "How many decks are used in 13 card rummy?",
+    a: "Online tables for 2 to 6 players usually use two standard decks with printed jokers. At home, two players can play with one deck and one printed joker.",
+  },
 ];
 
 const glance: [string, string][] = [

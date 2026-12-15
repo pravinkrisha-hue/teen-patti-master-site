@@ -48,6 +48,14 @@ const faqs = [
     a: "No. A sequence cannot wrap around the Ace, so K-A-2 is just a high card hand with an Ace.",
   },
   {
+    q: "Is 2-3-5 a sequence in Teen Patti?",
+    a: "No. 2, 3 and 5 are not three cards in a row, so 2-3-5 is a high card hand. In mixed suits it is the lowest hand in normal Teen Patti, and the best hand in Muflis, where the lowest hand wins.",
+  },
+  {
+    q: "Is there a printable Teen Patti sequence list?",
+    a: "Yes. Our free printable hand rankings chart shows all six hands and the full sequence order on one A4 page. Open it and use your browser's Print or Save as PDF option.",
+  },
+  {
     q: "Which is the lowest hand in Teen Patti?",
     a: "The lowest possible hand is 5-3-2 of mixed suits: a high card hand with no pair, sequence or colour. The lowest sequence is 4-3-2.",
   },
@@ -166,6 +174,13 @@ export default function TeenPattiSequenceListEnglish() {
         <p className="text-sm text-slate-400">
           A few home games treat A-2-3 as the lowest sequence instead of the second highest. Most apps, including Teen Patti
           Master, use the order above.
+        </p>
+        <p>
+          Want it on paper? Print the{" "}
+          <a href="/print/teen-patti-hand-rankings.html" className="text-amber-400 underline hover:text-amber-300">
+            Teen Patti sequence list and hand rankings chart
+          </a>{" "}
+          (one A4 page, or save it as a PDF).
         </p>
         <figure className="space-y-2">
           <Image

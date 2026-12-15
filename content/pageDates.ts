@@ -12,8 +12,8 @@ export const PAGE_DATES: Record<string, string> = {
   "/terms": "2026-11-19",
   "/games": "2026-12-03",
   "/tools": "2026-12-09",
-  "/tools/hand-rankings-chart": "2026-12-14",
-  "/tools/hand-rankings-chart-hindi": "2026-12-09",
+  "/tools/hand-rankings-chart": "2026-12-16",
+  "/tools/hand-rankings-chart-hindi": "2026-12-16",
   "/tools/teen-patti-variation-odds": "2026-12-09"
 };
 
@@ -70,8 +70,8 @@ export const BLOG_DATES: Record<string, string> = {
   "teen-patti-kaise-jeete": "2026-11-16",
   "teen-patti-master-vs-teen-patti-star": "2026-11-26",
   "teen-patti-master-vs-teen-patti-star-hindi": "2026-11-26",
-  "teen-patti-sequence-list": "2026-12-12",
-  "teen-patti-sequence-list-english": "2026-12-12",
+  "teen-patti-sequence-list": "2026-12-16",
+  "teen-patti-sequence-list-english": "2026-12-16",
   "teen-patti-master-login": "2026-11-18",
   "teen-patti-master-withdrawal": "2026-11-18",
   "teen-patti-master-iphone": "2026-12-03",
@@ -83,7 +83,7 @@ export const BLOG_DATES: Record<string, string> = {
   "teen-patti-master-withdrawal-pending": "2026-11-26",
   "teen-patti-master-add-cash-problem": "2026-11-26",
   "teen-patti-master-account-blocked": "2026-11-26",
-  "how-to-play-rummy": "2026-12-15",
+  "how-to-play-rummy": "2026-12-16",
   "teen-patti-terms": "2026-12-15",
   "teen-patti-terms-hindi": "2026-11-28",
   "teen-patti-side-show": "2026-12-15",
@@ -94,8 +94,8 @@ export const BLOG_DATES: Record<string, string> = {
   "teen-patti-bluffing-tips-hindi": "2026-11-28",
   "teen-patti-faceoff-potluck-revolving-joker": "2026-11-28",
   "teen-patti-faceoff-potluck-revolving-joker-hindi": "2026-11-28",
-  "points-rummy": "2026-12-15",
-  "points-rummy-hindi": "2026-11-28",
+  "points-rummy": "2026-12-16",
+  "points-rummy-hindi": "2026-12-16",
   "deals-rummy": "2026-11-28",
   "deals-rummy-hindi": "2026-11-28",
   "rummy-joker-rules": "2026-12-13",
@@ -110,7 +110,7 @@ export const BLOG_DATES: Record<string, string> = {
   "pool-rummy-hindi": "2026-11-26",
   "how-to-win-rummy": "2026-11-26",
   "how-to-win-rummy-hindi": "2026-11-26",
-  "rummy-kaise-khele": "2026-11-19"
+  "rummy-kaise-khele": "2026-12-16"
 };
 
 // First publish date of each guide (YYYY-MM-DD).

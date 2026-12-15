@@ -22,6 +22,10 @@ const faqs = [
     q: "क्या points rummy और pool rummy एक ही हैं?",
     a: "नहीं। Points rummy एक deal के बाद तय हो जाता है। Pool rummy में कई deals चलती हैं, हर खिलाड़ी का total जुड़ता है, और limit (अक्सर 101 या 201) से नीचे बचा आखिरी खिलाड़ी pool जीतता है।",
   },
+  {
+    q: "Rummy में इक्का 5, 10 या 15 points का होता है?",
+    a: "13 card Indian rummy में, points rummy समेत, बिना group वाला इक्का 10 points का होता है, ठीक बादशाह, बेगम और गुलाम की तरह। इक्के के 5 या 15 points Rummy 500 जैसे दूसरे card games के नियम हैं, जिनमें scoring अलग होती है।",
+  },
 ];
 
 const scoring: [string, string][] = [
