@@ -63,6 +63,18 @@ const faqs = [
     q: "What is the best Trail in Teen Patti?",
     a: "Three Aces (A-A-A) is the best Trail and the strongest hand in the game, followed by K-K-K, Q-Q-Q and so on down to 2-2-2.",
   },
+  {
+    q: "What is the winning sequence in 3 Patti?",
+    a: "From strongest to weakest: Trail, Pure Sequence, Sequence, Colour, Pair and High Card. The best single hand is A-A-A, and the biggest sequence is A-K-Q.",
+  },
+  {
+    q: "Is colour higher than pair in Teen Patti?",
+    a: "Yes. A colour (three cards of one suit) beats any pair. There are 1,096 possible colours and 3,744 pairs, so a colour is the rarer hand.",
+  },
+  {
+    q: "Which suit is highest in Teen Patti?",
+    a: "In standard Teen Patti, suits have no rank. A heart colour and a spade colour with the same cards are equal, so you compare card values instead. If two hands are exactly equal, tables differ, so agree on the rule before you start.",
+  },
 ];
 
 export default function TeenPattiSequenceListEnglish() {
@@ -107,7 +119,7 @@ export default function TeenPattiSequenceListEnglish() {
       </header>
 
       <section className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6 space-y-2">
-        <h2 className="text-xl font-bold text-amber-300">The short answer</h2>
+        <h2 className="text-xl font-bold text-amber-300">3 Patti winning sequence: the short answer</h2>
         <p>
           From highest to lowest: <strong className="text-white">Trail → Pure Sequence → Sequence → Colour → Pair → High Card</strong>.
           The highest sequence is <strong className="text-white">A-K-Q</strong>, the second is <strong className="text-white">A-2-3</strong>{" "}

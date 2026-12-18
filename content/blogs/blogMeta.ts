@@ -1,7 +1,7 @@
 // SEO titles, descriptions and topic clusters for every blog article
 
 export const BLOG_TITLES: Record<string, string> = {
-  "teen-patti-sequence-list-english": "Teen Patti Master Sequence List: All Hands in Order",
+  "teen-patti-sequence-list-english": "Teen Patti Sequence List: 3 Patti Hands, Highest to Lowest",
   "teen-patti-ghar-par-kaise-khele": "Ghar Par Teen Patti Kaise Khele (Diwali)",
   "teen-patti-probability": "Teen Patti Probability: Odds of Every Hand",
   "teen-patti-history": "Teen Patti History: Origin & Diwali",
@@ -97,7 +97,7 @@ export const BLOG_TITLES: Record<string, string> = {
 };
 
 export const BLOG_DESCRIPTIONS: Record<string, string> = {
-  "teen-patti-sequence-list-english": "The full Teen Patti sequence list in English: all six hands ranked from Trail to High Card, every sequence from A-K-Q down to 4-3-2, and how ties are decided.",
+  "teen-patti-sequence-list-english": "Teen Patti (3 Patti) sequence list in English: the winning order from Trail to High Card, the biggest sequence A-K-Q, colour ranking, and how ties are decided.",
   "teen-patti-ghar-par-kaise-khele": "घर पर और दिवाली पर Teen Patti कैसे खेलें: बिना पैसे के पॉइंट या चिप्स से, कदम-दर-कदम नियम, घर के नियम, वैरिएशन और नए खिलाड़ियों के टिप्स।",
   "teen-patti-probability": "Teen Patti probability and odds: exact chances of a Trail, sequence, colour and pair out of 22,100 hands, how they're counted, and what they mean at the table.",
   "teen-patti-history": "History of Teen Patti: from Primero and Three Card Brag to India's favourite Diwali card game, its Hindi terms, and the app era up to the 2025 law.",

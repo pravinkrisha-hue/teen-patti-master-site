@@ -41,6 +41,8 @@ const faqs = [
   { q: "How does colour ranking work in Teen Patti?", a: "When two players both hold a colour (three cards of one suit), compare the highest card first, then the second, then the third. So K-9-4 of hearts beats K-8-6 of spades. The best colour is A-K-J of one suit and the lowest is 5-3-2." },
   { q: "Is A-K-Q or A-2-3 the highest sequence in Teen Patti?", a: "A-K-Q is the highest sequence, and A-2-3 is second, above K-Q-J. The same order applies to pure sequences. A few home tables play A-2-3 as the top run, so agree on it before the first deal." },
   { q: "How often does someone at the table get a Trail?", a: "You get a Trail once in about 425 hands. With 6 players, someone at the table holds one in about 1.40% of deals, or once in 71 deals." },
+  { q: "Which colour is highest in Teen Patti?", a: "The highest colour is A-K-J of one suit. A-K-Q of one suit counts as a pure sequence, which ranks higher. Suits have no rank, so A-K-J of hearts equals A-K-J of spades." },
+  { q: "Is colour higher than pair in Teen Patti?", a: "Yes. A colour (three cards of one suit) beats any pair. There are 1,096 possible colours and 3,744 pairs, so a colour is the rarer hand." },
 ];
 
 const faqSchema = {
