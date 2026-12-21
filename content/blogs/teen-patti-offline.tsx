@@ -77,7 +77,7 @@ const faqSchema = {
       name: "Can I play Teen Patti Master without an active internet connection?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, Teen Patti Master includes an offline practice mode with smart AI bots. You can train, test hand rankings, and learn betting patterns without any mobile data or Wi-Fi.",
+        text: "Yes, Teen Patti Master includes an offline practice mode with smart AI bots. You can train, test yourself on the Teen Patti sequence, and learn betting patterns without any mobile data or Wi-Fi.",
       },
     },
     {
@@ -361,7 +361,7 @@ export default function OfflineModeArticle() {
                 <span className="text-xl text-amber-400 font-mono ml-2 group-open:rotate-45 transition-transform duration-200">+</span>
               </summary>
               <div className="p-4 pt-0 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-amber-900/40 mt-1">
-                Yes, Teen Patti Master includes an offline practice mode with smart AI bots. You can train, test <Link href="/blog/teen-patti-sequence-list-english" className="underline font-semibold">hand rankings</Link>, and learn betting patterns without any mobile data or Wi-Fi.
+                Yes, Teen Patti Master includes an offline practice mode with smart AI bots. You can train, test yourself on the <Link href="/blog/teen-patti-sequence-list-english" className="underline font-semibold">Teen Patti sequence</Link>, and learn betting patterns without any mobile data or Wi-Fi.
               </div>
             </details>
 

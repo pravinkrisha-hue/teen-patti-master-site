@@ -793,7 +793,7 @@ export default function Home() {
             <Link href="/blog/teen-patti-master-welcome-bonus" className="text-amber-400 underline">₹51 welcome bonus</Link>, and check the{" "}
             <Link href="/blog/teen-patti-master-apk-download" className="text-amber-400 underline">APK download guide</Link>{" "}
             before you install. This page covers system requirements, install steps and the{" "}
-            <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">full hand rankings</Link>.
+            <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">full Teen Patti sequence</Link>.
           </p>
         </div>
 

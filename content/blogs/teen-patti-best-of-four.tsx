@@ -20,6 +20,10 @@ const faqs = [
     a: "No. The classic order applies: Trail, Pure Sequence, Sequence, Colour, Pair, High Card. Only the number of cards you are dealt changes.",
   },
   {
+    q: "What is a Trail in cards?",
+    a: "A Trail is three cards of the same rank, such as 7-7-7. It is the highest hand in Teen Patti, and A-A-A is the best Trail. In Best of Four, any three of your four cards can make it.",
+  },
+  {
     q: "Do blind, seen, side show and show work the same way?",
     a: "Yes. Betting, playing blind or seen, asking for a side show and calling a show all work the same as in classic Teen Patti.",
   },

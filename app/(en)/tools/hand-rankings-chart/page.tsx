@@ -9,7 +9,7 @@ import { PAGE_DATES } from "@/content/pageDates";
 import { updatedDay } from "@/content/blogs/pageInfo";
 
 const URL_PATH = "/tools/hand-rankings-chart";
-const TITLE = "Teen Patti Hand Rankings Chart (Free to Embed)";
+const TITLE = "Teen Patti Hands Ranking Chart: Highest to Lowest";
 const DESCRIPTION =
   "Teen Patti hand rankings chart: all six hands from Trail to High Card with card pictures and odds out of 22,100 hands. Free to share and embed on your site.";
 

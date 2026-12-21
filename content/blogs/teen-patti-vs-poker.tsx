@@ -73,7 +73,7 @@ export default function TeenPattiVsPoker() {
         <p className="text-base sm:text-lg text-slate-400">
           Teen Patti is often called &quot;Indian poker&quot;, and at a glance the two look alike: cards, chips, betting and
           bluffing. But sit down to play both and they feel completely different. Here are the differences that actually
-          matter — in the cards, the <Link href="/blog/teen-patti-sequence-list-english" className="underline font-semibold">hand rankings</Link>, the betting and the skills each game rewards.
+          matter — in the cards, the <Link href="/blog/teen-patti-sequence-list-english" className="underline font-semibold">Teen Patti sequence</Link> of hands, the betting and the skills each game rewards.
         </p>
         <div className="flex justify-center">
           <Image
