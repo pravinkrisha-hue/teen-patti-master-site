@@ -151,7 +151,7 @@ export default function TeenPattiProbability() {
           as our <Link href="/blog/teen-patti-vs-poker" className="text-amber-400 underline">Teen Patti vs poker</Link> guide explains.
           The one exception is at the very top: a pure sequence (48 ways) is actually slightly rarer than a Trail (52 ways), but
           tradition keeps the Trail as the best hand. The full order is in our{" "}
-          <Link href="/blog/teen-patti-sequence-list" className="text-amber-400 underline">sequence list</Link>.
+          <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Teen Patti sequence list</Link>.
         </p>
       </section>
 

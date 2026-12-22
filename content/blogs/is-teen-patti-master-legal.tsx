@@ -243,7 +243,7 @@ export default function IsTeenPattiMasterLegal() {
         <ul className="space-y-2 list-disc pl-6">
           <li><strong className="text-white">Play with family and friends</strong> offline, without money — the way Teen Patti has been played at Diwali for generations.</li>
           <li><strong className="text-white">Free-chip and offline modes</strong> in apps, where no real money is staked. See our <Link href="/blog/teen-patti-master-offline" className="text-amber-400 underline">offline practice guide</Link>.</li>
-          <li><strong className="text-white">Learn the game itself</strong> — rules, hand rankings and strategy: <Link href="/blog/teen-patti-master-kaise-khele" className="text-amber-400 underline">Teen Patti kaise khele</Link>, the <Link href="/blog/teen-patti-sequence-list" className="text-amber-400 underline">sequence list</Link> and <Link href="/blog/teen-patti-variations" className="text-amber-400 underline">variations</Link>.</li>
+          <li><strong className="text-white">Learn the game itself</strong> — rules, hand rankings and strategy: <Link href="/blog/teen-patti-master-kaise-khele" className="text-amber-400 underline">Teen Patti kaise khele</Link>, the <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Teen Patti sequence list</Link> and <Link href="/blog/teen-patti-variations" className="text-amber-400 underline">variations</Link>.</li>
         </ul>
       </section>
 

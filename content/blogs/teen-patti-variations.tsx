@@ -151,8 +151,8 @@ export default function TeenPattiVariations() {
         <p>
           Every variation is a change to the classic order: Trail, Pure Sequence, Sequence, Colour, Pair, High Card. If that order
           isn&apos;t automatic for you yet, learn it first with our{" "}
-          <Link href="/blog/teen-patti-master-game" className="text-amber-400 underline">how to play guide</Link> or the Hindi{" "}
-          <Link href="/blog/teen-patti-sequence-list" className="text-amber-400 underline">sequence list</Link>. Variations only make
+          <Link href="/blog/teen-patti-master-game" className="text-amber-400 underline">how to play guide</Link> or the{" "}
+          <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Teen Patti sequence list</Link>. Variations only make
           sense once you know what they&apos;re changing.
         </p>
       </section>

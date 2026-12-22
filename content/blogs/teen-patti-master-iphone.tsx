@@ -126,7 +126,7 @@ export default function TeenPattiMasterIphone() {
           Start with{" "}
           <Link href="/blog/teen-patti-master-game" className="text-amber-400 underline">how to play Teen Patti Master</Link>,
           then learn the{" "}
-          <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">hand rankings</Link>. If you
+          <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Teen Patti sequence</Link>. If you
           want to know what the latest build adds, read{" "}
           <Link href="/blog/teen-patti-master-old-vs-new" className="text-amber-400 underline">Teen Patti Master new version vs old version</Link>.
         </p>

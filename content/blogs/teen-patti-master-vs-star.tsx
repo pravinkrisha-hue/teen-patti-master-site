@@ -131,7 +131,7 @@ export default function TeenPattiMasterVsStar() {
           Classic Teen Patti plays identically in both: boot, Blind or Seen, Chaal, Pack, Side Show and Show, with Trail at the
           top and High Card at the bottom. If you already know the rules from one app, you know them in the other. Need a
           refresher? See our <Link href="/blog/teen-patti-master-game" className="text-amber-400 underline">how to play guide</Link>{" "}
-          or the full <Link href="/blog/teen-patti-sequence-list" className="text-amber-400 underline">sequence list in Hindi</Link>.
+          or the full <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Teen Patti sequence list</Link>.
         </p>
         <p>
           The difference is what surrounds those tables. Teen Patti Master builds a bigger lobby, with variants such as <Link href="/blog/teen-patti-variations" className="underline font-semibold">Muflis</Link>

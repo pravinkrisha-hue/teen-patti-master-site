@@ -11,7 +11,7 @@ import { updatedDay } from "@/content/blogs/pageInfo";
 const URL_PATH = "/tools/teen-patti-variation-odds";
 const TITLE = "Teen Patti Variation Odds: AK47, Joker, Best of Four (Data)";
 const DESCRIPTION =
-  "Exact odds of every Teen Patti hand in Classic, AK47, Lowest Joker, Highest Joker and Best of Four, counted over all possible hands. Free to cite, embed and download as CSV.";
+  "Exact odds of every Teen Patti hand in Classic, AK47, Lowest Joker, Highest Joker and Best of Four. Free to cite, embed and download as CSV.";
 const CSV_PATH = "/data/teen-patti-variation-odds.csv";
 
 export const metadata: Metadata = {

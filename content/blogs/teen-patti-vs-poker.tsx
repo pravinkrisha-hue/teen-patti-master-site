@@ -142,7 +142,7 @@ export default function TeenPattiVsPoker() {
         </p>
         <p>
           Teen Patti order, best first: Trail, Pure Sequence, Sequence, Colour, Pair, High Card. See every hand in our{" "}
-          <Link href="/blog/teen-patti-sequence-list" className="text-amber-400 underline">Teen Patti sequence list</Link>, or the
+          <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Teen Patti sequence list</Link>, or the
           maths in{" "}
           <Link href="/blog/teen-patti-probability" className="text-amber-400 underline">Teen Patti probability</Link>. For a quick glance at the table, open the <Link href="/tools/hand-rankings-chart" className="text-amber-400 underline">one-page hand chart</Link>.
         </p>

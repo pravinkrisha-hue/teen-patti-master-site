@@ -212,7 +212,7 @@ export default function TeenPattiMasterPage() {
           <p className="text-sm mt-2">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-old-vs-new-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Old vs new version हिंदी में पढ़ें</Link></p>
 
           <p className="text-slate-300 text-xs sm:text-sm text-center sm:text-left">
-            Everything about the Teen Patti Master APK new version: what changed from the old version, which one suits your phone, and how to update while keeping your balance. Want the step-by-step update in Hindi? Read <Link href="/blog/teen-patti-master-update-kaise-kare" className="underline font-semibold" hrefLang="hi-IN">Teen Patti Master update kaise kare</Link>. New to the game? Start with the <Link href="/blog/teen-patti-sequence-list-english" className="underline font-semibold">hand rankings</Link>.
+            Everything about the Teen Patti Master APK new version: what changed from the old version, which one suits your phone, and how to update while keeping your balance. Want the step-by-step update in Hindi? Read <Link href="/blog/teen-patti-master-update-kaise-kare" className="underline font-semibold" hrefLang="hi-IN">Teen Patti Master update kaise kare</Link>. New to the game? Start with the <Link href="/blog/teen-patti-sequence-list-english" className="underline font-semibold">Teen Patti sequence list</Link>.
           </p>
 
           {/* Download CTA Card Box */}
