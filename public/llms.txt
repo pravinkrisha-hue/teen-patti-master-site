@@ -91,6 +91,18 @@
 - [Loss Recovery and Bankroll](https://www.techtonis.com/blog/teen-patti-master-loss-recover): Limits, breaks and tilt control
 - [Teen Patti Master में बजट और limits (Hindi)](https://www.techtonis.com/blog/teen-patti-master-loss-recover-hindi): Budget limits, breaks and tilt control, in Hindi
 
+## Other card games and Ludo
+- [Indian Card Games List: 18 Tash Games and Rules](https://www.techtonis.com/blog/card-games-list): 18 Indian card games with player counts and goals, and links to full rules
+- [Tash Game Name List: ताश के 18 खेल और नियम (Hindi)](https://www.techtonis.com/blog/tash-game-list-hindi): 18 Indian card games with player counts and goals, and links to full rules, in Hindi
+- [Call Break Rules: How to Play, Call and Score](https://www.techtonis.com/blog/call-break-rules): Calls, spades as trump, legal plays, scoring with 0.1 per extra trick and a worked example
+- [Call Break Kaise Khele? नियम और Points (Hindi)](https://www.techtonis.com/blog/call-break-kaise-khele): Calls, spades as trump, legal plays, scoring with 0.1 per extra trick and a worked example, in Hindi
+- [Andar Bahar Rules: How to Play, with Exact Odds](https://www.techtonis.com/blog/andar-bahar-rules): Rules, which side is dealt first, and exact odds: 51.50% for the first side, 48.50% for the second
+- [Andar Bahar Kaise Khele? नियम और Chances (Hindi)](https://www.techtonis.com/blog/andar-bahar-kaise-khele): Rules, which side is dealt first, and exact odds: 51.50% for the first side, 48.50% for the second, in Hindi
+- [How to Play Poker: Rules and Hand Rankings](https://www.techtonis.com/blog/how-to-play-poker): Texas Hold'em steps, ten hand rankings with exact 5-card odds, and betting terms
+- [Poker Kaise Khele? नियम और Hand Ranking (Hindi)](https://www.techtonis.com/blog/poker-kaise-khele): Texas Hold'em steps, ten hand rankings with exact 5-card odds, and betting terms, in Hindi
+- [Ludo Rules: How to Play and Win](https://www.techtonis.com/blog/ludo-rules): Opening with a 6, safe squares, captures, three sixes, house rules and dice odds
+- [Ludo Kaise Khele? नियम और जीतने के टिप्स (Hindi)](https://www.techtonis.com/blog/ludo-kaise-khele): Opening with a 6, safe squares, captures, three sixes, house rules and dice odds, in Hindi
+
 ## Install, update and account
 - [Teen Patti Master APK Download](https://www.techtonis.com/blog/teen-patti-master-apk-download): Spotting the real app, system requirements and permissions
 - [APK Download (Hindi)](https://www.techtonis.com/blog/teen-patti-master-apk-download-hindi): Spotting the real app, install steps and permissions in Hindi

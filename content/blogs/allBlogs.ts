@@ -89,6 +89,16 @@ import PureSequenceRummy from "./pure-sequence-rummy";
 import PureSequenceRummyHindi from "./pure-sequence-rummy-hindi";
 import PoolRummy from "./pool-rummy";
 import PoolRummyHindi from "./pool-rummy-hindi";
+import CardGamesList from "./card-games-list";
+import TashGameListHindi from "./tash-game-list-hindi";
+import CallBreakRules from "./call-break-rules";
+import CallBreakKaiseKhele from "./call-break-kaise-khele";
+import AndarBaharRules from "./andar-bahar-rules";
+import AndarBaharKaiseKhele from "./andar-bahar-kaise-khele";
+import HowToPlayPoker from "./how-to-play-poker";
+import PokerKaiseKhele from "./poker-kaise-khele";
+import LudoRules from "./ludo-rules";
+import LudoKaiseKhele from "./ludo-kaise-khele";
 import HowToWinRummy from "./how-to-win-rummy";
 import HowToWinRummyHindi from "./how-to-win-rummy-hindi";
 import RummyKaiseKhele from "./rummy-kaise-khele";
@@ -189,4 +199,14 @@ export const myArticles: Record<string, any> = {
   "how-to-win-rummy": HowToWinRummy,
   "how-to-win-rummy-hindi": HowToWinRummyHindi,
   "rummy-kaise-khele": RummyKaiseKhele,
+  "card-games-list": CardGamesList,
+  "tash-game-list-hindi": TashGameListHindi,
+  "call-break-rules": CallBreakRules,
+  "call-break-kaise-khele": CallBreakKaiseKhele,
+  "andar-bahar-rules": AndarBaharRules,
+  "andar-bahar-kaise-khele": AndarBaharKaiseKhele,
+  "how-to-play-poker": HowToPlayPoker,
+  "poker-kaise-khele": PokerKaiseKhele,
+  "ludo-rules": LudoRules,
+  "ludo-kaise-khele": LudoKaiseKhele,
 };

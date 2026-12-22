@@ -17,7 +17,21 @@ const PROBABILITY_HI: ExtraLink = ["/blog/teen-patti-probability-hindi", "हर
 const RUMMY: ExtraLink = ["/blog/how-to-play-rummy", "How to play rummy: the basics"];
 const RUMMY_HI: ExtraLink = ["/blog/rummy-kaise-khele", "Rummy कैसे खेलें"];
 
+const SEQUENCE: ExtraLink = ["/blog/teen-patti-sequence-list-english", "Teen Patti sequence list"];
+const SEQUENCE_HI: ExtraLink = ["/blog/teen-patti-sequence-list", "Teen Patti sequence list (हिंदी)"];
+const GAMES: ExtraLink = ["/blog/card-games-list", "Indian card games list"];
+const GAMES_HI: ExtraLink = ["/blog/tash-game-list-hindi", "ताश के खेलों की list"];
+
 export const EXTRA_LINKS: Record<string, ExtraLink[]> = {
+  "card-games-list": [SEQUENCE],
+  "call-break-rules": [SEQUENCE],
+  "tash-game-list-hindi": [SEQUENCE_HI],
+  "call-break-kaise-khele": [SEQUENCE_HI],
+  "how-to-play-rummy": [GAMES],
+  "rummy-kaise-khele": [GAMES_HI],
+  "teen-patti-vs-poker": [["/blog/how-to-play-poker", "How to play poker"]],
+  "teen-patti-vs-poker-hindi": [["/blog/poker-kaise-khele", "Poker कैसे खेलें"]],
+  "teen-patti-ghar-par-kaise-khele": [GAMES_HI],
   "teen-patti-master-apk-download": [IPHONE],
   "teen-patti-master-download-guide": [IPHONE],
   "teen-patti-master-login": [IPHONE],

@@ -242,6 +242,11 @@ export default function HindiPillarPage() {
             <li><Link href="/blog/teen-patti-master-withdrawal-hindi" className="text-amber-300 hover:underline">Teen Patti Master Withdrawal कैसे करें</Link></li>
             <li><Link href="/blog/teen-patti-master-login-hindi" className="text-amber-300 hover:underline">Teen Patti Master Login कैसे करें</Link></li>
             <li><Link href="/blog/rummy-kaise-khele" className="text-amber-300 hover:underline">Rummy कैसे खेलें</Link></li>
+            <li><Link href="/blog/tash-game-list-hindi" className="text-amber-300 hover:underline">ताश के 18 खेलों की list और नियम</Link></li>
+            <li><Link href="/blog/call-break-kaise-khele" className="text-amber-300 hover:underline">Call Break कैसे खेलें</Link></li>
+            <li><Link href="/blog/andar-bahar-kaise-khele" className="text-amber-300 hover:underline">Andar Bahar कैसे खेलें</Link></li>
+            <li><Link href="/blog/poker-kaise-khele" className="text-amber-300 hover:underline">Poker कैसे खेलें: hand ranking</Link></li>
+            <li><Link href="/blog/ludo-kaise-khele" className="text-amber-300 hover:underline">Ludo कैसे खेलें: नियम और टिप्स</Link></li>
             <li><Link href="/tools/teen-patti-calculator-hindi" className="text-amber-300 hover:underline">Teen Patti odds calculator (हिंदी)</Link></li>
             <li><Link href="/tools/hand-rankings-chart-hindi" className="text-amber-300 hover:underline">Teen Patti हाथों का chart (हिंदी)</Link></li>
             <li><Link href="/blog/teen-patti-master-update-kaise-kare" className="text-amber-300 hover:underline">Teen Patti Master Update Kaise Kare?</Link></li>

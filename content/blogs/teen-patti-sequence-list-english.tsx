@@ -18,6 +18,15 @@ const hands = [
 
 const sequences = ["A-K-Q", "A-2-3", "K-Q-J", "Q-J-10", "J-10-9", "10-9-8", "9-8-7", "8-7-6", "7-6-5", "6-5-4", "5-4-3", "4-3-2"];
 
+const matchups: [string, string, string][] = [
+  ["A♠ K♦ Q♣", "A♥ 2♣ 3♦", "Hand 1: A-K-Q is the biggest sequence"],
+  ["A♥ 2♣ 3♦", "K♠ Q♦ J♥", "Hand 1: A-2-3 ranks second on most tables"],
+  ["4♥ 3♥ 2♥", "A♠ K♦ Q♣", "Hand 1: any pure sequence beats any normal one"],
+  ["6♣ 5♦ 4♠", "A♦ K♦ 9♦", "Hand 1: a sequence beats a colour"],
+  ["2♠ 2♥ 2♦", "A♠ K♠ Q♠", "Hand 1: any Trail beats a pure sequence"],
+  ["9♣ 8♦ 7♠", "9♥ 8♠ 7♦", "Equal: suits do not rank on most tables"],
+];
+
 const faqs = [
   {
     q: "What is the highest sequence in Teen Patti?",
@@ -52,8 +61,8 @@ const faqs = [
     a: "No. 2, 3 and 5 are not three cards in a row, so 2-3-5 is a high card hand. In mixed suits it is the lowest hand in normal Teen Patti, and the best hand in Muflis, where the lowest hand wins.",
   },
   {
-    q: "Is there a printable Teen Patti sequence list?",
-    a: "Yes. Our free printable hand rankings chart shows all six hands and the full sequence order on one A4 page. Open it and use your browser's Print or Save as PDF option.",
+    q: "Is there a 3 Patti sequence list PDF to print?",
+    a: "Yes. Our free 3 Patti sequence list PDF shows all six hands and all 12 sequences in order on one A4 page. Download it from this page and print it.",
   },
   {
     q: "Which is the lowest hand in Teen Patti?",
@@ -190,9 +199,13 @@ export default function TeenPattiSequenceListEnglish() {
         <p>
           Want it on paper? Print the{" "}
           <a href="/print/teen-patti-hand-rankings.html" className="text-amber-400 underline hover:text-amber-300">
-            Teen Patti sequence list and hand rankings chart
+            Teen Patti hand rankings chart
           </a>{" "}
-          (one A4 page, or save it as a PDF).
+          or download the{" "}
+          <a href="/print/teen-patti-sequence-list.pdf" className="text-amber-400 underline hover:text-amber-300">
+            3 Patti sequence list PDF
+          </a>{" "}
+          with all six hands and all 12 sequences on one A4 page.
         </p>
         <figure className="space-y-2">
           <Image
@@ -208,6 +221,34 @@ export default function TeenPattiSequenceListEnglish() {
             <a href="/teen-patti-sequence-list-chart.webp" download className="text-amber-400 underline">Save the chart</a>
           </figcaption>
         </figure>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Which Teen Patti sequence wins? Quick examples</h2>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr>
+                <th className="p-3">Hand 1</th>
+                <th className="p-3">Hand 2</th>
+                <th className="p-3">Winner and reason</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {matchups.map(([a, b, w]) => (
+                <tr key={a + b}>
+                  <td className="p-3 whitespace-nowrap">{a}</td>
+                  <td className="p-3 whitespace-nowrap">{b}</td>
+                  <td className="p-3">{w}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Each of the 12 sequences can be made in 64 ways (4 × 4 × 4 suits): 4 of them are pure and 60 are mixed. That gives
+          48 pure sequences and 720 normal sequences in total.
+        </p>
       </section>
 
       <section className="space-y-4">
@@ -252,7 +293,7 @@ export default function TeenPattiSequenceListEnglish() {
             <h3 className="text-lg font-semibold text-white">2. Pure Sequence (Straight Flush)</h3>
             <p>
               Three cards in a row, all in one suit, like J♦ Q♦ K♦. The best pure sequence is A-K-Q of one suit, and pure
-              sequences follow the same order as the sequence list below.
+              sequences follow the same order as the sequence list above.
             </p>
           </div>
           <div>

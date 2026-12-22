@@ -1,6 +1,16 @@
 // SEO titles, descriptions and topic clusters for every blog article
 
 export const BLOG_TITLES: Record<string, string> = {
+  "card-games-list": "Indian Card Games List: 18 Tash Games and Rules",
+  "tash-game-list-hindi": "Tash Game Name List: ताश के 18 खेल और नियम (हिंदी)",
+  "call-break-rules": "Call Break Rules: How to Play, Call and Score",
+  "call-break-kaise-khele": "Call Break Kaise Khele? नियम और Points (हिंदी)",
+  "andar-bahar-rules": "Andar Bahar Rules: How to Play, with Exact Odds",
+  "andar-bahar-kaise-khele": "Andar Bahar Kaise Khele? नियम और Chances (हिंदी)",
+  "how-to-play-poker": "How to Play Poker: Rules and Hand Rankings",
+  "poker-kaise-khele": "Poker Kaise Khele? नियम और Hand Ranking (हिंदी)",
+  "ludo-rules": "Ludo Rules: How to Play and Win",
+  "ludo-kaise-khele": "Ludo Kaise Khele? नियम और जीतने के टिप्स (हिंदी)",
   "teen-patti-sequence-list-english": "Teen Patti Sequence List: 3 Patti Hands, Highest to Lowest",
   "teen-patti-ghar-par-kaise-khele": "Ghar Par Teen Patti Kaise Khele (Diwali)",
   "teen-patti-probability": "Teen Patti Probability: Odds of Every Hand",
@@ -97,6 +107,16 @@ export const BLOG_TITLES: Record<string, string> = {
 };
 
 export const BLOG_DESCRIPTIONS: Record<string, string> = {
+  "card-games-list": "List of 18 popular Indian card games with players, goal and rules: Rummy, Teen Patti, Call Break, Court Piece, Mendikot, Satte pe Satta, Bhabhi, 28, 29 and more.",
+  "tash-game-list-hindi": "ताश के 18 मशहूर खेलों के नाम, खिलाड़ी और नियम: Rummy, तीन पत्ती, Call Break, कोट पीस, मेंढीकोट, सत्ते पे सत्ता, भाभी, 28, 29। 2, 3 और 4 लोगों के लिए सही खेल चुनें।",
+  "call-break-rules": "Call Break rules for 4 players: 13 cards each, spades as trump, how to call, when you must play higher, and scoring with 0.1 for extra tricks, plus a worked example.",
+  "call-break-kaise-khele": "Call Break कैसे खेलें: 13-13 पत्ते, हुकुम trump, call करने का तरीका, चाल के नियम, points की गिनती उदाहरण के साथ, और जीतने के 5 आसान टिप्स।",
+  "andar-bahar-rules": "Andar Bahar rules in simple steps: the middle card, which side is dealt first, an example round, exact odds (51.5% for the first side) and how to play at home.",
+  "andar-bahar-kaise-khele": "अंदर बाहर कैसे खेलें: बीच का पत्ता, पहला पत्ता किस तरफ जाता है, एक पूरा उदाहरण, जीतने के सही chances (51.5% और 48.5%) और घर पर बिना पैसे खेलने का तरीका।",
+  "how-to-play-poker": "Learn Texas Hold'em poker: the blinds, flop, turn and river, all 10 hand rankings with card pictures and exact odds, and what check, call, raise and fold mean.",
+  "poker-kaise-khele": "Poker कैसे खेलें: Texas Hold'em के नियम, flop, turn और river, सभी 10 hands की ranking पत्तों की तस्वीरों के साथ, और check, call, raise, fold का मतलब हिंदी में।",
+  "ludo-rules": "Ludo rules made simple: opening a token with a 6, safe squares, captures, three sixes in a row and reaching home, plus house rules to agree and 6 tips to win.",
+  "ludo-kaise-khele": "Ludo कैसे खेलें: 6 पर गोटी खोलना, safe खाने, गोटी काटना, लगातार तीन बार 6 का नियम, घर पहुँचना, और ludo जीतने के लिए 6 आसान टिप्स।",
   "teen-patti-sequence-list-english": "Teen Patti (3 Patti) sequence list in English: the winning order from Trail to High Card, the biggest sequence A-K-Q, colour ranking, and how ties are decided.",
   "teen-patti-ghar-par-kaise-khele": "घर पर और दिवाली पर Teen Patti कैसे खेलें: बिना पैसे के पॉइंट या चिप्स से, कदम-दर-कदम नियम, घर के नियम, वैरिएशन और नए खिलाड़ियों के टिप्स।",
   "teen-patti-probability": "Teen Patti probability and odds: exact chances of a Trail, sequence, colour and pair out of 22,100 hands, how they're counted, and what they mean at the table.",
@@ -290,6 +310,23 @@ export const BLOG_CLUSTERS: { id: string; name: string; intro: string; slugs: st
     ],
   },
   {
+    id: "card-games",
+    name: "Card Games & Ludo Rules",
+    intro: "Simple rules for Call Break, Andar Bahar, Poker, Ludo and other popular Indian games, in English and Hindi.",
+    slugs: [
+      "card-games-list",
+      "call-break-rules",
+      "andar-bahar-rules",
+      "how-to-play-poker",
+      "ludo-rules",
+      "tash-game-list-hindi",
+      "call-break-kaise-khele",
+      "andar-bahar-kaise-khele",
+      "poker-kaise-khele",
+      "ludo-kaise-khele",
+    ],
+  },
+  {
     id: "learn",
     name: "Learn Teen Patti: History, Maths & Home Games",
     intro: "Where Teen Patti comes from, the exact odds of every hand, and how to host a family game without money.",
@@ -336,6 +373,16 @@ export function relatedSlugs(slug: string): string[] {
 
 // Articles whose own file has no Article/BlogPosting schema; the blog template adds one for them.
 export const NEEDS_ARTICLE_SCHEMA = new Set([
+  "card-games-list",
+  "call-break-rules",
+  "andar-bahar-rules",
+  "how-to-play-poker",
+  "ludo-rules",
+  "tash-game-list-hindi",
+  "call-break-kaise-khele",
+  "andar-bahar-kaise-khele",
+  "poker-kaise-khele",
+  "ludo-kaise-khele",
   "how-to-play-rummy",
   "rummy-kaise-khele",
   "teen-patti-master-withdrawal-pending",
@@ -450,6 +497,11 @@ export const SHORT_ANSWERS: Record<string, string> = {
 // Hindi article <-> English article that covers the same topic (used for hreflang).
 // Only list true equivalents; pages without a twin get no hreflang.
 const HINDI_TO_ENGLISH: Record<string, string> = {
+  "tash-game-list-hindi": "card-games-list",
+  "call-break-kaise-khele": "call-break-rules",
+  "andar-bahar-kaise-khele": "andar-bahar-rules",
+  "poker-kaise-khele": "how-to-play-poker",
+  "ludo-kaise-khele": "ludo-rules",
   "teen-patti-master-kaise-khele": "teen-patti-master-game",
   "teen-patti-sequence-list": "teen-patti-sequence-list-english",
   "teen-patti-master-login-hindi": "teen-patti-master-login",
@@ -504,6 +556,11 @@ export function hreflangPair(slug: string): { hi: string; en: string } | null {
 }
 
 export const HINDI_SLUGS = new Set([
+  "tash-game-list-hindi",
+  "call-break-kaise-khele",
+  "andar-bahar-kaise-khele",
+  "poker-kaise-khele",
+  "ludo-kaise-khele",
   "rummy-kaise-khele",
   "teen-patti-ghar-par-kaise-khele",
   "teen-patti-master-kaise-khele",

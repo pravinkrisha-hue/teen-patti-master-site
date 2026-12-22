@@ -5,6 +5,7 @@ import { HINDI_SLUGS, blogTitle } from "@/content/blogs/blogMeta";
 // links straight to every newer guide.
 const RULES = ["teen-patti-variations", "muflis-teen-patti", "ak47-teen-patti", "joker-teen-patti", "999-teen-patti", "teen-patti-best-of-four", "teen-patti-sequence-list-english", "teen-patti-terms", "teen-patti-side-show", "teen-patti-blind-vs-seen", "teen-patti-bluffing-tips", "teen-patti-faceoff-potluck-revolving-joker"];
 const RUMMY = ["how-to-play-rummy", "pure-sequence-rummy", "pool-rummy", "how-to-win-rummy", "points-rummy", "deals-rummy", "rummy-joker-rules", "rummy-points-calculation", "rummy-terms"];
+const OTHER_GAMES = ["card-games-list", "call-break-rules", "andar-bahar-rules", "how-to-play-poker", "ludo-rules"];
 const TOOLS = [
   { href: "/tools/teen-patti-calculator", title: "Teen Patti Odds Calculator", text: "Pick 3 cards and see your hand, your chance to win and how it ranks among all 22,100 hands." },
   { href: "/tools/hand-rankings-chart", title: "Hand Rankings Chart", text: "All six hands from Trail to High Card with odds. Free to share and embed." },
@@ -43,7 +44,7 @@ export default function MoreGuides() {
         ))}
       </div>
 
-      <div className="grid gap-8 md:grid-cols-2">
+      <div className="grid gap-8 md:grid-cols-3">
         <div className="space-y-3">
           <h2 className="text-xl font-bold text-amber-300">Teen Patti rules &amp; variations</h2>
           <LinkList slugs={RULES} />
@@ -51,6 +52,10 @@ export default function MoreGuides() {
         <div className="space-y-3">
           <h2 className="text-xl font-bold text-amber-300">Rummy rules &amp; tips</h2>
           <LinkList slugs={RUMMY} />
+        </div>
+        <div className="space-y-3">
+          <h2 className="text-xl font-bold text-amber-300">Other card games &amp; Ludo</h2>
+          <LinkList slugs={OTHER_GAMES} />
         </div>
       </div>
 

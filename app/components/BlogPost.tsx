@@ -190,7 +190,7 @@ export default function BlogPost({ slug: rawSlug }: { slug: string }) {
 
         {/* Hub links: back to the main Teen Patti Master page + guides from the same topic cluster */}
         <nav aria-label="Related guides" className="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 sm:p-6 space-y-3">
-          <h2 className="text-lg font-bold text-white">More Teen Patti Master Guides: {cluster?.name}</h2>
+          <h2 className="text-lg font-bold text-white">{cluster?.id === "card-games" ? "More game guides" : "More Teen Patti Master Guides"}: {cluster?.name}</h2>
           <p className="text-sm text-slate-400">
             Start with the main{" "}
             <Link href="/" className="text-amber-400 font-semibold hover:underline">Teen Patti Master APK download guide</Link>

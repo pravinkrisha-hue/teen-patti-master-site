@@ -617,6 +617,7 @@ export default function Home() {
         <div className="hidden md:flex space-x-6 text-sm font-semibold text-gray-300">
           <Link href="/" prefetch={false} className="hover:text-amber-400 transition">Home</Link>
           <a href="#games" className="hover:text-amber-400 transition">All Games</a>
+          <Link href="/blog/card-games-list" prefetch={false} className="hover:text-amber-400 transition">Game Rules</Link>
           <a href="#posts" className="hover:text-amber-400 transition">Guides &amp; Posts</a>
           <a href="#guide" className="hover:text-amber-400 transition">App Guide</a>
           <a href="#faq" className="hover:text-amber-400 transition">FAQs</a>

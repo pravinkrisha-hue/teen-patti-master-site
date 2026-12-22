@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     q: "क्या Teen Patti सीक्वेंस लिस्ट प्रिंट कर सकते हैं?",
-    a: "हाँ। हमारा मुफ़्त प्रिंट करने लायक हैंड रैंकिंग चार्ट एक A4 पेज पर सभी छह हाथ और पूरा सीक्वेंस क्रम दिखाता है। उसे खोलें और ब्राउज़र में Print या Save as PDF चुनें।",
+    a: "हाँ। हमारी मुफ़्त 3 Patti sequence list PDF में सभी छह हाथ और सभी 12 सीक्वेंस एक A4 पेज पर हैं। इसी पेज से डाउनलोड करके प्रिंट करें।",
   },
   {
     q: "3 Patti का winning sequence (जीत का क्रम) क्या है?",
@@ -157,7 +157,7 @@ export default function TeenPattiSequenceList() {
           </table>
         </div>
         <p className="text-sm text-slate-400">
-          ध्यान दें: लगभग तीन में से दो बाज़ियों में किसी के पास पेयर तक नहीं होता। इसलिए हाई कार्ड पर भी बाज़ी जीती जाती है, बशर्ते
+          ध्यान दें: लगभग चार में से तीन हाथों में पेयर तक नहीं होता। इसलिए हाई कार्ड पर भी बाज़ी जीती जाती है, बशर्ते
           आपका सबसे बड़ा पत्ता सामने वाले से बड़ा हो।
         </p>
       </section>
@@ -193,9 +193,13 @@ export default function TeenPattiSequenceList() {
         <p>
           कागज़ पर चाहिए?{" "}
           <a href="/print/teen-patti-hand-rankings.html" className="text-amber-400 underline hover:text-amber-300">
-            Teen Patti सीक्वेंस लिस्ट और हैंड रैंकिंग चार्ट प्रिंट करें
+            Teen Patti हैंड रैंकिंग चार्ट प्रिंट करें
           </a>{" "}
-          (एक A4 पेज, या PDF के रूप में सेव करें)।
+          या{" "}
+          <a href="/print/teen-patti-sequence-list.pdf" className="text-amber-400 underline hover:text-amber-300">
+            3 Patti sequence list PDF डाउनलोड करें
+          </a>
+          , जिसमें सभी छह हाथ और सभी 12 सीक्वेंस एक A4 पेज पर हैं।
         </p>
         <figure className="space-y-2">
           <Image
