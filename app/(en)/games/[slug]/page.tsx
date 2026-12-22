@@ -509,17 +509,17 @@ export default async function GameDetailPage({
             {/* Table of Contents */}
             <nav aria-label="Table of contents" className="bg-slate-950/80 border border-slate-800 p-5 rounded-2xl space-y-2.5">
               <h2 className="text-base font-bold text-amber-300 uppercase tracking-wider">Table of Contents</h2>
-              <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-gray-300 font-medium">
-                <li><a href="#what-is" className="hover:text-amber-400 transition">What is Teen Patti Master?</a></li>
-                <li><a href="#why-popular" className="hover:text-amber-400 transition">Why Teen Patti Master is so popular</a></li>
-                <li><a href="#hand-rankings" className="hover:text-amber-400 transition">Hand rankings explained</a></li>
-                <li><a href="#how-download" className="hover:text-amber-400 transition">How to download and install the APK</a></li>
-                <li><a href="#welcome-bonus" className="hover:text-amber-400 transition">Welcome rewards and the ₹51 bonus</a></li>
-                <li><a href="#game-types" className="hover:text-amber-400 transition">Game modes in the lobby</a></li>
-                <li><a href="#pro-tips" className="hover:text-amber-400 transition">Pro tips for better play</a></li>
-                <li><a href="#legal" className="hover:text-amber-400 transition">Legal status in India</a></li>
-                <li><a href="#support" className="hover:text-amber-400 transition">Customer support and help guides</a></li>
-                <li><a href="#game-faq" className="hover:text-amber-400 transition">Frequently asked questions</a></li>
+              <ul className="list-disc pl-5 text-xs sm:text-sm text-gray-300 font-medium">
+                <li><a href="#what-is" className="inline-block py-1.5 hover:text-amber-400 transition">What is Teen Patti Master?</a></li>
+                <li><a href="#why-popular" className="inline-block py-1.5 hover:text-amber-400 transition">Why Teen Patti Master is so popular</a></li>
+                <li><a href="#hand-rankings" className="inline-block py-1.5 hover:text-amber-400 transition">Hand rankings explained</a></li>
+                <li><a href="#how-download" className="inline-block py-1.5 hover:text-amber-400 transition">How to download and install the APK</a></li>
+                <li><a href="#welcome-bonus" className="inline-block py-1.5 hover:text-amber-400 transition">Welcome rewards and the ₹51 bonus</a></li>
+                <li><a href="#game-types" className="inline-block py-1.5 hover:text-amber-400 transition">Game modes in the lobby</a></li>
+                <li><a href="#pro-tips" className="inline-block py-1.5 hover:text-amber-400 transition">Pro tips for better play</a></li>
+                <li><a href="#legal" className="inline-block py-1.5 hover:text-amber-400 transition">Legal status in India</a></li>
+                <li><a href="#support" className="inline-block py-1.5 hover:text-amber-400 transition">Customer support and help guides</a></li>
+                <li><a href="#game-faq" className="inline-block py-1.5 hover:text-amber-400 transition">Frequently asked questions</a></li>
               </ul>
             </nav>
 

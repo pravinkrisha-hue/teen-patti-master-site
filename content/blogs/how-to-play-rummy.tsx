@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import RummyHandsVisual from "@/app/components/RummyHandsVisual";
+import PlayingCard, { type Card } from "@/app/components/PlayingCard";
 import { updatedMonth } from "./pageInfo";
 
 const SLUG = "how-to-play-rummy";
@@ -74,6 +75,18 @@ const points: [string, string][] = [
   ["First drop (before your first draw)", "20 points"],
   ["Middle drop (after your first draw)", "40 points"],
   ["Wrong show / maximum per deal", "80 points"],
+];
+
+// Worked example with 8 as the wild rank. The final hand is a valid declaration; neither earlier hand is.
+const dealt: Card[] = [
+  ["10", "♠"], ["J", "♠"], ["Q", "♠"], ["4", "♥"], ["5", "♥"], ["3", "♦"], ["4", "♦"],
+  ["7", "♣"], ["7", "♦"], ["", "J"], ["K", "♣"], ["A", "♥"], ["2", "♠"],
+];
+
+const turns: [string, string, string, string][] = [
+  ["1", "6♥", "K♣", "4♥ 5♥ 6♥ is a second pure sequence, and the unused King was worth 10 points."],
+  ["2", "5♦", "A♥", "3♦ 4♦ 5♦ is a third sequence. The Ace fits nothing and also counts 10 points."],
+  ["3", "7♠", "2♠", "7♣ 7♦ 7♠ is a set, and the joker joins it. Every card is now in a group, so declare."],
 ];
 
 const th = "p-3 text-left text-xs uppercase tracking-wider text-amber-300 font-semibold";
@@ -163,6 +176,39 @@ export default function HowToPlayRummy() {
         </ol>
       </section>
 
+      <section id="example" className="space-y-4 scroll-mt-24">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">13 card rummy example: from the deal to a winning hand</h2>
+        <p>
+          Say you are dealt these 13 cards and the wild joker for the deal is 8. You already hold one pure sequence,
+          10♠ J♠ Q♠, plus three pairs of cards that can grow into groups:
+        </p>
+        <div
+          role="img"
+          aria-label={`Dealt hand: ${dealt.map(([r, s]) => (s === "J" ? "Joker" : r + s)).join(" ")}`}
+          className="flex flex-wrap gap-1 bg-emerald-950/60 border border-emerald-800/60 rounded-2xl p-4"
+        >
+          {dealt.map(([r, s], i) => (
+            <PlayingCard key={i} rank={r} suit={s} small />
+          ))}
+        </div>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-sm">
+            <thead className="bg-slate-900/80">
+              <tr><th className={th}>Turn</th><th className={th}>Draw</th><th className={th}>Discard</th><th className={th}>Why</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {turns.map(([n, draw, drop, why]) => (
+                <tr key={n}><td className="p-3 text-white">{n}</td><td className="p-3 text-white whitespace-nowrap">{draw}</td><td className="p-3 whitespace-nowrap">{drop}</td><td className="p-3">{why}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>
+          The declared hand is 10♠ J♠ Q♠, 4♥ 5♥ 6♥, 3♦ 4♦ 5♦ and 7♣ 7♦ 7♠ with the joker. Real games usually take more
+          turns, but the order is the same: pure sequence first, then the second sequence, then the rest.
+        </p>
+      </section>
+
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Rules of 13 card rummy you need to know</h2>
         <ul className="space-y-2 list-disc pl-6">
@@ -171,7 +217,7 @@ export default function HowToPlayRummy() {
           <li><strong className="text-white">Set:</strong> three or four cards of the same rank in different suits, such as Q♣ Q♦ Q♥. A joker can complete a set.</li>
           <li><strong className="text-white">Valid hand:</strong> at least two sequences, one of them pure, with every other card in a sequence or set.</li>
           <li><strong className="text-white">Ace:</strong> can be low (A-2-3) or high (Q-K-A), but a sequence cannot wrap around (K-A-2 is not valid).</li>
-          <li><strong className="text-white">Jokers:</strong> the wild joker for the deal and any printed jokers can replace any card, except inside a pure sequence.</li>
+          <li><strong className="text-white">Jokers:</strong> the wild joker for the deal and any printed jokers can replace any card, except inside a pure sequence. See the <Link href="/blog/rummy-joker-rules" className="text-amber-400 underline">rummy joker rules</Link> with examples.</li>
           <li><strong className="text-white">Dropping:</strong> you can leave a deal early. A first drop costs 20 points and a middle drop 40 points.</li>
         </ul>
       </section>
@@ -194,7 +240,8 @@ export default function HowToPlayRummy() {
         <p>
           Keeping score at home? Print our free{" "}
           <a href="/print/rummy-score-sheet.html" className="text-amber-400 underline">rummy score sheet</a>: 6 players, 15 deals
-          and a totals row, with card values, drop points and the 80-point cap printed on the page.
+          and a totals row, with card values, drop points and the 80-point cap printed on the page. For worked hands, see{" "}
+          <Link href="/blog/rummy-points-calculation" className="text-amber-400 underline">how to calculate rummy points</Link>.
         </p>
       </section>
 
@@ -203,7 +250,7 @@ export default function HowToPlayRummy() {
         <ul className="space-y-2 list-disc pl-6">
           <li><strong className="text-white">Points Rummy:</strong> a single quick deal; the winner collects points from the other players. The fastest format. Read the <Link href="/blog/points-rummy" className="text-amber-400 underline">points rummy rules</Link>.</li>
           <li><strong className="text-white">Pool Rummy:</strong> players stay in across many deals until they reach a points limit, often 101 or 201. The last player left wins. See the full <Link href="/blog/pool-rummy" className="text-amber-400 underline">pool rummy rules</Link>.</li>
-          <li><strong className="text-white">Deals Rummy:</strong> a fixed number of deals is played, and the player with the most chips at the end wins.</li>
+          <li><strong className="text-white">Deals Rummy:</strong> a fixed number of deals is played, and the player with the most chips at the end wins. Read the <Link href="/blog/deals-rummy" className="text-amber-400 underline">deals rummy rules</Link>.</li>
         </ul>
       </section>
 
@@ -228,7 +275,8 @@ export default function HowToPlayRummy() {
         </ol>
         <p>
           More on this in our <Link href="/blog/pure-sequence-rummy" className="text-amber-400 underline">pure sequence guide</Link>{" "}
-          and <Link href="/blog/how-to-win-rummy" className="text-amber-400 underline">12 rummy tips to win more games</Link>.
+          and <Link href="/blog/how-to-win-rummy" className="text-amber-400 underline">12 rummy tips to win more games</Link>. New to the words used here? See the{" "}
+          <Link href="/blog/rummy-terms" className="text-amber-400 underline">list of rummy terms</Link>.
         </p>
       </section>
 
