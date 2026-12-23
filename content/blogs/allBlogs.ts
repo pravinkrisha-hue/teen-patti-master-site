@@ -103,6 +103,16 @@ import SeepCardGameRules from "./seep-card-game-rules";
 import SeepCardGameKaiseKhele from "./seep-card-game-kaise-khele";
 import HazariCardGameRules from "./hazari-card-game-rules";
 import HazariCardGameKaiseKhele from "./hazari-card-game-kaise-khele";
+import BluffCardGameRules from "./bluff-card-game-rules";
+import BluffCardGameKaiseKhele from "./bluff-card-game-kaise-khele";
+import ThreeTwoFiveRules from "./3-2-5-card-game-rules";
+import ThreeTwoFiveKaiseKhele from "./3-2-5-card-game-kaise-khele";
+import TwentyEightCardGameRules from "./28-card-game-rules";
+import TwentyEightCardGameKaiseKhele from "./28-card-game-kaise-khele";
+import BhabhiCardGameRules from "./bhabhi-card-game-rules";
+import BhabhiCardGameKaiseKhele from "./bhabhi-card-game-kaise-khele";
+import CardGamesForTwoPlayers from "./card-games-for-2-players";
+import DoLogonKeLiyeTashKeKhel from "./2-logon-ke-liye-tash-ke-khel";
 import AndarBaharRules from "./andar-bahar-rules";
 import AndarBaharKaiseKhele from "./andar-bahar-kaise-khele";
 import HowToPlayPoker from "./how-to-play-poker";
@@ -223,6 +233,16 @@ export const myArticles: Record<string, any> = {
   "seep-card-game-kaise-khele": SeepCardGameKaiseKhele,
   "hazari-card-game-rules": HazariCardGameRules,
   "hazari-card-game-kaise-khele": HazariCardGameKaiseKhele,
+  "bluff-card-game-rules": BluffCardGameRules,
+  "bluff-card-game-kaise-khele": BluffCardGameKaiseKhele,
+  "3-2-5-card-game-rules": ThreeTwoFiveRules,
+  "3-2-5-card-game-kaise-khele": ThreeTwoFiveKaiseKhele,
+  "28-card-game-rules": TwentyEightCardGameRules,
+  "28-card-game-kaise-khele": TwentyEightCardGameKaiseKhele,
+  "bhabhi-card-game-rules": BhabhiCardGameRules,
+  "bhabhi-card-game-kaise-khele": BhabhiCardGameKaiseKhele,
+  "card-games-for-2-players": CardGamesForTwoPlayers,
+  "2-logon-ke-liye-tash-ke-khel": DoLogonKeLiyeTashKeKhel,
   "andar-bahar-rules": AndarBaharRules,
   "andar-bahar-kaise-khele": AndarBaharKaiseKhele,
   "how-to-play-poker": HowToPlayPoker,

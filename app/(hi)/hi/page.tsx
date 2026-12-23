@@ -249,6 +249,11 @@ export default function HindiPillarPage() {
             <li><Link href="/blog/mendicot-kaise-khele" className="text-amber-300 hover:underline">मेंढीकोट और दहला पकड़ के नियम</Link></li>
             <li><Link href="/blog/seep-card-game-kaise-khele" className="text-amber-300 hover:underline">सीप कैसे खेलें</Link></li>
             <li><Link href="/blog/hazari-card-game-kaise-khele" className="text-amber-300 hover:underline">हज़ारी कैसे खेलें</Link></li>
+            <li><Link href="/blog/bluff-card-game-kaise-khele" className="text-amber-300 hover:underline">Bluff कैसे खेलें</Link></li>
+            <li><Link href="/blog/3-2-5-card-game-kaise-khele" className="text-amber-300 hover:underline">तीन दो पाँच कैसे खेलें</Link></li>
+            <li><Link href="/blog/28-card-game-kaise-khele" className="text-amber-300 hover:underline">28 Card Game कैसे खेलें</Link></li>
+            <li><Link href="/blog/bhabhi-card-game-kaise-khele" className="text-amber-300 hover:underline">भाभी (Getaway) कैसे खेलें</Link></li>
+            <li><Link href="/blog/2-logon-ke-liye-tash-ke-khel" className="text-amber-300 hover:underline">2 लोगों के लिए ताश के खेल</Link></li>
             <li><Link href="/blog/andar-bahar-kaise-khele" className="text-amber-300 hover:underline">Andar Bahar कैसे खेलें</Link></li>
             <li><Link href="/blog/poker-kaise-khele" className="text-amber-300 hover:underline">Poker कैसे खेलें: hand ranking</Link></li>
             <li><Link href="/blog/ludo-kaise-khele" className="text-amber-300 hover:underline">Ludo कैसे खेलें: नियम और टिप्स</Link></li>
