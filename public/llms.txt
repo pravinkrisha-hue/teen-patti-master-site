@@ -96,6 +96,16 @@
 - [Tash Game Name List: ताश के 18 खेल और नियम (Hindi)](https://www.techtonis.com/blog/tash-game-list-hindi): 18 Indian card games with player counts and goals, and links to full rules, in Hindi
 - [Call Break Rules: How to Play, Call and Score](https://www.techtonis.com/blog/call-break-rules): Calls, spades as trump, legal plays, scoring with 0.1 per extra trick and a worked example
 - [Call Break Kaise Khele? नियम और Points (Hindi)](https://www.techtonis.com/blog/call-break-kaise-khele): Calls, spades as trump, legal plays, scoring with 0.1 per extra trick and a worked example, in Hindi
+- [29 Card Game Rules: How to Play, Bid and Score](https://www.techtonis.com/blog/29-card-game-rules): 32-card order, 28 card points, bidding, hidden trump, Pair and game-point scoring
+- [29 Card Game Kaise Khele? नियम और Points (Hindi)](https://www.techtonis.com/blog/29-card-game-kaise-khele): 32-card order, 28 card points, bidding, hidden trump, Pair and game-point scoring, in Hindi
+- [Court Piece Rules: How to Play Rang (Coat Piece)](https://www.techtonis.com/blog/court-piece-rules): Naming trump from five cards, winning 7 of 13 tricks, courts, dealer order and Double Sir
+- [Court Piece Kaise Khele? कोट पीस (रंग) के नियम (Hindi)](https://www.techtonis.com/blog/court-piece-kaise-khele): Naming trump from five cards, winning 7 of 13 tricks, courts, dealer order and Double Sir, in Hindi
+- [Mendicot Rules: How to Play Mendikot & Dehla Pakad](https://www.techtonis.com/blog/mendicot-rules): Capturing the four tens, three trump methods, winning examples and Dehla Pakad
+- [Mendicot Kaise Khele? मेंढीकोट और दहला पकड़ (Hindi)](https://www.techtonis.com/blog/mendicot-kaise-khele): Capturing the four tens, three trump methods, winning examples and Dehla Pakad, in Hindi
+- [Seep Card Game Rules: How to Play Sweep](https://www.techtonis.com/blog/seep-card-game-rules): Capture values, the 100 card points, houses, sweep bonuses and winning a baazi
+- [Seep Card Game Kaise Khele? सीप के नियम (Hindi)](https://www.techtonis.com/blog/seep-card-game-kaise-khele): Capture values, the 100 card points, houses, sweep bonuses and winning a baazi, in Hindi
+- [Hazari Card Game Rules: The 1000 Points Game](https://www.techtonis.com/blog/hazari-card-game-rules): Splitting 13 cards into 3-3-3-4, Teen Patti style rankings and 360 points a deal
+- [Hazari Card Game Kaise Khele? हज़ारी के नियम (Hindi)](https://www.techtonis.com/blog/hazari-card-game-kaise-khele): Splitting 13 cards into 3-3-3-4, Teen Patti style rankings and 360 points a deal, in Hindi
 - [Andar Bahar Rules: How to Play, with Exact Odds](https://www.techtonis.com/blog/andar-bahar-rules): Rules, which side is dealt first, and exact odds: 51.50% for the first side, 48.50% for the second
 - [Andar Bahar Kaise Khele? नियम और Chances (Hindi)](https://www.techtonis.com/blog/andar-bahar-kaise-khele): Rules, which side is dealt first, and exact odds: 51.50% for the first side, 48.50% for the second, in Hindi
 - [How to Play Poker: Rules and Hand Rankings](https://www.techtonis.com/blog/how-to-play-poker): Texas Hold'em steps, ten hand rankings with exact 5-card odds, and betting terms
@@ -104,8 +114,8 @@
 - [Ludo Kaise Khele? नियम और जीतने के टिप्स (Hindi)](https://www.techtonis.com/blog/ludo-kaise-khele): Opening with a 6, safe squares, captures, three sixes, house rules and dice odds, in Hindi
 
 ## Install, update and account
-- [Teen Patti Master APK Download](https://www.techtonis.com/blog/teen-patti-master-apk-download): Spotting the real app, system requirements and permissions
-- [APK Download (Hindi)](https://www.techtonis.com/blog/teen-patti-master-apk-download-hindi): Spotting the real app, install steps and permissions in Hindi
+- [Teen Patti Master Real or Fake? 6 Checks for the APK](https://www.techtonis.com/blog/teen-patti-master-apk-download): Real or fake checks with a side-by-side table, system requirements and permissions
+- [Teen Patti Master Real or Fake? (Hindi)](https://www.techtonis.com/blog/teen-patti-master-apk-download-hindi): Spotting the real app, install steps and permissions in Hindi
 - [App Not Installed? Install Fixes](https://www.techtonis.com/blog/teen-patti-master-download-guide): Every install error and its fix
 - [App Not Installed (Hindi)](https://www.techtonis.com/blog/teen-patti-master-download-guide-hindi): Every install error and its fix, in Hindi
 - [Teen Patti Master Update Kaise Kare (Hindi)](https://www.techtonis.com/blog/teen-patti-master-update-kaise-kare): Updating without losing your balance, and what the new version adds

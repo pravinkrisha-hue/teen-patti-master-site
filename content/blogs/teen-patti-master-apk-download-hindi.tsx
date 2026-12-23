@@ -37,7 +37,21 @@ const copycatSigns = [
   { sign: "नाम की spelling या logo थोड़ा अलग हो", note: "असली ऐप का नाम और icon हर जगह एक जैसा रहता है।" },
 ];
 
+const compare = [
+  { check: "ऐप का नाम", real: "Teen Patti Master, हर जगह एक जैसी spelling", copy: "Teen Pati Master जैसी अलग spelling" },
+  { check: "फाइल का साइज़", real: "Download पेज पर लिखे साइज़ जितना", copy: "बहुत छोटा या बहुत बड़ा" },
+  { check: "फाइल का नाम", real: "सिर्फ ऐप का नाम", copy: "Mod, hack या VIP unlocked" },
+  { check: "पैसे जोड़ना", real: "ऐप के अंदर payment page, कंपनी के नाम के साथ", copy: "किसी का personal UPI ID या QR code" },
+  { check: "Withdrawal", real: "Tax payout से अपने-आप कटता है", copy: "पहले फीस माँगता है" },
+  { check: "Permissions", real: "इंटरनेट, और चाहें तो notifications", copy: "SMS, screen control या device admin" },
+  { check: "Support", real: "ऐप के अंदर chat, user ID पूछता है", copy: "OTP या UPI PIN माँगता है" },
+];
+
 const faqs = [
+  {
+    q: "क्या Teen Patti Master नाम के एक से ज़्यादा ऐप हैं?",
+    a: "हाँ। दिसंबर 2026 में Google Play पर खोजने पर हमें अलग-अलग developers के कई कार्ड गेम इसी या मिलते-जुलते नाम से मिले, जिनमें offline गेम भी हैं। ये अलग ऐप हैं, इसलिए developer का नाम और description देखकर अपना ऐप पहचानें।",
+  },
   {
     q: "Teen Patti Master APK असली है या नकली, कैसे पहचानें?",
     a: "फाइल का स्रोत, ऐप का नाम और icon, फाइल का साइज़ और माँगी गई permissions देखें। असली ऐप में deposit ऐप के अंदर payment page से होता है और withdrawal से पहले कोई फीस नहीं माँगी जाती।",
@@ -80,7 +94,7 @@ export default function TeenPattiMasterApkDownloadHindi() {
           APK डाउनलोड • हिंदी गाइड
         </span>
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
-          Teen Patti Master APK Download: असली ऐप कैसे पहचानें और आसानी से इंस्टॉल करें
+          Teen Patti Master Real or Fake? असली APK कैसे पहचानें और इंस्टॉल करें
         </h1>
         <p className="text-base sm:text-lg text-slate-400">
           Teen Patti Master Android पर APK फाइल से इंस्टॉल होता है। इस गाइड में जानें कि असली फाइल कैसे पहचानें, इंस्टॉल से
@@ -112,6 +126,31 @@ export default function TeenPattiMasterApkDownloadHindi() {
           Play Protect से स्कैन करें और इंस्टॉल के बाद permissions देख लें। असली ऐप में deposit ऐप के अंदर payment page से
           होता है और withdrawal से पहले कोई फीस नहीं माँगी जाती। बस इतनी जाँच से आप सही ऐप पर ही खेलते हैं।
         </p>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">असली और नकली Teen Patti Master में फ़र्क</h2>
+        <p>अपने फ़ोन पर जो दिख रहा है, उसे इस table से मिलाएँ। असली ऐप हर line में बीच वाले column जैसा होता है।</p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm min-w-[560px]">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr>
+                <th scope="col" className="p-3">क्या देखें</th>
+                <th scope="col" className="p-3">असली ऐप</th>
+                <th scope="col" className="p-3">नकली कॉपी</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {compare.map((c) => (
+                <tr key={c.check}>
+                  <th scope="row" className="p-3 font-semibold text-white">{c.check}</th>
+                  <td className="p-3">{c.real}</td>
+                  <td className="p-3">{c.copy}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section className="space-y-4">

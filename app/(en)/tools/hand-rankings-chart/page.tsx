@@ -9,9 +9,9 @@ import { PAGE_DATES } from "@/content/pageDates";
 import { updatedDay } from "@/content/blogs/pageInfo";
 
 const URL_PATH = "/tools/hand-rankings-chart";
-const TITLE = "Teen Patti Hands Ranking Chart: Highest to Lowest";
+const TITLE = "Teen Patti Hands Ranking Chart (3 Patti Chart) + PDF";
 const DESCRIPTION =
-  "Teen Patti hand rankings chart: all six hands from Trail to High Card with card pictures and odds out of 22,100 hands. Free to share and embed on your site.";
+  "Teen Patti hand rankings chart: all six hands from Trail to High Card with card pictures, odds and quick 3 Patti rules. Free A4 PDF to download and print.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -33,7 +33,17 @@ const TABLE_TRAIL_ODDS = [
   { players: 6, pct: "1.40", once: 71 },
 ];
 
+const RULES: [string, string][] = [
+  ["Boot", "Everyone puts the same small amount of chips or points in the pot."],
+  ["Deal", "Each player gets 3 cards, face down."],
+  ["Blind", "Play without looking at your cards, for half of what a seen player puts in."],
+  ["Seen (Chaal)", "Look at your cards, then put in at least double the blind amount to stay."],
+  ["Side show or Pack", "A seen player can ask the previous seen player to compare cards. Or pack to leave the hand."],
+  ["Show", "When two players are left, they can compare hands. The higher hand on this chart wins."],
+];
+
 const faqs = [
+  { q: "Where can I download the 3 Patti rules chart as a PDF?", a: "Use the Download button near the top of this page. It is a free one-page A4 PDF with all six hands, their odds and the quick table rules." },
   { q: "What is the highest hand in Teen Patti?", a: "A Trail of three Aces (A-A-A)." },
   { q: "What is the lowest hand in Teen Patti?", a: "5-3-2 of mixed suits: a High Card hand with no pair, sequence or colour." },
   { q: "Is 2-3-5 bigger than A-A-A in Teen Patti?", a: "No. In normal Teen Patti, A-A-A (a Trail of Aces) is the best hand and 2-3-5 of mixed suits is the lowest. 2-3-5 only wins in Muflis, where the ranking is reversed and the lowest hand wins." },
@@ -106,9 +116,10 @@ export default function HandRankingsChartPage() {
         <HandRankingVisual />
 
         <p className="text-sm">
-          <a href="/print/teen-patti-hand-rankings.html" className="inline-block px-4 py-2 rounded-lg bg-amber-500 text-slate-950 font-bold hover:bg-amber-400 transition">
-            Printable chart (A4): print or save as PDF
+          <a href="/print/teen-patti-rules-chart.pdf" className="inline-block px-4 py-2 rounded-lg bg-amber-500 text-slate-950 font-bold hover:bg-amber-400 transition">
+            Download 3 Patti rules chart (PDF)
           </a>{" "}
+          <a href="/print/teen-patti-hand-rankings.html" className="text-amber-400 underline">Open the printable page</a>.{" "}
           <span className="text-slate-400">Keep one on the table for first-time players.</span>
         </p>
 
@@ -128,6 +139,26 @@ export default function HandRankingsChartPage() {
             <Link href="/tools/teen-patti-variation-odds" className="text-amber-400 underline">odds in AK47, Joker and Best of Four</Link>, or read the full{" "}
             <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Teen Patti sequence list</Link>. हिंदी में:{" "}
             <Link href="/blog/teen-patti-sequence-list" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti sequence list (हिंदी)</Link>.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white">3 Patti rules chart: the game in 6 steps</h2>
+          <div className="overflow-x-auto rounded-2xl border border-slate-800">
+            <table className="w-full text-left text-sm min-w-[480px]">
+              <thead className="bg-slate-900 text-amber-300">
+                <tr><th scope="col" className="p-3">Step</th><th scope="col" className="p-3">What happens</th></tr>
+              </thead>
+              <tbody className="divide-y divide-slate-800">
+                {RULES.map(([step, text]) => (
+                  <tr key={step}><th scope="row" className="p-3 text-white font-semibold">{step}</th><td className="p-3">{text}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Want each step explained? Read the full{" "}
+            <Link href="/blog/teen-patti-master-game" className="text-amber-400 underline">Teen Patti rules</Link>.
           </p>
         </section>
 

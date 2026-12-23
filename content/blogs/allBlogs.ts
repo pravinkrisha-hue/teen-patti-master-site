@@ -93,6 +93,16 @@ import CardGamesList from "./card-games-list";
 import TashGameListHindi from "./tash-game-list-hindi";
 import CallBreakRules from "./call-break-rules";
 import CallBreakKaiseKhele from "./call-break-kaise-khele";
+import TwentyNineCardGameRules from "./29-card-game-rules";
+import TwentyNineCardGameKaiseKhele from "./29-card-game-kaise-khele";
+import CourtPieceRules from "./court-piece-rules";
+import CourtPieceKaiseKhele from "./court-piece-kaise-khele";
+import MendicotRules from "./mendicot-rules";
+import MendicotKaiseKhele from "./mendicot-kaise-khele";
+import SeepCardGameRules from "./seep-card-game-rules";
+import SeepCardGameKaiseKhele from "./seep-card-game-kaise-khele";
+import HazariCardGameRules from "./hazari-card-game-rules";
+import HazariCardGameKaiseKhele from "./hazari-card-game-kaise-khele";
 import AndarBaharRules from "./andar-bahar-rules";
 import AndarBaharKaiseKhele from "./andar-bahar-kaise-khele";
 import HowToPlayPoker from "./how-to-play-poker";
@@ -203,6 +213,16 @@ export const myArticles: Record<string, any> = {
   "tash-game-list-hindi": TashGameListHindi,
   "call-break-rules": CallBreakRules,
   "call-break-kaise-khele": CallBreakKaiseKhele,
+  "29-card-game-rules": TwentyNineCardGameRules,
+  "29-card-game-kaise-khele": TwentyNineCardGameKaiseKhele,
+  "court-piece-rules": CourtPieceRules,
+  "court-piece-kaise-khele": CourtPieceKaiseKhele,
+  "mendicot-rules": MendicotRules,
+  "mendicot-kaise-khele": MendicotKaiseKhele,
+  "seep-card-game-rules": SeepCardGameRules,
+  "seep-card-game-kaise-khele": SeepCardGameKaiseKhele,
+  "hazari-card-game-rules": HazariCardGameRules,
+  "hazari-card-game-kaise-khele": HazariCardGameKaiseKhele,
   "andar-bahar-rules": AndarBaharRules,
   "andar-bahar-kaise-khele": AndarBaharKaiseKhele,
   "how-to-play-poker": HowToPlayPoker,

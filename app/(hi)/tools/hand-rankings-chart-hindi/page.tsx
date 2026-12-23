@@ -96,8 +96,8 @@ export default function HandRankingsChartHindiPage() {
         <HandRankingVisual lang="hi" />
 
         <p className="text-sm">
-          <a href="/print/teen-patti-hand-rankings.html" className="inline-block px-4 py-2 rounded-lg bg-amber-500 text-slate-950 font-bold hover:bg-amber-400 transition">
-            Printable chart (A4): print करें या PDF save करें
+          <a href="/print/teen-patti-rules-chart.pdf" className="inline-block px-4 py-2 rounded-lg bg-amber-500 text-slate-950 font-bold hover:bg-amber-400 transition">
+            3 Patti rules chart PDF डाउनलोड करें
           </a>{" "}
           <span className="text-slate-400">नए खिलाड़ियों के लिए table पर रखें।</span>
         </p>

@@ -25,8 +25,10 @@ const GAMES_HI: ExtraLink = ["/blog/tash-game-list-hindi", "ताश के ख
 export const EXTRA_LINKS: Record<string, ExtraLink[]> = {
   "card-games-list": [SEQUENCE],
   "call-break-rules": [SEQUENCE],
+  "hazari-card-game-rules": [SEQUENCE],
   "tash-game-list-hindi": [SEQUENCE_HI],
   "call-break-kaise-khele": [SEQUENCE_HI],
+  "hazari-card-game-kaise-khele": [SEQUENCE_HI, CHART_HI],
   "how-to-play-rummy": [GAMES],
   "rummy-kaise-khele": [GAMES_HI],
   "teen-patti-vs-poker": [["/blog/how-to-play-poker", "How to play poker"]],

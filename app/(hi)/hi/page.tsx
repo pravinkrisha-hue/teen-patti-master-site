@@ -244,6 +244,11 @@ export default function HindiPillarPage() {
             <li><Link href="/blog/rummy-kaise-khele" className="text-amber-300 hover:underline">Rummy कैसे खेलें</Link></li>
             <li><Link href="/blog/tash-game-list-hindi" className="text-amber-300 hover:underline">ताश के 18 खेलों की list और नियम</Link></li>
             <li><Link href="/blog/call-break-kaise-khele" className="text-amber-300 hover:underline">Call Break कैसे खेलें</Link></li>
+            <li><Link href="/blog/29-card-game-kaise-khele" className="text-amber-300 hover:underline">29 Card Game कैसे खेलें</Link></li>
+            <li><Link href="/blog/court-piece-kaise-khele" className="text-amber-300 hover:underline">कोट पीस (रंग) कैसे खेलें</Link></li>
+            <li><Link href="/blog/mendicot-kaise-khele" className="text-amber-300 hover:underline">मेंढीकोट और दहला पकड़ के नियम</Link></li>
+            <li><Link href="/blog/seep-card-game-kaise-khele" className="text-amber-300 hover:underline">सीप कैसे खेलें</Link></li>
+            <li><Link href="/blog/hazari-card-game-kaise-khele" className="text-amber-300 hover:underline">हज़ारी कैसे खेलें</Link></li>
             <li><Link href="/blog/andar-bahar-kaise-khele" className="text-amber-300 hover:underline">Andar Bahar कैसे खेलें</Link></li>
             <li><Link href="/blog/poker-kaise-khele" className="text-amber-300 hover:underline">Poker कैसे खेलें: hand ranking</Link></li>
             <li><Link href="/blog/ludo-kaise-khele" className="text-amber-300 hover:underline">Ludo कैसे खेलें: नियम और टिप्स</Link></li>
