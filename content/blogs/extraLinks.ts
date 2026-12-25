@@ -17,6 +17,11 @@ const PROBABILITY_HI: ExtraLink = ["/blog/teen-patti-probability-hindi", "हर
 const RUMMY: ExtraLink = ["/blog/how-to-play-rummy", "How to play rummy: the basics"];
 const RUMMY_HI: ExtraLink = ["/blog/rummy-kaise-khele", "Rummy कैसे खेलें"];
 
+const CALC: ExtraLink = ["/blog/rummy-points-calculation", "Rummy points calculator and score sheet"];
+const CALC_HI: ExtraLink = ["/blog/rummy-points-calculation-hindi", "Rummy points calculator (हिंदी)"];
+const PRACTICE: ExtraLink = ["/blog/teen-patti-sequence-list-english", "Practise Teen Patti hands: which one wins?"];
+const PRACTICE_HI: ExtraLink = ["/blog/teen-patti-sequence-list", "Practice: कौन सा हाथ जीतेगा?"];
+
 const SEQUENCE: ExtraLink = ["/blog/teen-patti-sequence-list-english", "Teen Patti sequence list"];
 const SEQUENCE_HI: ExtraLink = ["/blog/teen-patti-sequence-list", "Teen Patti sequence list (हिंदी)"];
 const GAMES: ExtraLink = ["/blog/card-games-list", "Indian card games list"];
@@ -29,8 +34,8 @@ export const EXTRA_LINKS: Record<string, ExtraLink[]> = {
   "tash-game-list-hindi": [SEQUENCE_HI],
   "call-break-kaise-khele": [SEQUENCE_HI],
   "hazari-card-game-kaise-khele": [SEQUENCE_HI, CHART_HI],
-  "how-to-play-rummy": [GAMES],
-  "rummy-kaise-khele": [GAMES_HI],
+  "how-to-play-rummy": [CALC, GAMES],
+  "rummy-kaise-khele": [CALC_HI, GAMES_HI],
   "teen-patti-vs-poker": [["/blog/how-to-play-poker", "How to play poker"]],
   "teen-patti-vs-poker-hindi": [["/blog/poker-kaise-khele", "Poker rules in Hindi"]],
   "teen-patti-ghar-par-kaise-khele": [GAMES_HI],
@@ -46,25 +51,30 @@ export const EXTRA_LINKS: Record<string, ExtraLink[]> = {
   "teen-patti-master-customer-care-hindi": [WITHDRAW_HI, LOGIN_HI],
   "teen-patti-master-add-cash-problem-hindi": [WITHDRAW_HI],
   "teen-patti-variations": [ODDS, JOKER],
-  "teen-patti-probability": [ODDS],
+  "teen-patti-probability": [PRACTICE, ODDS],
+  "teen-patti-master-game": [PRACTICE],
+  "teen-patti-kaise-jeete": [PRACTICE_HI],
   "ak47-teen-patti": [ODDS, JOKER],
   "999-teen-patti": [ODDS, JOKER],
   "muflis-teen-patti": [ODDS],
   "teen-patti-best-of-four": [ODDS],
   "joker-teen-patti": [ODDS],
   "teen-patti-variations-hindi": [ODDS_HI, PROBABILITY_HI],
-  "teen-patti-probability-hindi": [CHART_HI, ODDS_HI],
+  "teen-patti-probability-hindi": [PRACTICE_HI, CHART_HI, ODDS_HI],
   "ak47-teen-patti-hindi": [VARIATIONS_HI, ODDS_HI],
   "999-teen-patti-hindi": [VARIATIONS_HI, ODDS_HI],
   "muflis-teen-patti-hindi": [VARIATIONS_HI, ODDS_HI],
   "joker-teen-patti-hindi": [VARIATIONS_HI, ODDS_HI],
   "teen-patti-best-of-four-hindi": [VARIATIONS_HI, ODDS_HI],
   "teen-patti-sequence-list": [CHART_HI],
-  "teen-patti-master-kaise-khele": [CHART_HI, VARIATIONS_HI],
-  "how-to-win-rummy": [RUMMY],
-  "pool-rummy": [RUMMY],
-  "points-rummy": [RUMMY],
-  "how-to-win-rummy-hindi": [RUMMY_HI],
+  "teen-patti-master-kaise-khele": [PRACTICE_HI, CHART_HI, VARIATIONS_HI],
+  "how-to-win-rummy": [CALC, RUMMY],
+  "pool-rummy": [CALC, RUMMY],
+  "pool-rummy-hindi": [CALC_HI],
+  "deals-rummy": [CALC],
+  "deals-rummy-hindi": [CALC_HI],
+  "points-rummy": [CALC, RUMMY],
+  "how-to-win-rummy-hindi": [CALC_HI, RUMMY_HI],
   "rummy-terms-hindi": [RUMMY_HI],
-  "points-rummy-hindi": [RUMMY_HI],
+  "points-rummy-hindi": [CALC_HI, RUMMY_HI],
 };

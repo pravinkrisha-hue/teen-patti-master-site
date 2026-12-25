@@ -125,6 +125,10 @@ export default function HandRankingsChartHindiPage() {
           <h2 id="which-hand-wins" className="text-2xl sm:text-3xl font-bold text-white">कौन सा हाथ जीतेगा? दो हाथ जाँचें</h2>
           <p>एक ही गड्डी से कोई भी दो हाथ चुनें। यह tool विजेता और उसकी वजह बताता है।</p>
           <HandCompare lang="hi" />
+          <p>
+            खुद को परखना है?{" "}
+            <Link href="/blog/teen-patti-sequence-list" className="text-amber-400 underline">मुफ़्त Teen Patti practice game खेलें</Link>
+          </p>
         </section>
 
         <section className="space-y-3" aria-labelledby="faq">

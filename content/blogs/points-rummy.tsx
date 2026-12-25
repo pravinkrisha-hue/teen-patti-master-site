@@ -87,7 +87,7 @@ export default function PointsRummy() {
           Rummy rules • Updated {updatedMonth(SLUG)}
         </span>
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
-          Points Rummy Rules: One Deal, Point Value and How the Winner Collects
+          Points Rummy Rules: How a Deal Is Played, Scored and Collected
         </h1>
         <p className="text-base sm:text-lg text-slate-400">
           Points rummy is the quickest way to play 13 card rummy. There is one deal, the table sets a rupee value for each

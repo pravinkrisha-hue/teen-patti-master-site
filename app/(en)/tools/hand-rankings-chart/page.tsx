@@ -147,6 +147,10 @@ export default function HandRankingsChartPage() {
           <h2 id="which-hand-wins" className="text-2xl sm:text-3xl font-bold text-white">Which Teen Patti hand wins? Check two hands</h2>
           <p>Pick any two hands from one deck. The checker shows the winner and the reason, using the order on this page.</p>
           <HandCompare />
+          <p>
+            Want to test yourself?{" "}
+            <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Play the free Teen Patti practice game</Link>
+          </p>
         </section>
 
         <section className="space-y-3">
