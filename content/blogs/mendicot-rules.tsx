@@ -80,6 +80,9 @@ export default function MendicotRules() {
         },
       ]}
       faqs={[
+        ["How do you play Mendicot?", "Four players in two teams get 13 cards each. Follow the suit that was led, or play a trump if you cannot, and try to win the tricks that hold the four tens."],
+        ["How many cards are in a Mendicot deck?", "The 4-player game uses a full 52-card pack without jokers, so everyone gets 13 cards."],
+        ["What is the Mindi game?", "Mindi, Mendi, Mendicot and Mendikot are names for the same ten-catching card game."],
         ["How many players can play Mendicot?", "Four in two teams is the usual game. Six or eight can also play in two equal teams with the 2s removed."],
         ["How do you win Mendicot?", "Capture three or four tens. If both teams have two tens, the team with seven or more tricks wins."],
         ["What does mendikot mean?", "Mendi is a name for the ten, and kot is a big win. Taking all four tens in one deal is called a mendikot."],

@@ -73,6 +73,8 @@ export default function LudoRules() {
         },
       ]}
       faqs={[
+        ["Do you use 1 or 2 dice in Ludo?", "The common game uses one dice, shared by everyone. Some boards have a two-dice version, so agree on it before you start."],
+        ["What is the rule of 6 in Ludo?", "A 6 brings a token out of the base, and in the common rules it also gives you another roll."],
         ["How many players can play Ludo?", "Two to four players. With four players, two teams of two are also possible."],
         ["Do you need a 6 to start in Ludo?", "Yes, in the common rules a token leaves the base only on a 6. Some families also allow a 1."],
         ["What happens if you roll three sixes in Ludo?", "In the common rule your turn ends and the third 6 is not played. Some families let you keep rolling."],

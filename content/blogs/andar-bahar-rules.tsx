@@ -76,6 +76,7 @@ export default function AndarBaharRules() {
         },
       ]}
       faqs={[
+        ["What are the rules of Andar Bahar?", "One card is placed face up in the middle. Cards are then dealt one by one to two piles, Andar and Bahar, until one matches the rank of the middle card. The pile that gets the match wins."],
         ["What do Andar and Bahar mean?", "Andar means inside and Bahar means outside. They are the names of the two piles."],
         ["Is the joker a wild card in Andar Bahar?", "No. The word joker is used for the middle card that has to be matched. It does not replace any other card."],
         ["Does the suit matter in Andar Bahar?", "No. Only the rank has to match. If the middle card is 8♠, then 8♥, 8♦ or 8♣ ends the round."],

@@ -3,6 +3,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import HandRankingVisual from "@/app/components/HandRankingVisual";
+import HandPractice from "@/app/components/tools/HandPractice";
 
 const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-sequence-list-english";
 
@@ -225,6 +226,12 @@ export default function TeenPattiSequenceListEnglish() {
             <a href="/teen-patti-sequence-list-chart.webp" download className="text-amber-400 underline">Save the chart</a>
           </figcaption>
         </figure>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Teen Patti practice: pick the winning hand</h2>
+        <p>Learn the order by playing it. Every round deals two new hands and explains the result.</p>
+        <HandPractice />
       </section>
 
       <section className="space-y-4">

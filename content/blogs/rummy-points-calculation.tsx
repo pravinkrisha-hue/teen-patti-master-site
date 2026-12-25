@@ -1,10 +1,19 @@
 import React from "react";
 import Link from "next/link";
+import RummyCalculator from "@/app/components/tools/RummyCalculator";
 import { updatedMonth } from "./pageInfo";
 
 const SLUG = "rummy-points-calculation";
 
 const faqs = [
+  {
+    q: "Is an Ace 5 or 15 points in rummy?",
+    a: "In 13 card Indian rummy an ungrouped Ace is 10 points, the same as a King, Queen or Jack. Other rummy games use their own values, so check the rules of the game you are playing.",
+  },
+  {
+    q: "How do Rummy 500 points work?",
+    a: "Rummy 500 is a different game. You score the cards you lay down in sets and runs, subtract the cards left in your hand, and play until someone reaches 500. In Indian rummy you only count the cards left ungrouped, and a low score is better.",
+  },
   {
     q: "How are rummy points calculated?",
     a: "After a deal ends, the winner scores 0. Every other player adds up the cards that are not in a valid sequence or set: A, K, Q and J are 10 each, cards 2 to 10 count their face value, and jokers count 0. The total for one deal is capped at 80.",
@@ -149,6 +158,12 @@ export default function RummyPointsCalculation() {
           <strong className="text-white">80 points</strong>. A first drop costs 20, a middle drop costs 40, and a wrong show
           costs 80.
         </p>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Rummy points calculator and score sheet</h2>
+        <p>Count the loose cards in one hand, then keep the running total for 2 to 6 players. It uses the 13 card rummy values from this guide.</p>
+        <RummyCalculator />
       </section>
 
       <section className="space-y-4">

@@ -72,6 +72,7 @@ export default function BluffCardGameRules() {
         },
       ]}
       faqs={[
+        ["How do you play the card game Bluff?", "Deal all the cards equally. Put cards face down and name a rank, true or not. Others can pass, add more of that rank or call your bluff. The first player to get rid of every card wins."],
         ["How many cards do you get in Bluff?", "Share the whole pack equally. With 4 players that is 13 cards each."],
         ["How many players can play Bluff?", "Three to six is best. Two can play with the Force rule, and big groups can add a second pack."],
         ["What happens if everyone passes in Bluff?", "The pile leaves the game unseen, and the last player who put cards down starts a new round with any rank."],

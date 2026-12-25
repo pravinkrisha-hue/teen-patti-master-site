@@ -87,6 +87,8 @@ export default function CourtPieceRules() {
         },
       ]}
       faqs={[
+        ["How are the 52 cards divided in Court Piece?", "Each of the 4 players gets 13 cards: five first, so the trump can be named, and then the rest in fours."],
+        ["Can we play Court Piece with 6 people?", "The standard game is for 4 players in two teams. For six people, Mendicot is an easy choice, because it also works with two teams of three."],
         ["Is Court Piece the same as Rang?", "Yes. Rang (or Rung) means trump and is the usual name in Pakistan. Court Piece, Coat Piece, Kot Pees and Seven Hands are names for the same game."],
         ["How many players can play Court Piece?", "Four, in two teams of two. Partners sit opposite each other."],
         ["How many tricks do you need to win in Court Piece?", "Seven of the 13. The first team to reach 7 wins the deal."],

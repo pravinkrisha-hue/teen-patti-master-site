@@ -1,7 +1,12 @@
 import React from "react";
 import Link from "next/link";
+import RummyCalculator from "@/app/components/tools/RummyCalculator";
 
 const faqs = [
+  {
+    q: "Rummy में Ace के कितने points होते हैं?",
+    a: "13 card Indian rummy में बिना group वाला Ace 10 points का होता है, King, Queen और Jack की तरह। दूसरे rummy games में points अलग हो सकते हैं, इसलिए उस game के नियम देख लें।",
+  },
   {
     q: "Rummy में points कैसे गिने जाते हैं?",
     a: "Deal खत्म होने पर जीतने वाले के 0 points होते हैं। बाकी हर खिलाड़ी उन पत्तों को जोड़ता है जो किसी valid sequence या set में नहीं हैं: A, K, Q और J 10-10 points के, 2 से 10 नंबर वाले पत्ते अपने नंबर जितने, और joker 0। एक deal का total 80 पर रुकता है।",
@@ -145,6 +150,12 @@ export default function RummyPointsCalculationHindi() {
           एक deal में ज़्यादा से ज़्यादा <strong className="text-white">80 points</strong> लगते हैं। First drop 20, middle
           drop 40, और गलत show 80 points का होता है।
         </p>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Rummy points calculator और score sheet</h2>
+        <p>एक हाथ के बचे हुए पत्ते गिनें, फिर 2 से 6 खिलाड़ियों का total रखें। इसमें इसी guide के 13 card rummy वाले points हैं।</p>
+        <RummyCalculator lang="hi" />
       </section>
 
       <section className="space-y-4">

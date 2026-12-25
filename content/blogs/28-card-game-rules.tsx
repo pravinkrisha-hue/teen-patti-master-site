@@ -82,6 +82,7 @@ export default function TwentyEightCardGameRules() {
         },
       ]}
       faqs={[
+        ["Can you play 28 with 3 players?", "The standard game is for 4 players in two teams. Three people can fill the fourth seat with a computer player in an app."],
         ["Why is the game called 28?", "Because the point cards add up to 28: 12 from Jacks, 8 from 9s, 4 from Aces and 4 from 10s."],
         ["What is the minimum bid in 28?", "14. The first player must bid at least 14, unless they have no point cards and ask for a new deal."],
         ["Which card is highest in 28?", "The Jack, followed by 9, A, 10, K, Q, 8 and 7."],
