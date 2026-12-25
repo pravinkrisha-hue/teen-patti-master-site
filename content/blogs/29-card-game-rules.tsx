@@ -91,6 +91,9 @@ export default function TwentyNineCardGameRules() {
         },
       ]}
       faqs={[
+        ["Why is the 29 card game called 29?", "The cards add up to 28 points, and the older version gives 1 more point for the last trick, which makes 29."],
+        ["Can 3 players play the 29 card game?", "The standard game is for 4 players in two teams of two. Three people can fill the fourth seat with a computer player in an app."],
+        ["What is the seventh card rule in 29?", "It is an optional rule. Instead of choosing a trump suit from the first four cards, the highest bidder can let the seventh card dealt to them decide the trump."],
         ["How many cards are used in the 29 card game?", "32 cards: the 7, 8, 9, 10, Jack, Queen, King and Ace of all four suits. Each player gets 8."],
         ["Which is the highest card in 29?", "The Jack. The full order in every suit is J, 9, A, 10, K, Q, 8, 7."],
         ["How many points are in the 29 card game?", "The cards are worth 28 points: 12 from Jacks, 8 from 9s, 4 from Aces and 4 from 10s. Some tables add 1 for the last trick to make 29."],

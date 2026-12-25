@@ -3,7 +3,7 @@
 export const BLOG_TITLES: Record<string, string> = {
   "card-games-list": "Indian Card Games List: 18 Tash Games and Rules",
   "tash-game-list-hindi": "Tash Game Name List: ताश के 18 खेल और नियम (हिंदी)",
-  "call-break-rules": "Call Break Rules: How to Play, Call and Score",
+  "call-break-rules": "Call Break Rules, Scoring and Free Score Sheet",
   "call-break-kaise-khele": "Call Break Kaise Khele? नियम और Points (हिंदी)",
   "29-card-game-rules": "29 Card Game Rules: How to Play, Bid and Score",
   "29-card-game-kaise-khele": "29 Card Game Kaise Khele? नियम और Points (हिंदी)",
@@ -129,7 +129,7 @@ export const BLOG_TITLES: Record<string, string> = {
 export const BLOG_DESCRIPTIONS: Record<string, string> = {
   "card-games-list": "List of 18 popular Indian card games with players, goal and rules: Rummy, Teen Patti, Call Break, Court Piece, Mendikot, Satte pe Satta, Bhabhi, 28, 29 and more.",
   "tash-game-list-hindi": "ताश के 18 मशहूर खेलों के नाम, खिलाड़ी और नियम: Rummy, तीन पत्ती, Call Break, कोट पीस, मेंढीकोट, सत्ते पे सत्ता, भाभी, 28, 29। 2, 3 और 4 लोगों के लिए सही खेल चुनें।",
-  "call-break-rules": "Call Break rules for 4 players: 13 cards each, spades as trump, how to call, when you must play higher, and scoring with 0.1 for extra tricks, plus a worked example.",
+  "call-break-rules": "Call Break rules for 4 players: 13 cards each, spades as trump, how to call, when you must play higher, scoring with 0.1 for extra tricks, plus a free score sheet that adds up for you.",
   "call-break-kaise-khele": "Call Break कैसे खेलें: 13-13 पत्ते, हुकुम trump, call करने का तरीका, चाल के नियम, points की गिनती उदाहरण के साथ, और जीतने के 5 आसान टिप्स।",
   "29-card-game-rules": "29 card game rules for 4 players: 32 cards, Jack highest, card points (28 in all), bidding from 15 or 16, the hidden trump, the Pair and scoring with examples.",
   "29-card-game-kaise-khele": "29 (उनतीस) कैसे खेलें: 32 पत्ते, गुलाम सबसे बड़ा, पत्तों के 28 points, बोली लगाना, छुपा हुआ trump, Pair और scoring उदाहरण के साथ, और जीतने के 5 टिप्स।",

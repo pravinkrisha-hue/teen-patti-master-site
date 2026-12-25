@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/app/components/Breadcrumbs";
 import HandRankingVisual from "@/app/components/HandRankingVisual";
+import HandCompare from "@/app/components/tools/HandCompare";
 import { SITE_NAME, SITE_URL } from "@/app/siteTeam";
 import { SHARE_IMAGE } from "@/app/shareImage";
 import { PAGE_DATES } from "@/content/pageDates";
@@ -118,6 +119,12 @@ export default function HandRankingsChartHindiPage() {
             या पूरी{" "}
             <Link href="/blog/teen-patti-sequence-list" className="text-amber-400 underline">Teen Patti sequence list</Link> पढ़ें।
           </p>
+        </section>
+
+        <section className="space-y-3" aria-labelledby="which-hand-wins">
+          <h2 id="which-hand-wins" className="text-2xl sm:text-3xl font-bold text-white">कौन सा हाथ जीतेगा? दो हाथ जाँचें</h2>
+          <p>एक ही गड्डी से कोई भी दो हाथ चुनें। यह tool विजेता और उसकी वजह बताता है।</p>
+          <HandCompare lang="hi" />
         </section>
 
         <section className="space-y-3" aria-labelledby="faq">

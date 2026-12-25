@@ -8,6 +8,10 @@ const SLUG = "how-to-play-rummy";
 
 const faqs = [
   {
+    q: "What are the rules for 7 card rummy?",
+    a: "In basic 7 card rummy, each player gets 7 cards from one 52-card deck. On your turn you draw one card, lay down any set or run of three or more cards if you wish, and discard one. The first player to use up all their cards wins the round. Indian rummy is different: it uses 13 cards and needs a pure sequence.",
+  },
+  {
     q: "What are the rules of 13 card rummy?",
     a: "Each player gets 13 cards and draws and discards one card per turn. To declare, you need at least two sequences, one of them pure (no joker), and every other card in a valid sequence or set. Jokers can replace any card except inside a pure sequence, and cards left ungrouped count as points against you.",
   },

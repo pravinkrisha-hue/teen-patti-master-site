@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/app/components/Breadcrumbs";
 import HandRankingVisual from "@/app/components/HandRankingVisual";
+import HandCompare from "@/app/components/tools/HandCompare";
 import CopyBox from "@/app/components/tools/CopyBox";
 import { SITE_NAME, SITE_URL } from "@/app/siteTeam";
 import { SHARE_IMAGE } from "@/app/shareImage";
@@ -140,6 +141,12 @@ export default function HandRankingsChartPage() {
             <Link href="/blog/teen-patti-sequence-list-english" className="text-amber-400 underline">Teen Patti sequence list</Link>. हिंदी में:{" "}
             <Link href="/blog/teen-patti-sequence-list" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti sequence list (हिंदी)</Link>.
           </p>
+        </section>
+
+        <section className="space-y-3" aria-labelledby="which-hand-wins">
+          <h2 id="which-hand-wins" className="text-2xl sm:text-3xl font-bold text-white">Which Teen Patti hand wins? Check two hands</h2>
+          <p>Pick any two hands from one deck. The checker shows the winner and the reason, using the order on this page.</p>
+          <HandCompare />
         </section>
 
         <section className="space-y-3">

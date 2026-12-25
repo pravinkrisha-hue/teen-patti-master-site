@@ -1,4 +1,5 @@
 import RuleGuide from "@/app/components/RuleGuide";
+import CallBreakScore from "@/app/components/tools/CallBreakScore";
 
 export default function CallBreakKaiseKhele() {
   return (
@@ -11,6 +12,7 @@ export default function CallBreakKaiseKhele() {
       twin={{ href: "/blog/call-break-rules", label: "Call Break rules" }}
       answer="4 खिलाड़ियों को 13-13 पत्ते मिलते हैं। हर खिलाड़ी **call** करता है कि वह कितने हाथ जीतेगा। जिस रंग का पत्ता चला गया हो, वही रंग चलना होता है और हो सके तो बड़ा पत्ता चलना होता है। **हुकुम (♠) हमेशा trump है।** Call पूरी हुई तो उतने points और हर extra हाथ पर 0.1 मिलता है। Call पूरी नहीं हुई तो उतने points कटते हैं। 5 round के बाद सबसे ज़्यादा points वाला जीतता है।"
       facts={[["खिलाड़ी", "4, सब अकेले"], ["पत्ते", "52, सबको 13"], ["Trump", "हुकुम ♠"], ["Round", "5"]]}
+      tool={{ h: "Call Break score sheet और calculator", node: <CallBreakScore lang="hi" /> }}
       sections={[
         {
           h: "Call Break खेलने का तरीका",
@@ -78,6 +80,8 @@ export default function CallBreakKaiseKhele() {
         },
       ]}
       faqs={[
+        ["क्या 2 लोग Call Break खेल सकते हैं?", "असली game 4 खिलाड़ियों का है, क्योंकि 52 पत्ते 13-13 करके बाँटे जाते हैं। 2 लोग app में बाकी जगहों पर computer खिलाड़ी रखकर खेल सकते हैं, या rummy जैसा 2 लोगों वाला game चुन सकते हैं।"],
+        ["Call Break में points कैसे गिनते हैं?", "Call जितने या उससे ज़्यादा हाथ जीते तो call के points और हर extra हाथ का 0.1 मिलता है। कम जीते तो call के points कट जाते हैं। पाँचों round का score जोड़ लें।"],
         ["Call Break में कितने खिलाड़ी होते हैं?", "4 खिलाड़ी होते हैं और हर कोई अकेला खेलता है। सबको 13-13 पत्ते मिलते हैं।"],
         ["Call Break में trump कौन सा होता है?", "हुकुम (♠) हमेशा trump होता है। कोई भी हुकुम बाकी तीनों रंगों के हर पत्ते से बड़ा है।"],
         ["Call पूरी न हो तो क्या होता है?", "जितनी call की थी, उतने points कट जाते हैं। 4 की call पर 3 हाथ आए तो उस round का score -4 होगा।"],

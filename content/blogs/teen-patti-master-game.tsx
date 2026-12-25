@@ -48,6 +48,14 @@ const PAGE_FAQS: { q: string; a: string }[] = [
     "a": "It is the name players use for the high-stakes and VIP tables in Teen Patti Master, where experienced players compete with higher boot amounts. The strategy section above covers the habits that work there."
   },
   {
+    "q": "What is the strongest card in Teen Patti?",
+    "a": "The Ace is the highest single card, and three Aces (A-A-A) is the strongest hand. Suits have no rank, so all four Aces are equal."
+  },
+  {
+    "q": "How can I play 3 Patti without money?",
+    "a": "At home, give every player the same number of matchsticks, buttons or paper points and use them for the boot and bets. The rules stay the same, and whoever has the most points at the end wins."
+  },
+  {
     "q": "How does a side show work?",
     "a": "A seen player can ask the seen player just before them for a side show. If they accept, the two compare cards privately; the weaker hand folds and the stronger hand stays in the round."
   },

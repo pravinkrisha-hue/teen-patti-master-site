@@ -1,4 +1,5 @@
 import RuleGuide from "@/app/components/RuleGuide";
+import CallBreakScore from "@/app/components/tools/CallBreakScore";
 
 export default function CallBreakRules() {
   return (
@@ -10,6 +11,7 @@ export default function CallBreakRules() {
       twin={{ href: "/blog/call-break-kaise-khele", label: "Call Break कैसे खेलें (हिंदी गाइड)" }}
       answer="Four players get 13 cards each. Everyone **calls** the number of tricks they expect to win. You must follow the suit led and play a higher card if you can, and **spades are always trump**. Make your call and you score that number, plus 0.1 for each extra trick. Miss it and you lose the number you called. The highest total after five rounds wins."
       facts={[["Players", "4, no partners"], ["Cards", "52, 13 each"], ["Trump", "Spades ♠"], ["Length", "5 rounds"]]}
+      tool={{ h: "Call Break score sheet and calculator", node: <CallBreakScore /> }}
       sections={[
         {
           h: "How to play Call Break step by step",
@@ -77,6 +79,9 @@ export default function CallBreakRules() {
         },
       ]}
       faqs={[
+        ["Can two people play Call Break?", "The standard game needs 4 players, because all 52 cards are dealt 13 each. Two people can play in an app with computer players in the other seats, or pick a game made for two, such as rummy."],
+        ["What does Call Break mean?", "Your call is the number of tricks you promise to win. Falling short breaks the call, and you lose that many points."],
+        ["How do you calculate points in Call Break?", "If you win at least the number you called, score that number plus 0.1 for each extra trick. If you win fewer, subtract the number you called. Add the scores of all five rounds."],
         ["How many players can play Call Break?", "Call Break is made for 4 players, each playing alone. Everybody gets 13 of the 52 cards."],
         ["Which suit is trump in Call Break?", "Spades are always trump. Any spade beats any heart, diamond or club."],
         ["What happens if you do not make your call?", "You lose the number you called. If you call 4 and win 3 tricks, your score for the round is -4."],

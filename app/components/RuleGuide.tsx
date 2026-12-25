@@ -22,6 +22,7 @@ export type RuleGuideProps = {
   twin: { href: string; label: string };
   answer: string;
   facts: [label: string, value: string][];
+  tool?: { h: string; node: React.ReactNode };
   sections: { h: string; blocks: Block[] }[];
   faqs: [q: string, a: string][];
 };
@@ -92,7 +93,7 @@ function BlockView({ block }: { block: Block }) {
   );
 }
 
-export default function RuleGuide({ slug, hindi = false, badge, h1, intro, twin, answer, facts, sections, faqs }: RuleGuideProps) {
+export default function RuleGuide({ slug, hindi = false, badge, h1, intro, twin, answer, facts, tool, sections, faqs }: RuleGuideProps) {
   const t = hindi
     ? { answer: "सीधा जवाब", faq: "अक्सर पूछे जाने वाले सवाल", other: "Read in English:", foot: "यह गाइड सिर्फ नियम सीखने और मनोरंजन के लिए है।", more: "Responsible Gaming" }
     : { answer: "Short answer", faq: "Frequently asked questions", other: "हिंदी में पढ़ें:", foot: "This guide is for learning the rules and playing for fun.", more: "Responsible Gaming" };
@@ -140,6 +141,13 @@ export default function RuleGuide({ slug, hindi = false, badge, h1, intro, twin,
           {s.blocks.map((b, i) => <BlockView key={i} block={b} />)}
         </section>
       ))}
+
+      {tool && (
+        <section className="space-y-4">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white">{tool.h}</h2>
+          {tool.node}
+        </section>
+      )}
 
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">{t.faq}</h2>
