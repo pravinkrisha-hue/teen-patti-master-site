@@ -33,7 +33,7 @@ export default function HindiGamePage({ slug }: { slug: string }) {
             { name: hindi.meta.title, href: `/games/${slug}` },
           ]}
         />
-        <DownloadBar />
+        <DownloadBar hindi />
         <div lang="hi">
           <HindiPage />
         </div>

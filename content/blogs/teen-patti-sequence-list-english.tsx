@@ -29,6 +29,10 @@ const matchups: [string, string, string][] = [
 
 const faqs = [
   {
+    q: "What is a sequence in Teen Patti?",
+    a: "Three cards in a row that are not all the same suit, such as 7-8-9. It ranks third: below a Trail and a pure sequence, and above a colour.",
+  },
+  {
     q: "What is the highest sequence in Teen Patti?",
     a: "A-K-Q is the highest sequence. On most tables A-2-3 is the second highest, followed by K-Q-J and so on down to 4-3-2, the lowest.",
   },

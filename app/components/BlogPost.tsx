@@ -135,7 +135,7 @@ export default function BlogPost({ slug: rawSlug }: { slug: string }) {
         </div>
 
         {/* The one download link on this page */}
-        <DownloadBar />
+        <DownloadBar hindi={HINDI_SLUGS.has(slug)} />
 
         {/* Tame banaveli alag-alag file no content ahi render thashe */}
         {/* Hindi articles: mark the article text itself as Hindi */}

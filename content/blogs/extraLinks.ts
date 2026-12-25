@@ -32,7 +32,7 @@ export const EXTRA_LINKS: Record<string, ExtraLink[]> = {
   "how-to-play-rummy": [GAMES],
   "rummy-kaise-khele": [GAMES_HI],
   "teen-patti-vs-poker": [["/blog/how-to-play-poker", "How to play poker"]],
-  "teen-patti-vs-poker-hindi": [["/blog/poker-kaise-khele", "Poker कैसे खेलें"]],
+  "teen-patti-vs-poker-hindi": [["/blog/poker-kaise-khele", "Poker rules in Hindi"]],
   "teen-patti-ghar-par-kaise-khele": [GAMES_HI],
   "teen-patti-master-apk-download": [IPHONE],
   "teen-patti-master-download-guide": [IPHONE],

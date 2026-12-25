@@ -7,7 +7,7 @@ export default function PokerKaiseKhele() {
       hindi
       slug="poker-kaise-khele"
       badge="ताश के नियम"
-      h1="Poker Kaise Khele? नियम और hand ranking हिंदी में"
+      h1="Poker Rules in Hindi: Poker Kaise Khele? नियम और hand ranking"
       intro="इस गाइड में Texas Hold'em सिखाया गया है, जो poker का सबसे ज़्यादा खेला जाने वाला रूप है। चारों betting round, सभी 10 hands की ranking पत्तों की तस्वीरों के साथ, और check, call, raise जैसे शब्दों का मतलब यहाँ है।"
       twin={{ href: "/blog/how-to-play-poker", label: "How to play poker" }}
       answer="Texas Hold'em में हर खिलाड़ी को **2 अपने पत्ते** मिलते हैं और मेज़ पर **5 साझा पत्ते** खुलते हैं: पहले 3, फिर 1, फिर 1। इन 7 में से सबसे अच्छे **5 पत्तों** का हाथ बनता है। कुल 4 betting round होते हैं। Showdown में सबसे अच्छा हाथ जीतता है, या बाकी सब fold कर दें तो आखिरी बचा खिलाड़ी जीतता है।"

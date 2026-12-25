@@ -93,7 +93,7 @@ export default function HandRankingsChartPage() {
           <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">
             Free chart • Updated {updatedDay(UPDATED)}
           </span>
-          <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">Teen Patti Hand Rankings Chart</h1>
+          <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">Teen Patti Hands Ranking Chart: Highest to Lowest</h1>
           <p className="text-base sm:text-lg text-slate-400">
             All six Teen Patti hands from highest to lowest, with a card example of each and how often it is dealt out of
             22,100 possible hands. Trail is the best hand and High Card the lowest.

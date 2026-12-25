@@ -2,7 +2,7 @@
 // Last date each page's source changed (YYYY-MM-DD).
 export const PAGE_DATES: Record<string, string> = {
   "/": "2026-12-23",
-  "/hi": "2026-12-23",
+  "/hi": "2026-12-25",
   "/blog": "2026-12-23",
   "/about": "2026-11-19",
   "/contact": "2026-11-19",
@@ -12,7 +12,7 @@ export const PAGE_DATES: Record<string, string> = {
   "/terms": "2026-11-19",
   "/games": "2026-12-03",
   "/tools": "2026-12-09",
-  "/tools/hand-rankings-chart": "2026-12-23",
+  "/tools/hand-rankings-chart": "2026-12-25",
   "/tools/hand-rankings-chart-hindi": "2026-12-23",
   "/tools/teen-patti-variation-odds": "2026-12-22"
 };
@@ -46,7 +46,7 @@ export const BLOG_DATES: Record<string, string> = {
   "tash-game-list-hindi": "2026-12-23",
   "call-break-kaise-khele": "2026-12-22",
   "andar-bahar-kaise-khele": "2026-12-22",
-  "poker-kaise-khele": "2026-12-22",
+  "poker-kaise-khele": "2026-12-25",
   "ludo-kaise-khele": "2026-12-22",
   "teen-patti-gold-new-vs-old": "2026-12-01",
   "teen-patti-gold-new-vs-old-hindi": "2026-12-01",
@@ -101,7 +101,7 @@ export const BLOG_DATES: Record<string, string> = {
   "teen-patti-master-vs-teen-patti-star": "2026-12-22",
   "teen-patti-master-vs-teen-patti-star-hindi": "2026-11-26",
   "teen-patti-sequence-list": "2026-12-22",
-  "teen-patti-sequence-list-english": "2026-12-22",
+  "teen-patti-sequence-list-english": "2026-12-25",
   "teen-patti-master-login": "2026-11-18",
   "teen-patti-master-withdrawal": "2026-11-18",
   "teen-patti-master-iphone": "2026-12-22",
