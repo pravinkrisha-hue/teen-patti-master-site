@@ -58,7 +58,7 @@ export default function TeenPattiMasterVsRummyPage() {
       {
         "@type": "Article",
         "@id": "https://www.techtonis.com/blog/teen-patti-master-vs-rummy/#article",
-        "headline": "Teen Patti Master vs Rummy: Rules, Strategy & Cash Win Guide 2026",
+        "headline": "Teen Patti Master vs Rummy: Rules, Strategy & Cash Win Guide 2027",
         "description":
           "Indian Rummy vs Teen Patti Master in detail. Find out about card rules, mathematical strategies, bankroll security, cashout speeds and types of games.",
         "inLanguage": "en-US",
@@ -177,7 +177,7 @@ export default function TeenPattiMasterVsRummyPage() {
             </div>
 
             <h1 className="tpm-hero-heading" style={styles.heroTitle}>
-              Teen Patti Master <span style={{ color: "#f59e0b", fontStyle: "italic" }}>vs Rummy</span>: Rules, Strategy & Cash Win Guide 2026
+              Teen Patti Master <span style={{ color: "#f59e0b", fontStyle: "italic" }}>vs Rummy</span>: Rules, Strategy & Cash Win Guide 2027
             </h1>
             <p className="text-sm mt-2">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-vs-rummy-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Teen Patti vs Rummy हिंदी में</Link></p>
 

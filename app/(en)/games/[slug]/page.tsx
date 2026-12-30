@@ -28,7 +28,7 @@ export async function generateMetadata({
 
   const seoMeta: Record<string, { title: string; description: string }> = {
     "teen-patti-master": {
-      title: "Teen Patti Master Review 2026: Features, Game Modes & Rules",
+      title: "Teen Patti Master Review 2027: Features, Game Modes & Rules",
       description: "Teen Patti Master review: what the app offers, game modes, every hand ranking, how to install the APK, the ₹51 welcome bonus, payments and support.",
     },
     "teen-patti-gold": {
@@ -872,10 +872,10 @@ export default async function GameDetailPage({
           <article className="bg-[#051a12] border border-emerald-500/30 rounded-3xl p-6 sm:p-10 shadow-[0_0_40px_rgba(16,185,129,0.15)] space-y-8 text-emerald-100/90 leading-relaxed text-sm sm:text-base">
             <header className="space-y-3 border-b border-emerald-900/60 pb-6">
               <span className="text-[11px] font-black uppercase tracking-widest text-emerald-400 bg-emerald-950 border border-emerald-500/40 px-3.5 py-1 rounded-full inline-block">
-                Exclusive Skill Review &amp; Guide (2026)
+                Exclusive Skill Review &amp; Guide (2027)
               </span>
               <h1 className="text-2xl sm:text-4xl font-black text-emerald-300 leading-tight font-serif tracking-tight">
-                Rummy Circle Review 2026: 13-Card Rules and Tournaments
+                Rummy Circle Review 2027: 13-Card Rules and Tournaments
               </h1>
               {hiTwin && (<p className="text-sm text-slate-300">Hindi में पढ़ें:{" "}<Link href={`/games/${hiTwin}`} hrefLang="hi-IN" className="text-amber-400 underline">इस ऐप की हिंदी गाइड</Link></p>)}
               <p className="text-emerald-200/60 text-xs sm:text-sm">
@@ -1502,7 +1502,7 @@ export default async function GameDetailPage({
           <article className="space-y-8 text-purple-100/90 leading-relaxed text-sm sm:text-base">
             <header className="bg-gradient-to-br from-[#2a0e44] via-[#1a082c] to-[#0e0419] border-2 border-fuchsia-500/40 p-6 sm:p-10 rounded-3xl shadow-[0_0_40px_rgba(217,70,239,0.25)] space-y-4">
               <span className="text-[11px] font-black uppercase tracking-widest text-fuchsia-300 bg-fuchsia-950/80 border border-fuchsia-500/40 px-3.5 py-1 rounded-full inline-block">
-                Exclusive VIP Lounge &amp; Card Mastery Guide (2026 Edition)
+                Exclusive VIP Lounge &amp; Card Mastery Guide (2027 Edition)
               </span>
               <h1 className="text-2xl sm:text-4xl font-extrabold text-white leading-tight font-serif">
                 Teen Patti Star Review: VIP Tables, Free Chips and Card Strategy
@@ -1713,7 +1713,7 @@ export default async function GameDetailPage({
           <article className="space-y-8 text-emerald-100/90 leading-relaxed text-sm sm:text-base">
             <header className="bg-gradient-to-br from-[#063318] via-[#042411] to-[#02150a] border-2 border-emerald-400/50 p-6 sm:p-10 rounded-3xl shadow-[0_0_40px_rgba(16,185,129,0.3)] space-y-4">
               <span className="text-[11px] font-black uppercase tracking-widest text-emerald-300 bg-emerald-950/80 border border-emerald-400/40 px-3.5 py-1 rounded-full inline-block">
-                Casino, Slots &amp; Card Hub (2026 Guide)
+                Casino, Slots &amp; Card Hub (2027 Guide)
               </span>
               <h1 className="text-2xl sm:text-4xl font-extrabold text-white leading-tight font-serif">
                 Yono Games Review: Casino Slots, Jackpots &amp; Teen Patti Tables Explained

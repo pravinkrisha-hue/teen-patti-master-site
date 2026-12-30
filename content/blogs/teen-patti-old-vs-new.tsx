@@ -207,7 +207,7 @@ export default function TeenPattiMasterPage() {
 
           {/* H1 Heading */}
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight font-serif tracking-tight text-center sm:text-left">
-            Teen Patti Master New Version 2026 vs Old Version: What&apos;s New and Which to Install
+            Teen Patti Master New Version 2027 vs Old Version: What&apos;s New and Which to Install
           </h1>
           <p className="text-sm mt-2">Hindi में पढ़ें:{" "}<Link href="/blog/teen-patti-master-old-vs-new-hindi" hrefLang="hi-IN" className="text-amber-400 underline">Old vs new version हिंदी में पढ़ें</Link></p>
 

@@ -141,7 +141,7 @@ export default function OfflineModeArticle() {
           {/* Badges */}
           <div className="flex flex-wrap justify-center items-center gap-2 pt-2 border-t border-amber-900/60">
             <span className="text-[11px] font-black uppercase tracking-widest text-amber-300 bg-amber-950/80 border border-amber-500/40 px-3.5 py-1 rounded-full inline-flex items-center gap-1.5">
-              <span>📶</span> Zero Data Mode • 2026 Edition
+              <span>📶</span> Zero Data Mode • 2027 Edition
             </span>
             <span className="text-[11px] font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-3 py-1 rounded-full inline-flex items-center gap-1">
               <span>🤖</span> Advanced AI Practice Bots

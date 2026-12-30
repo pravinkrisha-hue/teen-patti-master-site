@@ -92,7 +92,7 @@ const fixes = [
 
 const faqs = [
   {
-    q: "क्या 2026 में Teen Patti Gold old version खेल सकते हैं?",
+    q: "क्या 2027 में Teen Patti Gold old version खेल सकते हैं?",
     a: "पुरानी APK files archive में मिल जाती हैं, पर ज़्यादातर पुराने builds को game servers अब support नहीं करते। इनमें disconnect, कम variations और पुरानी security जैसी दिक्कतें आती हैं। इसलिए नए version पर upgrade करना या Teen Patti Master जैसे modern app पर खेलना बेहतर है।",
   },
   {

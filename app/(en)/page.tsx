@@ -574,7 +574,7 @@ export default function Home() {
               "@type": "WebPage",
               "@id": "https://www.techtonis.com/#webpage",
               "url": "https://www.techtonis.com",
-              "name": "Teen Patti Master APK Download: New Version 2026 Guide",
+              "name": "Teen Patti Master APK Download: New Version 2027 Guide",
               "isPartOf": { "@id": "https://www.techtonis.com/#website" },
               "about": {
                 "@type": "SoftwareApplication",
@@ -627,7 +627,7 @@ export default function Home() {
       {/* 2. Hero Section */}
       <section className="text-center py-12 px-4 bg-gradient-to-b from-slate-900 to-slate-950">
         <h1 className="text-4xl md:text-6xl font-extrabold text-amber-400 mb-4 drop-shadow-md">
-          Teen Patti Master APK Download: New Version 2026, Rules &amp; Bonus
+          Teen Patti Master APK Download: New Version 2027, Rules &amp; Bonus
         </h1>
         <p className="text-gray-100 text-base md:text-lg max-w-2xl mx-auto mb-8">
           Your complete Teen Patti Master guide: download and install the latest APK, learn the rules and hand rankings in English or Hindi, and get clear answers on bonus, login and withdrawal questions.
@@ -780,7 +780,7 @@ export default function Home() {
         {/* Main Pillar Header */}
         <div className="space-y-4">
           <span className="text-xs font-black uppercase tracking-widest text-amber-400 bg-amber-400/10 border border-amber-400/20 px-3.5 py-1.5 rounded-full inline-block">
-            Updated 2026 Guide
+            Updated 2027 Guide
           </span>
           <h2 className="text-3xl sm:text-5xl font-extrabold text-white leading-tight">
             Teen Patti Master APK Download: <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-yellow-200">The Complete Guide &amp; Latest Version</span>
