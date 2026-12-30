@@ -18,7 +18,7 @@ export const PAGE_DATES: Record<string, string> = {
 };
 
 export const BLOG_DATES: Record<string, string> = {
-  "card-games-list": "2026-12-23",
+  "card-games-list": "2026-12-30",
   "call-break-rules": "2026-12-25",
   "29-card-game-rules": "2026-12-25",
   "court-piece-rules": "2026-12-26",
@@ -40,10 +40,12 @@ export const BLOG_DATES: Record<string, string> = {
   "28-card-game-kaise-khele": "2026-12-26",
   "bhabhi-card-game-kaise-khele": "2026-12-23",
   "2-logon-ke-liye-tash-ke-khel": "2026-12-23",
+  "playing-cards-names": "2026-12-30",
+  "tash-ke-patte-ke-naam": "2026-12-30",
   "andar-bahar-rules": "2026-12-26",
   "how-to-play-poker": "2026-12-22",
   "ludo-rules": "2026-12-26",
-  "tash-game-list-hindi": "2026-12-23",
+  "tash-game-list-hindi": "2026-12-30",
   "call-break-kaise-khele": "2026-12-25",
   "andar-bahar-kaise-khele": "2026-12-22",
   "poker-kaise-khele": "2026-12-25",
@@ -167,6 +169,8 @@ export const BLOG_PUBLISHED: Record<string, string> = {
   "28-card-game-kaise-khele": "2026-12-23",
   "bhabhi-card-game-kaise-khele": "2026-12-23",
   "2-logon-ke-liye-tash-ke-khel": "2026-12-23",
+  "playing-cards-names": "2026-12-30",
+  "tash-ke-patte-ke-naam": "2026-12-30",
   "andar-bahar-rules": "2026-12-22",
   "how-to-play-poker": "2026-12-22",
   "ludo-rules": "2026-12-22",

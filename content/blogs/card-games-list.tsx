@@ -73,6 +73,7 @@ export default function CardGamesList() {
               "There are 26 red and 26 black cards, and 12 picture cards: 4 Kings, 4 Queens and 4 Jacks.",
               "The Ace is the highest card in most Indian games.",
             ] },
+            { p: "See every card with its picture and Hindi name in our [playing cards names guide](/blog/playing-cards-names)." },
           ],
         },
       ]}

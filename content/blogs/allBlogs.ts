@@ -113,6 +113,8 @@ import BhabhiCardGameRules from "./bhabhi-card-game-rules";
 import BhabhiCardGameKaiseKhele from "./bhabhi-card-game-kaise-khele";
 import CardGamesForTwoPlayers from "./card-games-for-2-players";
 import DoLogonKeLiyeTashKeKhel from "./2-logon-ke-liye-tash-ke-khel";
+import PlayingCardsNames from "./playing-cards-names";
+import TashKePatteKeNaam from "./tash-ke-patte-ke-naam";
 import AndarBaharRules from "./andar-bahar-rules";
 import AndarBaharKaiseKhele from "./andar-bahar-kaise-khele";
 import HowToPlayPoker from "./how-to-play-poker";
@@ -243,6 +245,8 @@ export const myArticles: Record<string, any> = {
   "bhabhi-card-game-kaise-khele": BhabhiCardGameKaiseKhele,
   "card-games-for-2-players": CardGamesForTwoPlayers,
   "2-logon-ke-liye-tash-ke-khel": DoLogonKeLiyeTashKeKhel,
+  "playing-cards-names": PlayingCardsNames,
+  "tash-ke-patte-ke-naam": TashKePatteKeNaam,
   "andar-bahar-rules": AndarBaharRules,
   "andar-bahar-kaise-khele": AndarBaharKaiseKhele,
   "how-to-play-poker": HowToPlayPoker,

@@ -256,6 +256,7 @@ export default function HindiPillarPage() {
             <li><Link href="/blog/28-card-game-kaise-khele" className="text-amber-300 hover:underline">28 Card Game कैसे खेलें</Link></li>
             <li><Link href="/blog/bhabhi-card-game-kaise-khele" className="text-amber-300 hover:underline">भाभी (Getaway) कैसे खेलें</Link></li>
             <li><Link href="/blog/2-logon-ke-liye-tash-ke-khel" className="text-amber-300 hover:underline">2 लोगों के लिए ताश के खेल</Link></li>
+            <li><Link href="/blog/tash-ke-patte-ke-naam" className="text-amber-300 hover:underline">ताश के 52 पत्तों के नाम</Link></li>
             <li><Link href="/blog/andar-bahar-kaise-khele" className="text-amber-300 hover:underline">Andar Bahar कैसे खेलें</Link></li>
             <li><Link href="/blog/poker-kaise-khele" className="text-amber-300 hover:underline">Poker कैसे खेलें: hand ranking</Link></li>
             <li><Link href="/blog/ludo-kaise-khele" className="text-amber-300 hover:underline">Ludo कैसे खेलें: नियम और टिप्स</Link></li>

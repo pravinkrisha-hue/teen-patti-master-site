@@ -6,6 +6,8 @@ const CYBER = "https://cybercrime.gov.in/";
 const PAGAT_TEEN_PATTI = "https://www.pagat.com/vying/teen_patti.html";
 const PAGAT_BRAG = "https://www.pagat.com/vying/brag.html";
 const BRITANNICA_BRAG = "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Brag";
+const WIKI_DECK = "https://en.wikipedia.org/wiki/Standard_52-card_deck";
+const WIKI_FACE = "https://en.wikipedia.org/wiki/Face_card";
 
 const SOURCES = {
   act: {
@@ -47,6 +49,16 @@ const SOURCES = {
     href: BRITANNICA_BRAG,
     en: "Brag and Primero history (Encyclopædia Britannica, 1911)",
     hi: "Brag और Primero का इतिहास (Encyclopædia Britannica, 1911)",
+  },
+  deck: {
+    href: WIKI_DECK,
+    en: "Standard 52-card deck: suits, ranks and court cards (Wikipedia)",
+    hi: "52 पत्तों की गड्डी: suits, ranks और court cards, English (Wikipedia)",
+  },
+  faceCard: {
+    href: WIKI_FACE,
+    en: "Face cards: Jack, Queen and King (Wikipedia)",
+    hi: "Face cards: Jack, Queen और King, English (Wikipedia)",
   },
 } as const;
 
