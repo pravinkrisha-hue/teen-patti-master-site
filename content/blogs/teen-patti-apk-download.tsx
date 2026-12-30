@@ -1,3 +1,4 @@
+import Sources from "@/content/Sources";
 import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Image from "next/image";
@@ -374,6 +375,8 @@ export default function TeenPattiMasterApkSafeOrFake() {
           ))}
         </div>
       </section>
+
+      <Sources ids={["act", "tax", "pibHelpline", "cyber"]} />
 
       <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
         <p>

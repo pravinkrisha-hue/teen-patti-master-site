@@ -1,3 +1,4 @@
+import Sources from "@/content/Sources";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -199,6 +200,8 @@ export default function TeenPattiVsPokerHindi() {
           ))}
         </div>
       </section>
+
+      <Sources lang="hi" ids={["teenPatti", "brag"]} />
 
       <p className="text-sm text-slate-400">
         दोनों खेलों का असली मज़ा दोस्तों और परिवार के साथ आता है। भारत में कानूनी स्थिति जानने के लिए{" "}

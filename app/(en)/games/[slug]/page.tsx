@@ -1,3 +1,4 @@
+import Sources from "@/content/Sources";
 import { GAME_FAQS } from "@/content/gameFaqs";
 import { GAME_GUIDES } from "@/content/gameGuides";
 import Image from "next/image";
@@ -686,6 +687,7 @@ export default async function GameDetailPage({
                 <Link href="/blog/is-teen-patti-master-legal" className="text-amber-400 underline font-semibold">PROGA 2025 legal guide</Link>{" "}
                 explains the current position, state rules and tax on winnings.
               </p>
+              <Sources inline ids={["act", "pib"]} />
             </section>
 
             <section id="support" className="space-y-3 pt-4">

@@ -1,3 +1,4 @@
+import Sources from "@/content/Sources";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -170,6 +171,8 @@ export default function TeenPattiHistoryHindi() {
           ))}
         </div>
       </section>
+
+      <Sources lang="hi" ids={["teenPatti", "brag", "britannica"]} />
 
       <p className="text-xs text-slate-400">
         18+ के लिए। अपना बजट तय करके खेलें। हमारा{" "}

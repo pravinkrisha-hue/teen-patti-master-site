@@ -56,7 +56,13 @@ const faqs = [
   },
   {
     q: "क्या भारत में ये games खेलना legal है?",
-    a: "Skill, strategy और समझ वाले online games के नियम हर राज्य में अलग हैं। किसी भी pay-to-play feature से पहले अपने राज्य के online gaming नियम एक बार देख लें।",
+    a: "भारत का Promotion and Regulation of Online Gaming Act, 2025 (PROGA) पूरे देश में online money games पर रोक लगाता है, चाहे game skill का हो, chance का या दोनों का। Free-chip, offline और social play, जिसमें पैसा नहीं लगता, इस रोक से बाहर हैं। पूरी जानकारी और official sources हमारी PROGA 2025 हिंदी गाइड में हैं।",
+    linked: (
+      <>
+        भारत का Promotion and Regulation of Online Gaming Act, 2025 (PROGA) पूरे देश में online money games पर रोक लगाता है, चाहे game skill का हो, chance का या दोनों का। Free-chip, offline और social play, जिसमें पैसा नहीं लगता, इस रोक से बाहर हैं। पूरी जानकारी और official sources हमारी{" "}
+        <Link href="/blog/is-teen-patti-master-legal-hindi" className="text-amber-400 underline">PROGA 2025 हिंदी गाइड</Link> में हैं।
+      </>
+    ),
   },
   {
     q: "Round के बीच internet कट जाए तो क्या होता है?",
@@ -346,7 +352,7 @@ export default function TeenPattiMasterVsYonoGameHindi() {
           {faqs.map((f) => (
             <div key={f.q} className="bg-slate-900/60 p-5 rounded-xl border border-slate-800">
               <h3 className="font-semibold text-white mb-1">{f.q}</h3>
-              <p className="text-sm text-slate-400">{f.a}</p>
+              <p className="text-sm text-slate-400">{f.linked ?? f.a}</p>
             </div>
           ))}
         </div>

@@ -1,3 +1,4 @@
+import Sources from "@/content/Sources";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -223,6 +224,8 @@ export default function HindiPillarPage() {
             ))}
           </div>
         </section>
+
+        <Sources lang="hi" ids={["act", "tax"]} />
 
         <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
           <p>

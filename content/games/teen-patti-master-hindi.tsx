@@ -1,3 +1,4 @@
+import Sources from "@/content/Sources";
 import React from "react";
 import Link from "next/link";
 
@@ -313,6 +314,7 @@ export default function TeenPattiMasterGameHindi() {
           </Link>{" "}
           पढ़ें।
         </p>
+        <Sources inline lang="hi" ids={["act", "pib"]} />
       </section>
 
       <section className="space-y-4">

@@ -1,3 +1,4 @@
+import Sources from "@/content/Sources";
 import React from "react";
 import Link from "next/link";
 
@@ -167,6 +168,8 @@ export default function TeenPattiMasterWithdrawalHindi() {
           ))}
         </div>
       </section>
+
+      <Sources lang="hi" ids={["tax"]} />
 
       <p className="text-xs text-slate-400">
         18+ के लिए। अपना बजट तय करके खेलें। हमारा{" "}

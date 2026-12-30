@@ -1,3 +1,4 @@
+import Sources from "@/content/Sources";
 import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Image from "next/image";
@@ -198,6 +199,8 @@ export default function TeenPattiVsPoker() {
           ))}
         </div>
       </section>
+
+      <Sources ids={["teenPatti", "brag", "pib"]} />
 
       <p className="text-sm text-slate-400">
         Both games are best enjoyed without money at stake. Online money games are banned in India under the 2025 Online Gaming

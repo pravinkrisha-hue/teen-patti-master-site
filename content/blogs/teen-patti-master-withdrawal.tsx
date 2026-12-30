@@ -1,3 +1,4 @@
+import Sources from "@/content/Sources";
 import { BLOG_DATES } from "@/content/pageDates";
 import React from "react";
 import Image from "next/image";
@@ -242,6 +243,8 @@ export default function TeenPattiMasterWithdrawal() {
           </p>
         </div>
       </section>
+
+      <Sources ids={["tax", "pibHelpline", "cyber"]} />
     </article>
   );
 }

@@ -104,7 +104,7 @@ export default function TeenPattiMasterVsYonoGame() {
             "name": "Is it legal to play these games in India?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Games requiring skill, strategy and judgement are governed by different laws depending on the state. Players should always check the laws of their state for internet-based games before engaging with any pay to play features.",
+              "text": "India's Promotion and Regulation of Online Gaming Act, 2025 (PROGA) bans online money games across India, whether they are based on skill, chance or both. Free-chip, offline and social play, with no money at stake, is outside that ban. Our PROGA 2025 legal guide has the details and official sources.",
             },
           },
           {
@@ -490,7 +490,7 @@ export default function TeenPattiMasterVsYonoGame() {
             </div>
             <div style={styles.faqCard}>
               <h3 style={styles.faqQ}>Q4. Is it legal to play these games in India?</h3>
-              <p style={styles.faqA}>Games requiring skill, strategy and judgement are governed by different laws depending on the state. Players should always check the laws of their state for internet-based games before engaging with any pay to play features.</p>
+              <p style={styles.faqA}>India&apos;s Promotion and Regulation of Online Gaming Act, 2025 (PROGA) bans online money games across India, whether they are based on skill, chance or both. Free-chip, offline and social play, with no money at stake, is outside that ban. Our <Link href="/blog/is-teen-patti-master-legal" className="text-amber-400 underline">PROGA 2025 legal guide</Link> has the details and official sources.</p>
             </div>
             <div style={styles.faqCard}>
               <h3 style={styles.faqQ}>Q5. What happens if a card table falls out in the middle of the round?</h3>
