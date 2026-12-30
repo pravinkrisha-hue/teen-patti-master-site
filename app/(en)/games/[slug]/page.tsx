@@ -1062,7 +1062,7 @@ export default async function GameDetailPage({
                 Step-by-Step Installation Guide
               </h2>
               <ol className="list-decimal list-inside space-y-3 text-sm sm:text-base text-slate-300">
-                <li>Download Junglee Rummy from its developer&apos;s own website or app store. (The button on this page installs Teen Patti Master.)</li>
+                <li>Download Junglee Rummy from its developer&apos;s own website or app store.</li>
                 <li>Open your device <strong>Settings &gt; Security</strong> and enable <strong>&quot;Install from Unknown Sources&quot;</strong>.</li>
                 <li>Locate the file in your downloads folder and tap to complete installation.</li>
                 <li>Register using your valid 10-digit mobile number and verify via OTP.</li>
@@ -1287,7 +1287,7 @@ export default async function GameDetailPage({
                 How to Install an App on an Android Phone?
               </h2>
               <ol className="list-decimal list-inside space-y-2 text-slate-300">
-                <li>Download PokerStars India from its developer&apos;s own website or app store. (The button on this page installs Teen Patti Master.)</li>
+                <li>Download PokerStars India from its developer&apos;s own website or app store.</li>
                 <li>Go to mobile settings and enable the <strong>&quot;Install from Unknown Sources&quot;</strong> permission.</li>
                 <li>Locate the APK file in your Downloads folder and proceed with the installation.</li>
                 <li>Register your mobile number, enter OTP and setup your profile.</li>
@@ -1464,7 +1464,7 @@ export default async function GameDetailPage({
               </h2>
               <p className="text-xs text-orange-200">Follow these simple steps to download and install the app:</p>
               <ol className="list-decimal list-inside space-y-2 text-orange-200 text-xs sm:text-sm">
-                <li>Download WinZO Games from its developer&apos;s own website or app store. (The button on this page installs Teen Patti Master.)</li>
+                <li>Download WinZO Games from its developer&apos;s own website or app store.</li>
                 <li>Your browser may show a <strong>&quot;File might be harmful&quot;</strong> warning; tap <strong>Download Anyway</strong>.</li>
                 <li>Open Phone <strong>Settings &gt; Security</strong> and turn on the permission of <strong>&quot;Install Unknown Apps&quot;</strong>.</li>
                 <li>Open the APK file from your Downloads folder and tap Install.</li>
@@ -1685,7 +1685,7 @@ export default async function GameDetailPage({
                 How to Download &amp; Install Teen Patti Star APK
               </h2>
               <ol className="list-decimal list-inside space-y-2 text-purple-200 text-xs sm:text-sm">
-                <li>Download Teen Patti Star from its developer&apos;s own website or app store. (The button on this page installs Teen Patti Master.)</li>
+                <li>Download Teen Patti Star from its developer&apos;s own website or app store.</li>
                 <li>When prompted with <strong>&quot;File might be harmful&quot;</strong>, tap <strong>Download Anyway</strong>.</li>
                 <li>Go to phone <strong>Settings &gt; Security</strong> and toggle ON <strong>&quot;Install Unknown Apps&quot;</strong>.</li>
                 <li>Locate the downloaded 42 MB APK in your Downloads folder and tap <strong>Install</strong>.</li>
@@ -1840,7 +1840,7 @@ export default async function GameDetailPage({
                 How to Download &amp; Install Yono Games APK
               </h2>
               <ol className="list-decimal list-inside space-y-2 text-emerald-200 text-xs sm:text-sm">
-                <li>Download Yono Games from its developer&apos;s own website or app store. (The button on this page installs Teen Patti Master.)</li>
+                <li>Download Yono Games from its developer&apos;s own website or app store.</li>
                 <li>If prompted with <strong>&quot;File might be harmful&quot;</strong>, tap <strong>Download Anyway</strong>.</li>
                 <li>Go to phone <strong>Settings &gt; Security</strong> and enable <strong>&quot;Install Unknown Apps&quot;</strong>.</li>
                 <li>Locate the 58 MB installer in your Downloads folder and tap <strong>Install</strong>.</li>

@@ -61,7 +61,7 @@ const safetyRules = [
 const faqs = [
   {
     q: "Teen Patti Vungo APK कैसे download और install करें?",
-    a: "Vungo को उसके developer की अपनी website से download करें। फ़ाइल पूरी होने पर APK खोलें, Android पूछे तो अपने browser को install की अनुमति दें और Install पर tap करें। इस पेज का button Teen Patti Master install करता है; install के बाद उसमें मोबाइल नंबर bind करें ताकि account save हो जाए और शुरुआती bonus मिल जाए।",
+    a: "Vungo को उसके developer की अपनी website से download करें। फ़ाइल पूरी होने पर APK खोलें, Android पूछे तो अपने browser को install की अनुमति दें और Install पर tap करें। Install के बाद ऐप में मोबाइल नंबर bind करें ताकि account save हो जाए और शुरुआती bonus मिल जाए।",
   },
   {
     q: "Mobile binding के समय SMS OTP नहीं आ रहा, क्या करें?",

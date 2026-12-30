@@ -202,10 +202,7 @@ export default function TeenPattiMasterVsGoldPage() {
                 Lightweight app with quick 3 Patti tables and UPI cashouts.
               </p>
               
-              {/* Compact Download Button */}
-              <span className="text-[11px] text-emerald-400 font-semibold flex items-center gap-1">
-                <span>📥</span> Download link
-              </span>
+              <Link href="/games/teen-patti-master" className="text-sm text-amber-400 font-semibold underline">Read the Teen Patti Master review</Link>
             </div>
           </div>
 

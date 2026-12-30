@@ -51,7 +51,7 @@ export const metadata: Metadata = {
 const PAGE_FAQS: { q: string; a: string }[] = [
   {
     "q": "How do I download and install the Teen Patti Vungo APK?",
-    "a": "Download Vungo from its developer's own website. Open the APK file once it finishes, allow installs from your browser when Android asks, and tap Install. The button on this page installs Teen Patti Master; after installing, bind your mobile number there to save your account and claim the starter bonus."
+    "a": "Download Vungo from its developer's own website. Open the APK file once it finishes, allow installs from your browser when Android asks, and tap Install. After installing, bind your mobile number in the app to save your account and claim the starter bonus."
   },
   {
     "q": "What should I do if the SMS OTP does not arrive during mobile binding?",
@@ -301,7 +301,7 @@ export default function TeenPattiMasterVungoSafeBonus() {
                 <div className="bg-white p-5 rounded-2xl border border-[#cbd5e1] shadow-sm">
                   <h3 className="font-bold text-[#0f172a]">Q1: How do I download and install the Teen Patti Vungo APK?</h3>
                   <p className="text-xs sm:text-sm text-[#475569] mt-1">
-                    Download Vungo from its developer&apos;s own website. Open the APK file once it finishes, allow installs from your browser when Android asks, and tap Install. The button on this page installs Teen Patti Master; after installing, bind your mobile number there to save your account and claim the starter bonus.
+                    Download Vungo from its developer&apos;s own website. Open the APK file once it finishes, allow installs from your browser when Android asks, and tap Install. After installing, bind your mobile number in the app to save your account and claim the starter bonus.
                   </p>
                 </div>
 
