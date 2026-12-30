@@ -92,8 +92,7 @@ export default function JungleeRummyGameHindi() {
           और शुरुआत के लिए काम की बातें आसान हिंदी में समझाएँगे।
         </p>
         <p className="text-sm bg-slate-900/70 border border-slate-800 rounded-xl p-4">
-          <strong className="text-amber-300">ध्यान दें:</strong> इस पेज का download button Teen Patti Master install करता है,
-          जो एक अलग 3 पत्ती गेम है। हम Junglee Rummy distribute नहीं करते। Junglee Rummy को सिर्फ़ उसके developer की
+          <strong className="text-amber-300">ध्यान दें:</strong> यह Junglee Rummy की स्वतंत्र गाइड है। Junglee Rummy को सिर्फ़ उसके developer की
           official website या app store से download करें।
         </p>
         <p className="text-sm">

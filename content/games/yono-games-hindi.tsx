@@ -108,8 +108,7 @@ export default function YonoGamesGameHindi() {
           game categories, download का सही तरीका और दोनों ऐप्स के बीच का फ़र्क आसान भाषा में समझाती है।
         </p>
         <p className="text-sm text-amber-300">
-          ध्यान दें: इस पेज का download button Teen Patti Master install करता है, जो एक अलग 3 पत्ती गेम है। हम Yono Games
-          distribute नहीं करते, इसलिए इसे सिर्फ़ इसके developer की official website या app store से ही download करें।
+          ध्यान दें: यह Yono Games की स्वतंत्र गाइड है। इसे सिर्फ़ इसके developer की official website या app store से ही download करें।
         </p>
         <p className="text-sm">
           Read in English:{" "}
@@ -225,7 +224,7 @@ export default function YonoGamesGameHindi() {
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">ऐप download और install के कदम</h2>
         <p>
-          इस पेज का download button Teen Patti Master install करता है, इसलिए Yono Games के लिए सीधे इसके developer
+          Yono Games के लिए सीधे इसके developer
           की official website या app store का इस्तेमाल करें। इंस्टॉल करने के कदम नीचे दिए गए हैं:
         </p>
         <ol className="space-y-2 list-decimal pl-6">

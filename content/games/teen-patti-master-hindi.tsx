@@ -48,7 +48,7 @@ const handDetails = [
 ];
 
 const installSteps = [
-  "APK download करें: इस पेज या होमपेज पर download button दबाएँ।",
+  "APK download करें: APK फ़ाइल ऐप की अपनी website से लें।",
   "Download की अनुमति दें: browser पर File might be harmful संदेश दिखे, तो Download anyway दबाएँ। Android Google Play के बाहर की हर APK फ़ाइल पर यही संदेश दिखाता है।",
   "Install की अनुमति दें: Settings &gt; Security &amp; Privacy &gt; Install Unknown Apps में जाकर अपने browser या file manager के लिए इसे चालू करें।",
   "Install करें: Downloads folder खोलें, APK फ़ाइल दबाएँ और Install करें।",
@@ -86,7 +86,7 @@ const faqs = [
   },
   {
     q: "Teen Patti Master किन फ़ोन पर चलता है?",
-    a: "Android 5.0 और उससे ऊपर वाले फ़ोन पर, budget phones सहित। ऐप लगभग 45-50 MB का है। iPhone पर download बटन इसका App Store पेज खोलता है।",
+    a: "Android 5.0 और उससे ऊपर वाले फ़ोन पर, budget phones सहित। ऐप लगभग 45-50 MB का है। iPhone पर यह अपने App Store पेज से install होता है।",
   },
   {
     q: "₹51 bonus कैसे claim करें?",
@@ -139,7 +139,7 @@ export default function TeenPattiMasterGameHindi() {
           modes हैं।
         </p>
         <p className="text-sm sm:text-base text-slate-400">
-          ध्यान दें: इस पेज का download button Teen Patti Master का APK file देता है। नीचे की जानकारी इसी ऐप के बारे में है।
+          यह Teen Patti Master की स्वतंत्र हिंदी गाइड है। नीचे की जानकारी इसी ऐप के बारे में है।
         </p>
         <p className="text-sm">
           Read in English:{" "}
@@ -261,7 +261,7 @@ export default function TeenPattiMasterGameHindi() {
             <li key={`install-${i}`}>{s}</li>
           ))}
         </ol>
-        <p>iPhone पर download बटन ऐप का App Store पेज खोलता है; वहाँ Get दबाकर install करें। पूरा तरीका हमारी <Link href="/blog/teen-patti-master-iphone-hindi" className="text-amber-400 underline">iPhone हिंदी गाइड</Link> में है।</p>
+        <p>iPhone पर ऐप का App Store पेज खोलें और Get दबाकर install करें। पूरा तरीका हमारी <Link href="/blog/teen-patti-master-iphone-hindi" className="text-amber-400 underline">iPhone हिंदी गाइड</Link> में है।</p>
       </section>
 
       <section className="space-y-4">

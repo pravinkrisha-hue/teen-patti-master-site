@@ -37,7 +37,7 @@ const PAGE_FAQS: { q: string; a: string }[] = [
   },
   {
     "q": "How do I download the latest version?",
-    "a": "Click the Download button at the top of this guide to visit the download portal directly."
+    "a": "Get the latest APK from the app's own website and install it over your current version. Bind your mobile number first so your account stays saved."
   },
   {
     "q": "How do I play Teen Patti Master online with other players?",
@@ -402,7 +402,7 @@ export default function TeenPattiMasterGameArticle() {
             <div className="bg-slate-900/60 p-5 rounded-xl border border-slate-800">
               <h3 className="font-semibold text-white mb-1">Q2: How do I download the latest version?</h3>
               <p className="text-sm text-slate-400">
-                Click the Download button at the top of this guide to visit the download portal directly.
+                Get the latest APK from the app&apos;s own website and install it over your current version. Bind your mobile number first so your account stays saved.
               </p>
             </div>
             <div className="bg-slate-900/60 p-5 rounded-xl border border-slate-800">

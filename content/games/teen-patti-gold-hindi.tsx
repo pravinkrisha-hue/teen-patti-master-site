@@ -67,8 +67,7 @@ export default function TeenPattiGoldGameHindi() {
           variations मिलते हैं और app को सुरक्षित तरीके से कैसे लें।
         </p>
         <p className="bg-slate-900/70 border border-slate-800 rounded-xl p-4 text-sm sm:text-base">
-          <strong className="text-amber-300">ध्यान दें:</strong> इस पेज का download button Teen Patti Master install करता है, जो एक
-          अलग 3 पत्ती गेम है। Teen Patti Gold को सिर्फ़ उसके developer की official website या app store से download करें।
+          <strong className="text-amber-300">ध्यान दें:</strong> यह Teen Patti Gold की स्वतंत्र गाइड है। Teen Patti Gold को सिर्फ़ उसके developer की official website या app store से download करें।
         </p>
         <p className="text-sm">
           Read in English:{" "}

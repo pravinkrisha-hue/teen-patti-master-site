@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     q: "Can I install Teen Patti Master on an iPhone?",
-    a: "Yes. On an iPhone, tap the download button and it opens the app's App Store page, where you tap Get. The APK file is only for Android; iPhones install apps from the App Store, so skip any site offering an \"iOS APK\".",
+    a: "Yes. On an iPhone, open the app's App Store page and tap Get. The APK file is only for Android; iPhones install apps from the App Store, so skip any site offering an \"iOS APK\".",
   },
   {
     q: "How do I fix a \"Parse error\" when installing?",

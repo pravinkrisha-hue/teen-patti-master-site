@@ -132,8 +132,7 @@ export default function RummyCircleGameHindi() {
           टिप्स एक जगह समझाती है।
         </p>
         <p className="text-sm bg-slate-900/70 border border-slate-800 rounded-xl p-4">
-          ध्यान दें: इस पेज का download button Teen Patti Master install करता है, जो एक अलग 3 पत्ती गेम है। हम Rummy Circle
-          distribute नहीं करते, इसलिए Rummy Circle को सिर्फ़ उसके developer की official website या app store से download करें।
+          ध्यान दें: यह Rummy Circle की स्वतंत्र गाइड है। Rummy Circle को सिर्फ़ उसके developer की official website या app store से download करें।
         </p>
         <p className="text-sm">
           Read in English:{" "}

@@ -80,7 +80,7 @@ export default function TeenPattiMasterBonusHindi() {
         <h2 className="text-2xl sm:text-3xl font-bold text-white">₹51 bonus लेने के स्टेप</h2>
         <ol className="space-y-2 list-decimal pl-6">
           <li>
-            <strong className="text-white">ऐप डाउनलोड करें।</strong> इस पेज के download बटन से APK लें। पूरा तरीका हमारी{" "}
+            <strong className="text-white">ऐप डाउनलोड करें।</strong> APK ऐप की अपनी website से लें। पूरा तरीका हमारी{" "}
             <Link href="/blog/teen-patti-master-apk-download" className="text-amber-400 underline">APK download गाइड</Link> में है।
           </li>
           <li><strong className="text-white">ऐप खोलें।</strong> एक Guest ID अपने-आप बनती है, जिसमें टेबल आज़माने के लिए ₹10 से ₹15 का starter balance होता है।</li>

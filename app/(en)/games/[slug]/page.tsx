@@ -605,7 +605,7 @@ export default async function GameDetailPage({
                 Teen Patti Master comes as an APK file, the standard Android install package. It takes about a minute:
               </p>
               <ol className="list-decimal pl-5 space-y-2 text-gray-300">
-                <li><strong className="text-white">Download the APK:</strong> tap the download button on this page or on our <Link href="/" className="text-amber-400 underline font-semibold hover:text-amber-300">homepage</Link> to get the file.</li>
+                <li><strong className="text-white">Download the APK:</strong> get the file from the app&apos;s own website. Our <Link href="/blog/teen-patti-master-apk-download" className="text-amber-400 underline font-semibold hover:text-amber-300">6 APK checks</Link> show how to recognise the real one.</li>
                 <li><strong className="text-white">Allow the download:</strong> if your browser shows &quot;File might be harmful&quot;, tap Download anyway. Android shows this message for every APK from outside Google Play.</li>
                 <li><strong className="text-white">Allow installs:</strong> go to Settings &gt; Security &amp; Privacy &gt; Install Unknown Apps and turn it on for your browser or file manager.</li>
                 <li><strong className="text-white">Install:</strong> open your Downloads folder, tap the APK file and tap Install.</li>

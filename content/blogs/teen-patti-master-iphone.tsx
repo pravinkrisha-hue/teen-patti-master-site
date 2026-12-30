@@ -4,11 +4,11 @@ import Link from "next/link";
 const faqs = [
   {
     q: "Is Teen Patti Master available for iPhone?",
-    a: "Yes. Teen Patti Master works on iPhone as well as Android. On an iPhone, tap the download button on this page and it opens the app's App Store page, where you install it like any other iPhone app.",
+    a: "Yes. Teen Patti Master works on iPhone as well as Android. On an iPhone, it installs from its App Store page like any other iPhone app.",
   },
   {
     q: "Do I need an APK file on iPhone?",
-    a: "No. The APK file is only for Android. iPhones install apps from the App Store, so on an iPhone the download button takes you to the App Store instead of downloading an APK.",
+    a: "No. The APK file is only for Android. iPhones install apps from the App Store, so on an iPhone you tap Get on the app's App Store page instead of downloading an APK.",
   },
   {
     q: "Can I use the same Teen Patti Master account on iPhone and Android?",
@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: "Does Teen Patti Master work on iPad?",
-    a: "Open the download button on your iPad. If the App Store page offers the app for your device, tap Get to install it.",
+    a: "Open the app's App Store page on your iPad. If it offers the app for your device, tap Get to install it.",
   },
   {
     q: "How do I get the ₹51 welcome bonus on iPhone?",
@@ -56,8 +56,7 @@ export default function TeenPattiMasterIphone() {
         <h2 className="text-2xl sm:text-3xl font-bold text-white">How to install Teen Patti Master on iPhone</h2>
         <ol className="space-y-3 list-decimal pl-6">
           <li>
-            <strong className="text-white">Open this page on your iPhone</strong> and tap the download button. On an iPhone
-            it opens the app&apos;s App Store page.
+            <strong className="text-white">Open the app&apos;s App Store page</strong> on your iPhone.
           </li>
           <li>
             <strong className="text-white">Tap Get</strong>, then confirm with Face ID, Touch ID or your Apple ID password,
@@ -77,8 +76,7 @@ export default function TeenPattiMasterIphone() {
         <h2 className="text-2xl sm:text-3xl font-bold text-white">iPhone and Android: what is different</h2>
         <p>
           On Android, Teen Patti Master installs from an <strong className="text-white">APK file</strong> that you download
-          from your browser. iPhones install every app from the App Store, so on an iPhone the same download button takes you
-          to the App Store instead. The tables, game modes and rules are the same on both.
+          from your browser. iPhones install every app from the App Store, so on an iPhone you install it from its App Store page instead. The tables, game modes and rules are the same on both.
         </p>
         <div className="overflow-x-auto rounded-2xl border border-slate-800">
           <table className="w-full text-left text-sm">
@@ -92,8 +90,8 @@ export default function TeenPattiMasterIphone() {
             <tbody className="divide-y divide-slate-800">
               <tr>
                 <td className="p-3 text-white">How it installs</td>
-                <td className="p-3">APK file from the download button</td>
-                <td className="p-3">App Store, opened by the download button</td>
+                <td className="p-3">APK file from the app&apos;s own website</td>
+                <td className="p-3">From its App Store page</td>
               </tr>
               <tr>
                 <td className="p-3 text-white">Games and tables</td>
@@ -111,7 +109,7 @@ export default function TeenPattiMasterIphone() {
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Installing on an Android phone instead</h2>
         <p>
-          On Android, the download button saves the APK file. Allow installs from your browser when Android asks, then tap
+          On Android, get the APK file from the app&apos;s own website. Allow installs from your browser when Android asks, then tap
           Install. Our{" "}
           <Link href="/blog/teen-patti-master-download-guide" className="text-amber-400 underline">install fixes guide</Link>{" "}
           walks through any install message, and the{" "}

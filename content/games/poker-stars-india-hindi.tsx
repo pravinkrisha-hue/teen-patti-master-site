@@ -85,7 +85,7 @@ const tips = [
 ];
 
 const installSteps = [
-  "PokerStars India को उसके developer की अपनी website या app store से download करें। (इस पेज का button Teen Patti Master install करता है।)",
+  "PokerStars India को उसके developer की अपनी website या app store से download करें।",
   'Mobile settings में जाकर "Install from Unknown Sources" permission चालू करें।',
   "Downloads folder में APK फ़ाइल खोजें और installation आगे बढ़ाएँ।",
   "अपना mobile number register करें, OTP डालें और profile सेट करें।",
@@ -150,8 +150,7 @@ export default function PokerStarsIndiaGameHindi() {
         </p>
         <section className="bg-slate-900/70 border border-slate-800 rounded-xl p-4 text-sm sm:text-base">
           <p>
-            इस पेज का download button Teen Patti Master install करता है, जो एक अलग 3 पत्ती गेम है। हम PokerStars India
-            distribute नहीं करते। PokerStars India को सिर्फ़ उसके developer की official website या app store से download
+            यह PokerStars India की स्वतंत्र गाइड है। PokerStars India को सिर्फ़ उसके developer की official website या app store से download
             करें।
           </p>
         </section>

@@ -77,8 +77,7 @@ export default function WinzoGamesHindi() {
           ऐप कैसे काम करता है, उसमें कौन से games और modes हैं, download कैसे करें और शुरुआत में किन बातों का ध्यान रखें।
         </p>
         <p className="bg-slate-900/70 border border-slate-800 rounded-xl p-4 text-sm sm:text-base">
-          <strong className="text-amber-300">ध्यान दें:</strong> इस पेज का download button Teen Patti Master install करता है, जो एक
-          अलग 3 पत्ती गेम है। WinZO Games को हम distribute नहीं करते। WinZO Games को सिर्फ़ उसके developer की official website या
+          <strong className="text-amber-300">ध्यान दें:</strong> यह WinZO Games की स्वतंत्र गाइड है। WinZO Games को सिर्फ़ उसके developer की official website या
           app store से download करें।
         </p>
         <p className="text-sm">
@@ -241,8 +240,7 @@ export default function WinzoGamesHindi() {
         <h2 className="text-2xl sm:text-3xl font-bold text-white">APK कैसे download करें</h2>
         <ol className="space-y-2 list-decimal pl-6">
           <li>
-            WinZO Games के लिए developer की official website या app store खोलें। इस पेज का button Teen Patti Master install करता है,
-            इसलिए WinZO के लिए उसका इस्तेमाल न करें।
+            WinZO Games के लिए developer की official website या app store खोलें।
           </li>
           <li>
             अगर browser &quot;File might be harmful&quot; जैसी चेतावनी दिखाए, तो यह Play Store के बाहर की हर फ़ाइल पर दिखने वाला सामान्य

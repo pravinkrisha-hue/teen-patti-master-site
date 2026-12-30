@@ -2,18 +2,18 @@ import React from "react";
 import Link from "next/link";
 
 const comparison = [
-  { question: "कैसे install होता है", android: "Download बटन से APK file", iphone: "Download बटन App Store खोलता है" },
+  { question: "कैसे install होता है", android: "ऐप की अपनी website से APK file", iphone: "ऐप के App Store पेज से" },
   { question: "Games और tables", android: "वही Teen Patti tables, variations और Rummy", iphone: "वही Teen Patti tables, variations और Rummy" },
 ];
 
 const faqs = [
   {
     q: "क्या Teen Patti Master iPhone के लिए उपलब्ध है?",
-    a: "हाँ। Teen Patti Master Android के साथ iPhone पर भी चलता है। iPhone पर इस पेज का download बटन दबाएँ, ऐप का App Store पेज खुल जाएगा और आप उसे किसी भी दूसरे ऐप की तरह install कर सकते हैं।",
+    a: "हाँ। Teen Patti Master Android के साथ iPhone पर भी चलता है। iPhone पर आप इसे इसके App Store पेज से किसी भी दूसरे ऐप की तरह install कर सकते हैं।",
   },
   {
     q: "क्या iPhone पर APK file चाहिए?",
-    a: "नहीं। APK file सिर्फ़ Android के लिए है। iPhone पर ऐप App Store से install होते हैं, इसलिए iPhone पर download बटन APK की जगह App Store खोलता है।",
+    a: "नहीं। APK file सिर्फ़ Android के लिए है। iPhone पर ऐप App Store से install होते हैं, इसलिए iPhone पर APK की जगह ऐप के App Store पेज पर Get दबाएँ।",
   },
   {
     q: "क्या एक ही account iPhone और Android दोनों पर चला सकते हैं?",
@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: "क्या Teen Patti Master iPad पर चलता है?",
-    a: "iPad पर download बटन खोलें। अगर App Store पेज पर ऐप आपके device के लिए दिखे, तो Get दबाकर install करें।",
+    a: "iPad पर ऐप का App Store पेज खोलें। अगर वहाँ ऐप आपके device के लिए दिखे, तो Get दबाकर install करें।",
   },
   {
     q: "iPhone पर ₹51 welcome bonus कैसे मिलेगा?",
@@ -67,8 +67,7 @@ export default function TeenPattiMasterIphoneHindi() {
       <section className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-5 sm:p-6 space-y-2">
         <h2 className="text-xl font-bold text-amber-300">छोटा जवाब</h2>
         <p>
-          हाँ, Teen Patti Master <strong className="text-white">iPhone पर चलता है</strong>। iPhone पर इस पेज का download बटन
-          दबाएँ, ऐप का App Store पेज खुलेगा, वहाँ Get दबाएँ। फिर ऐप खोलकर <strong className="text-white">अपना मोबाइल नंबर</strong>{" "}
+          हाँ, Teen Patti Master <strong className="text-white">iPhone पर चलता है</strong>। iPhone पर ऐप का App Store पेज खोलें और Get दबाएँ। फिर ऐप खोलकर <strong className="text-white">अपना मोबाइल नंबर</strong>{" "}
           bind करें। आपका account नंबर से जुड़ा रहता है, इसलिए वही account Android पर भी चलता है।
         </p>
       </section>
@@ -77,8 +76,7 @@ export default function TeenPattiMasterIphoneHindi() {
         <h2 className="text-2xl sm:text-3xl font-bold text-white">iPhone पर Teen Patti Master कैसे install करें</h2>
         <ol className="space-y-3 list-decimal pl-6">
           <li>
-            <strong className="text-white">iPhone पर यह पेज खोलें</strong> और download बटन दबाएँ। iPhone पर यह ऐप का App
-            Store पेज खोलता है।
+            <strong className="text-white">ऐप का App Store पेज खोलें</strong>, अपने iPhone पर।
           </li>
           <li>
             <strong className="text-white">Get दबाएँ</strong> और Face ID, Touch ID या Apple ID password से confirm करें,
@@ -98,7 +96,7 @@ export default function TeenPattiMasterIphoneHindi() {
         <h2 className="text-2xl sm:text-3xl font-bold text-white">iPhone vs Android: एक नज़र में</h2>
         <p>
           Android पर Teen Patti Master एक <strong className="text-white">APK file</strong> से install होता है, जो browser से
-          download होती है। iPhone पर हर ऐप App Store से install होता है, इसलिए iPhone पर वही download बटन App Store खोलता है।
+          download होती है। iPhone पर हर ऐप App Store से install होता है, इसलिए iPhone पर इसे इसके App Store पेज से लें।
           Tables, game modes और नियम दोनों पर एक जैसे हैं।
         </p>
         <div className="overflow-x-auto rounded-2xl border border-slate-800">
@@ -132,7 +130,7 @@ export default function TeenPattiMasterIphoneHindi() {
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Android फ़ोन पर install करना हो तो</h2>
         <p>
-          Android पर download बटन APK file save करता है। Android पूछे तो browser से install की permission दें, फिर Install
+          Android पर APK file ऐप की अपनी website से लें। Android पूछे तो browser से install की permission दें, फिर Install
           दबाएँ। कोई message दिखे तो हमारी{" "}
           <Link href="/blog/teen-patti-master-download-guide-hindi" className="text-amber-400 underline">download और install हिंदी गाइड</Link>{" "}
           हर स्टेप समझाती है, और{" "}

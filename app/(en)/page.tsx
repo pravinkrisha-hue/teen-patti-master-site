@@ -508,7 +508,7 @@ export default function Home() {
       id: 15,
       badge: "DEVICES",
       q: "Can I play Teen Patti Master on iPhone or PC?",
-      a: "Yes. Teen Patti Master works on Android phones (Android 5.0 or newer, from an APK file) and on iPhone, where the download button opens its App Store page. On a PC you can play through an Android emulator such as BlueStacks or LDPlayer."
+      a: "Yes. Teen Patti Master works on Android phones (Android 5.0 or newer, from an APK file) and on iPhone, where it installs from its App Store page. On a PC you can play through an Android emulator such as BlueStacks or LDPlayer."
     },
     {
       id: 16,
@@ -917,7 +917,7 @@ export default function Home() {
               <span className="bg-amber-400 text-slate-950 font-black w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">1</span>
               <div>
                 <strong className="text-white text-base block mb-1">Download the APK Bundle</strong>
-                <p className="text-sm text-gray-400">Tap the Download button on this page to save the <code>.apk</code> file to your phone.</p>
+                <p className="text-sm text-gray-400">Get the <code>.apk</code> file from the app&apos;s own website and save it to your phone.</p>
               </div>
             </div>
             <div className="bg-slate-900 border border-slate-800 p-5 rounded-2xl flex items-start gap-4">

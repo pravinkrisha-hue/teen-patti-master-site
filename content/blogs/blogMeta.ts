@@ -577,7 +577,7 @@ export const SHORT_ANSWERS: Record<string, string> = {
   "teen-patti-master-vs-rummy":
     "Teen Patti is a fast 3-card game where Blind, Chaal and Show decide each hand in about a minute. Rummy is a 13-card game where you arrange sequences and sets, so rounds are longer and reward planning. Pick Teen Patti for quick rounds and Rummy if you like building hands over time; Teen Patti Master has both in one lobby.",
   "teen-patti-master-iphone":
-    "Yes, Teen Patti Master works on iPhone as well as Android. On an iPhone, tap the download button and it opens the app's App Store page; tap Get, open the app and bind your mobile number. Your account is linked to your number, so the same account works on iPhone and Android.",
+    "Yes, Teen Patti Master works on iPhone as well as Android. On an iPhone, open the app's App Store page, tap Get, then open the app and bind your mobile number. Your account is linked to your number, so the same account works on iPhone and Android.",
   "teen-patti-master-vungo":
     "Teen Patti Vungo is an Android Teen Patti app. You install it from an APK file, play the familiar 3 Patti tables, and get starter chips once you bind your mobile number with an OTP. This guide covers the download steps, game modes and bonuses.",
 };

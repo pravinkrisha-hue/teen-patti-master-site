@@ -100,8 +100,7 @@ export default function TeenPattiStarGameHindi() {
 
       <section className="bg-slate-900/70 border border-slate-800 rounded-2xl p-5 sm:p-6 space-y-2">
         <p>
-          <strong className="text-amber-300">ज़रूरी नोट:</strong> इस पेज का download button Teen Patti Master install करता है,
-          जो एक अलग 3 पत्ती गेम है। Teen Patti Star को हम distribute नहीं करते, इसलिए इसे सिर्फ़ इसके developer की official
+          <strong className="text-amber-300">ज़रूरी नोट:</strong> यह Teen Patti Star की स्वतंत्र गाइड है। इसे सिर्फ़ इसके developer की official
           website या app store से download करें।
         </p>
       </section>
@@ -227,8 +226,7 @@ export default function TeenPattiStarGameHindi() {
         <h2 className="text-2xl sm:text-3xl font-bold text-white">ऐप कैसे download और install करें</h2>
         <ol className="space-y-2 list-decimal pl-6">
           <li>
-            Teen Patti Star सिर्फ़ इसके developer की official website या app store से download करें। इस पेज का button
-            Teen Patti Master install करता है, इसलिए उसे Teen Patti Star के लिए न दबाएँ।
+            Teen Patti Star सिर्फ़ इसके developer की official website या app store से download करें।
           </li>
           <li>
             अगर फ़ोन Install unknown apps की अनुमति माँगे, तो यह अनुमति सिर्फ़ भरोसेमंद स्रोत के लिए दें। फ़ोन की कोई भी
