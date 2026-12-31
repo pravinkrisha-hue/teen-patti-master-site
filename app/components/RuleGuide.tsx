@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import PlayingCard, { type Card } from "@/app/components/PlayingCard";
+import Sources, { type SourceId } from "@/content/Sources";
 import { updatedMonth } from "@/content/blogs/pageInfo";
 
 // Shared layout for the short rules guides (Call Break, Andar Bahar, Poker, Ludo, card games list).
@@ -22,7 +23,9 @@ export type RuleGuideProps = {
   twin: { href: string; label: string };
   answer: string;
   facts: [label: string, value: string][];
-  tool?: { h: string; node: React.ReactNode };
+  tool?: { h: string; node: React.ReactNode; after?: number }; // after: show it below this many sections (default: below all)
+  toc?: boolean;
+  sources?: SourceId[];
   sections: { h: string; blocks: Block[] }[];
   faqs: [q: string, a: string][];
 };
@@ -93,10 +96,17 @@ function BlockView({ block }: { block: Block }) {
   );
 }
 
-export default function RuleGuide({ slug, hindi = false, badge, h1, intro, twin, answer, facts, tool, sections, faqs }: RuleGuideProps) {
+export default function RuleGuide({ slug, hindi = false, badge, h1, intro, twin, answer, facts, tool, toc = false, sources, sections, faqs }: RuleGuideProps) {
   const t = hindi
-    ? { answer: "सीधा जवाब", faq: "अक्सर पूछे जाने वाले सवाल", other: "Read in English:", foot: "यह गाइड सिर्फ नियम सीखने और मनोरंजन के लिए है।", more: "Responsible Gaming" }
-    : { answer: "Short answer", faq: "Frequently asked questions", other: "हिंदी में पढ़ें:", foot: "This guide is for learning the rules and playing for fun.", more: "Responsible Gaming" };
+    ? { answer: "सीधा जवाब", faq: "अक्सर पूछे जाने वाले सवाल", other: "Read in English:", foot: "यह गाइड सिर्फ नियम सीखने और मनोरंजन के लिए है।", more: "Responsible Gaming", toc: "इस पेज पर" }
+    : { answer: "Short answer", faq: "Frequently asked questions", other: "हिंदी में पढ़ें:", foot: "This guide is for learning the rules and playing for fun.", more: "Responsible Gaming", toc: "On this page" };
+  const toolAt = tool?.after ?? sections.length;
+  const toolSection = tool && (
+    <section id="tool" className="space-y-4 scroll-mt-24">
+      <h2 className="text-2xl sm:text-3xl font-bold text-white">{tool.h}</h2>
+      {tool.node}
+    </section>
+  );
   return (
     <article className="max-w-4xl mx-auto py-6 text-slate-300 font-sans leading-relaxed space-y-10">
       <script
@@ -135,19 +145,30 @@ export default function RuleGuide({ slug, hindi = false, badge, h1, intro, twin,
         </dl>
       </section>
 
-      {sections.map((s) => (
-        <section key={s.h} className="space-y-4">
-          <h2 className="text-2xl sm:text-3xl font-bold text-white">{s.h}</h2>
-          {s.blocks.map((b, i) => <BlockView key={i} block={b} />)}
-        </section>
-      ))}
-
-      {tool && (
-        <section className="space-y-4">
-          <h2 className="text-2xl sm:text-3xl font-bold text-white">{tool.h}</h2>
-          {tool.node}
-        </section>
+      {toc && (
+        <nav aria-label={t.toc} className="space-y-2 text-sm">
+          <p className="font-semibold text-white">{t.toc}</p>
+          <ul className="grid gap-x-6 gap-y-1 sm:grid-cols-2 list-disc pl-6">
+            {sections.map((s, i) => (
+              <React.Fragment key={s.h}>
+                {tool && toolAt === i && <li><a href="#tool" className="text-amber-400 underline">{tool.h}</a></li>}
+                <li><a href={`#part-${i + 1}`} className="text-amber-400 underline">{s.h}</a></li>
+              </React.Fragment>
+            ))}
+          </ul>
+        </nav>
       )}
+
+      {sections.map((s, n) => (
+        <React.Fragment key={s.h}>
+          {toolAt === n && toolSection}
+          <section id={toc ? `part-${n + 1}` : undefined} className="space-y-4 scroll-mt-24">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">{s.h}</h2>
+            {s.blocks.map((b, i) => <BlockView key={i} block={b} />)}
+          </section>
+        </React.Fragment>
+      ))}
+      {toolAt >= sections.length && toolSection}
 
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">{t.faq}</h2>
@@ -160,6 +181,8 @@ export default function RuleGuide({ slug, hindi = false, badge, h1, intro, twin,
           ))}
         </div>
       </section>
+
+      {sources && <Sources ids={sources} lang={hindi ? "hi" : "en"} />}
 
       <p className="text-xs text-slate-400">
         {t.foot}{" "}

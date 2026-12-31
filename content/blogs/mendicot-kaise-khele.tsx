@@ -75,7 +75,7 @@ export default function MendicotKaiseKhele() {
           h: "6 या 8 लोग हों तो?",
           blocks: [
             { p: "तीन-तीन या चार-चार की दो टीम बनाएँ और ऐसे बैठें कि हर खिलाड़ी के दोनों ओर दूसरी टीम का खिलाड़ी हो। चारों दुग्गी (2) निकाल दें। बचे 48 पत्ते बराबर बँटते हैं: 6 लोगों में 8-8 और 8 लोगों में 6-6।" },
-            { p: "टीम वाले और खेल: [कोट पीस कैसे खेलें](/blog/court-piece-kaise-khele), [29 कैसे खेलें](/blog/29-card-game-kaise-khele) या पूरी [ताश के खेलों की list](/blog/tash-game-list-hindi)।" },
+            { p: "टीम वाले और खेल: [कोट पीस कैसे खेलें](/blog/court-piece-kaise-khele), [सीप कैसे खेलें](/blog/seep-card-game-kaise-khele), [29 कैसे खेलें](/blog/29-card-game-kaise-khele) या पूरी [ताश के खेलों की list](/blog/tash-game-list-hindi)।" },
           ],
         },
       ]}

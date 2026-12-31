@@ -4,6 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import HandRankingVisual from "@/app/components/HandRankingVisual";
 import HandPractice from "@/app/components/tools/HandPractice";
+import SequenceCheck from "@/app/components/tools/SequenceCheck";
+import Sources from "@/content/Sources";
 
 const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-sequence-list";
 
@@ -62,6 +64,27 @@ const faqs = [
     a: "Standard Teen Patti में suits की कोई रैंक नहीं होती। एक जैसे पत्तों वाला पान का कलर और हुकुम का कलर बराबर है, इसलिए पत्तों की वैल्यू देखी जाती है। अगर दो हाथ बिल्कुल बराबर हों, तो हर टेबल का नियम अलग होता है, इसलिए खेल से पहले नियम तय कर लें।",
   },
 ];
+
+const isIt: [string, string, string][] = [
+  ["Q-K-A", "हाँ", "इक्का ऊपर है। यही सबसे बड़ा सीक्वेंस है"],
+  ["A-2-3", "हाँ", "इक्का नीचे है। ज़्यादातर टेबल पर दूसरा सबसे बड़ा"],
+  ["10-J-Q", "हाँ", "तीन लगातार नंबर"],
+  ["K-A-2", "नहीं", "सीक्वेंस इक्के के आर-पार नहीं घूमता"],
+  ["J-Q-A", "नहीं", "बीच में K नहीं है"],
+  ["2-3-5", "नहीं", "बीच में 4 नहीं है"],
+];
+
+const houseRules: [string, string][] = [
+  ["ज़्यादातर ऐप और टेबल, और यह पेज", "A-K-Q, फिर A-2-3, फिर K-Q-J"],
+  ["A-2-3 सबसे ऊपर", "A-2-3, फिर A-K-Q, फिर K-Q-J"],
+  ["A-2-3 सबसे नीचे", "A-K-Q, फिर K-Q-J, और 4-3-2 के भी बाद A-2-3"],
+];
+
+// Hands that beat each sequence, out of 22,100: 52 Trails, 48 pure sequences, then 60 mixed sequences for each higher place.
+const beatenBy = (place: number, pure: boolean) => {
+  const n = pure ? 52 + 4 * place : 100 + 60 * place;
+  return `${n} (${((n / 22100) * 100).toFixed(2)}%)`;
+};
 
 export default function TeenPattiSequenceList() {
   return (
@@ -188,7 +211,7 @@ export default function TeenPattiSequenceList() {
         </ol>
         <ul className="space-y-2 list-disc pl-6 text-sm sm:text-base">
           <li>इक्का (A) ऊपर भी जुड़ता है (A-K-Q) और नीचे भी (A-2-3), लेकिन K-A-2 जैसा घूमता क्रम सीक्वेंस नहीं है।</li>
-          <li>ज़्यादातर टेबल पर A-2-3 दूसरा सबसे बड़ा सीक्वेंस है। कुछ घरेलू खेलों में इसे सबसे छोटा माना जाता है — इसलिए ऐप में टेबल के नियम एक बार देख लें।</li>
+          <li>ज़्यादातर टेबल पर A-2-3 दूसरा सबसे बड़ा सीक्वेंस है। कुछ टेबल इसे सबसे ऊपर या सबसे नीचे रखती हैं, जैसा नीचे बताया गया है।</li>
           <li>कोई भी प्योर सीक्वेंस, किसी भी साधारण सीक्वेंस से बड़ा होता है — 4♥ 3♥ 2♥ भी A♠ K♦ Q♣ को हरा देता है।</li>
         </ul>
         <p>
@@ -216,6 +239,60 @@ export default function TeenPattiSequenceList() {
             <a href="/teen-patti-sequence-list-chart-hindi.webp" download className="text-amber-400 underline">चार्ट सेव करें</a>
           </figcaption>
         </figure>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">क्या यह सीक्वेंस है? अपने तीन पत्ते जाँचें</h2>
+        <SequenceCheck lang="hi" />
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th className="p-3">पत्ते</th><th className="p-3">सीक्वेंस?</th><th className="p-3">वजह</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {isIt.map(([c, y, w]) => (
+                <tr key={c}><td className="p-3 font-semibold text-white whitespace-nowrap">{c}</td><td className="p-3">{y}</td><td className="p-3">{w}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">हर सीक्वेंस कितना मज़बूत है?</h2>
+        <p>
+          यहाँ गिना गया है कि कुल 22,100 हाथों में से कितने हाथ हर सीक्वेंस को हराते हैं। सबसे छोटा साधारण सीक्वेंस 4-3-2 भी 100 में से 4
+          से कम हाथों से हारता है।
+        </p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th className="p-3">सीक्वेंस</th><th className="p-3">प्योर हो तो इतने हाथ हराते हैं</th><th className="p-3">साधारण हो तो इतने हाथ हराते हैं</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800 tabular-nums">
+              {sequences.map((s, i) => (
+                <tr key={s}><td className="p-3 font-semibold text-white whitespace-nowrap">{s}</td><td className="p-3">{beatenBy(i, true)}</td><td className="p-3">{beatenBy(i, false)}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">A-2-3 बड़ा है या A-K-Q?</h2>
+        <p>यह टेबल के नियम पर है। ज़्यादातर ऐप और टेबल पर A-K-Q बड़ा है। बाकी सभी सीक्वेंस का क्रम हर जगह एक जैसा रहता है।</p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th className="p-3">टेबल का नियम</th><th className="p-3">क्रम</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {houseRules.map(([r, o]) => (
+                <tr key={r}><td className="p-3 font-semibold text-white">{r}</td><td className="p-3">{o}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section className="space-y-4">
@@ -287,6 +364,8 @@ export default function TeenPattiSequenceList() {
           ))}
         </div>
       </section>
+
+      <Sources lang="hi" ids={["teenPatti"]} />
 
       <div className="bg-red-950/40 border border-red-500/40 rounded-2xl p-5 text-sm">
         <p>

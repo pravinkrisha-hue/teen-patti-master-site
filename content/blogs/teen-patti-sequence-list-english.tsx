@@ -4,6 +4,8 @@ import Link from "next/link";
 import Image from "next/image";
 import HandRankingVisual from "@/app/components/HandRankingVisual";
 import HandPractice from "@/app/components/tools/HandPractice";
+import SequenceCheck from "@/app/components/tools/SequenceCheck";
+import Sources from "@/content/Sources";
 
 const PAGE_URL = "https://www.techtonis.com/blog/teen-patti-sequence-list-english";
 
@@ -18,6 +20,28 @@ const hands = [
 ];
 
 const sequences = ["A-K-Q", "A-2-3", "K-Q-J", "Q-J-10", "J-10-9", "10-9-8", "9-8-7", "8-7-6", "7-6-5", "6-5-4", "5-4-3", "4-3-2"];
+
+const isIt: [string, string, string][] = [
+  ["Q-K-A", "Yes", "The Ace is high. This is the biggest sequence"],
+  ["A-2-3", "Yes", "The Ace is low. Second biggest on most tables"],
+  ["10-J-Q", "Yes", "Three ranks in a row"],
+  ["K-A-2", "No", "A sequence cannot go round the Ace"],
+  ["J-Q-A", "No", "The King is missing"],
+  ["2-3-5", "No", "The 4 is missing"],
+  ["5-6-6", "No", "This is a pair of 6s"],
+];
+
+const houseRules: [string, string][] = [
+  ["Most apps and tables, and this page", "A-K-Q, then A-2-3, then K-Q-J"],
+  ["A-2-3 on top", "A-2-3, then A-K-Q, then K-Q-J"],
+  ["A-2-3 at the bottom", "A-K-Q, then K-Q-J, and A-2-3 last, below 4-3-2"],
+];
+
+// Hands that beat each sequence, out of 22,100: 52 Trails, 48 pure sequences, then 60 mixed sequences for each higher place.
+const beatenBy = (place: number, pure: boolean) => {
+  const n = pure ? 52 + 4 * place : 100 + 60 * place;
+  return `${n} (${((n / 22100) * 100).toFixed(2)}%)`;
+};
 
 const matchups: [string, string, string][] = [
   ["A♠ K♦ Q♣", "A♥ 2♣ 3♦", "Hand 1: A-K-Q is the biggest sequence"],
@@ -55,7 +79,11 @@ const faqs = [
   },
   {
     q: "Is A-2-3 a high or low sequence in Teen Patti?",
-    a: "On most tables, including Teen Patti Master, A-2-3 is the second highest sequence, just below A-K-Q. A few home games play it as the lowest, so agree on the rule before a family game.",
+    a: "On most tables, including Teen Patti Master, A-2-3 is the second highest sequence, just below A-K-Q. Some tables rank it above A-K-Q, and a few play it as the lowest, so agree on the rule before a family game.",
+  },
+  {
+    q: "What is the order of cards in a Teen Patti sequence?",
+    a: "The cards run A, K, Q, J, 10, 9, 8, 7, 6, 5, 4, 3, 2. A sequence is any three next to each other in that list, plus A-2-3. The order you hold them in does not matter.",
   },
   {
     q: "Is K-A-2 a sequence?",
@@ -198,8 +226,8 @@ export default function TeenPattiSequenceListEnglish() {
           ))}
         </ol>
         <p className="text-sm text-slate-400">
-          A few home games treat A-2-3 as the lowest sequence instead of the second highest. Most apps, including Teen Patti
-          Master, use the order above.
+          Most apps, including Teen Patti Master, use the order above. Some tables place A-2-3 differently, as shown further
+          down this page.
         </p>
         <p>
           Want it on paper? Print the{" "}
@@ -226,6 +254,64 @@ export default function TeenPattiSequenceListEnglish() {
             <a href="/teen-patti-sequence-list-chart.webp" download className="text-amber-400 underline">Save the chart</a>
           </figcaption>
         </figure>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Is it a sequence? Check your three cards</h2>
+        <SequenceCheck />
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th className="p-3">Cards</th><th className="p-3">Sequence?</th><th className="p-3">Why</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {isIt.map(([c, y, w]) => (
+                <tr key={c}><td className="p-3 font-semibold text-white whitespace-nowrap">{c}</td><td className="p-3">{y}</td><td className="p-3">{w}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">How strong is each sequence?</h2>
+        <p>
+          This table counts how many of the 22,100 possible hands beat each sequence. Even 4-3-2 in mixed suits, the lowest
+          sequence, is beaten by fewer than 4 hands in 100.
+        </p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th className="p-3">Sequence</th><th className="p-3">Hands that beat it, one suit</th><th className="p-3">Hands that beat it, mixed suits</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800 tabular-nums">
+              {sequences.map((s, i) => (
+                <tr key={s}><td className="p-3 font-semibold text-white whitespace-nowrap">{s}</td><td className="p-3">{beatenBy(i, true)}</td><td className="p-3">{beatenBy(i, false)}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">A-2-3 or A-K-Q: which is bigger?</h2>
+        <p>
+          It depends on the table. On most apps and tables A-K-Q is bigger. Some published rules put A-2-3 first, and some
+          families play it last. Every other sequence keeps its place.
+        </p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-slate-900 text-amber-300">
+              <tr><th className="p-3">House rule</th><th className="p-3">Order</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {houseRules.map(([r, o]) => (
+                <tr key={r}><td className="p-3 font-semibold text-white">{r}</td><td className="p-3">{o}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>Ask one question before the first deal: &ldquo;Where does A-2-3 go?&rdquo;</p>
       </section>
 
       <section className="space-y-4">
@@ -347,7 +433,8 @@ export default function TeenPattiSequenceListEnglish() {
           </li>
           <li>
             <strong className="text-white">Play Blind early.</strong> Blind players bet half as much as Seen players, which
-            keeps the first rounds cheap while you watch how others bet.
+            keeps the first rounds cheap while you watch how others bet. See the{" "}
+            <Link href="/blog/teen-patti-blind-vs-seen" className="text-amber-400 underline">blind and seen betting limits</Link>.
           </li>
           <li>
             <strong className="text-white">Value pairs and better.</strong> Since three hands in four are high card hands, a
@@ -406,6 +493,8 @@ export default function TeenPattiSequenceListEnglish() {
           ))}
         </div>
       </section>
+
+      <Sources ids={["teenPatti"]} />
     </article>
   );
 }

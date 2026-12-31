@@ -82,7 +82,7 @@ export default function CourtPieceKaiseKhele() {
               ["5 पत्तों में अच्छा रंग न हो", "फिर भी चुनना होगा", "अगले पत्तों में से एक खोलकर trump"],
               ["हाथ उठाना", "हर हाथ जीतने वाला उठाए", "Double Sir: लगातार दो जीतने पर"],
             ] } },
-            { p: "अब [मेंढीकोट](/blog/mendicot-kaise-khele) सीखें, जिसमें चारों दहले जीत तय करते हैं, या [Call Break](/blog/call-break-kaise-khele), जिसमें सब अकेले खेलते हैं। पूरी [ताश के खेलों की list](/blog/tash-game-list-hindi) भी देखें।" },
+            { p: "अब [मेंढीकोट](/blog/mendicot-kaise-khele) सीखें, जिसमें चारों दहले जीत तय करते हैं, या [Call Break](/blog/call-break-kaise-khele), जिसमें सब अकेले खेलते हैं। छुपे हुए trump वाला [28 card game](/blog/28-card-game-kaise-khele) भी देखें। पूरी [ताश के खेलों की list](/blog/tash-game-list-hindi) भी देखें।" },
           ],
         },
       ]}

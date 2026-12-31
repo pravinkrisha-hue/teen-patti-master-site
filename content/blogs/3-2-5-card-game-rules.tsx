@@ -77,7 +77,7 @@ export default function ThreeTwoFiveRules() {
               "**All 10 tricks:** some tables give 5 bonus points for winning every trick.",
               "**Only two of you?** Play Saat Aath (7-8) with the same 30 cards. One player needs 7 tricks and the other 8. See more [card games for 2 players](/blog/card-games-for-2-players).",
             ] },
-            { p: "With a fourth player, try [Court Piece](/blog/court-piece-rules) or [Call Break](/blog/call-break-rules). All our games are in the [Indian card games list](/blog/card-games-list)." },
+            { p: "With a fourth player, try [Court Piece](/blog/court-piece-rules) or [Seep](/blog/seep-card-game-rules). Three players can also play a [24-card version of 28](/blog/28-card-game-rules). All our games are in the [Indian card games list](/blog/card-games-list)." },
           ],
         },
       ]}

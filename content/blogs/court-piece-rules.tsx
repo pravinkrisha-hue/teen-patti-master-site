@@ -82,7 +82,7 @@ export default function CourtPieceRules() {
               ["No good suit in 5 cards", "You must still choose", "A card from the second batch is turned up as trump"],
               ["Collecting tricks", "Winner takes each trick", "Double Sir: two in a row"],
             ] } },
-            { p: "Next, try [Mendicot](/blog/mendicot-rules), where the four tens decide the winner, or [Call Break](/blog/call-break-rules), where everyone plays alone. See the full [Indian card games list](/blog/card-games-list)." },
+            { p: "Next, try [Mendicot](/blog/mendicot-rules), where the four tens decide the winner, or [Call Break](/blog/call-break-rules), where everyone plays alone. For bidding with a hidden trump, read the [28 card game rules](/blog/28-card-game-rules). See the full [Indian card games list](/blog/card-games-list)." },
           ],
         },
       ]}

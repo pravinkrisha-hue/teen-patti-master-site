@@ -75,7 +75,7 @@ export default function MendicotRules() {
           h: "Playing with 6 or 8 people",
           blocks: [
             { p: "Mendicot also works with two teams of three or four. Sit so that each player is between two opponents, and take out the four 2s. The 48 cards left deal out evenly: 8 each for six players, or 6 each for eight." },
-            { p: "Enjoy team games? Read [Court Piece rules](/blog/court-piece-rules) or [29 card game rules](/blog/29-card-game-rules), or pick another from the [Indian card games list](/blog/card-games-list)." },
+            { p: "Enjoy team games? Read [Court Piece rules](/blog/court-piece-rules), [Seep card game rules](/blog/seep-card-game-rules) or [29 card game rules](/blog/29-card-game-rules), or pick another from the [Indian card games list](/blog/card-games-list)." },
           ],
         },
       ]}

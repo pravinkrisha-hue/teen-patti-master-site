@@ -1,5 +1,7 @@
 import React from "react";
 import Link from "next/link";
+import BlindSeenCalculator from "@/app/components/tools/BlindSeenCalculator";
+import Sources from "@/content/Sources";
 
 const faqs = [
   {
@@ -23,6 +25,18 @@ const faqs = [
     a: "Chaal, seen bet का नाम है, जो आप पत्ते देखने के बाद लगाते हैं। उसी table पर seen की रकम blind की रकम से कम से कम दोगुनी होती है।",
   },
   {
+    q: "Teen Patti में blind का नियम क्या है?",
+    a: "Blind खिलाड़ी पत्ते देखे बिना मौजूदा stake का 1 से 2 गुना लगाता है। Seen खिलाड़ी 2 से 4 गुना लगाता है। अपनी बारी आने पर आप पत्ते देख सकते हैं, और उसके बाद आप seen माने जाते हैं।",
+  },
+  {
+    q: "क्या seen खिलाड़ी, blind खिलाड़ी से show माँग सकता है?",
+    a: "Classic नियम में नहीं। दो खिलाड़ी बचे हों और एक blind हो, तो seen खिलाड़ी सिर्फ bet लगा सकता है या pack कर सकता है। Blind खिलाड़ी मौजूदा stake देकर show माँग सकता है।",
+  },
+  {
+    q: "Teen Patti में कितनी बार blind खेल सकते हैं?",
+    a: "Classic नियम में कोई सीमा नहीं है। कुछ tables पर blind की गिनती तय होती है, जैसे तीन बार, और फिर पत्ते देखने होते हैं। Rules screen देखें या पहले तय कर लें।",
+  },
+  {
     q: "मेरे blind पत्ते अच्छे होने का chance कितना है?",
     a: "तीन बिना देखे पत्ते 25.61% बार Pair या बेहतर होते हैं (लगभग 4 में 1), 8.67% बार Colour या बेहतर और 3.71% बार Sequence या बेहतर (लगभग 27 में 1)। बाकी 74.39% High Card हाथ होते हैं।",
   },
@@ -41,6 +55,25 @@ const example: [string, string, string, string][] = [
   ["Round 1", "Priya blind खेलती है और ₹10 लगाती है", "Seen bet का आधा", "पत्ते अभी छिपे हैं"],
   ["Round 2", "Priya पत्ते देखकर ₹20 लगाती है", "Seen bet, blind का कम से कम दोगुना", "अब वह अपने हाथ को परख सकती है"],
   ["फ़ैसला", "अगर वह round 1 में ही देख लेती, तो वह bet ₹20 होती", "Blind खेलने से उस round में ₹10 बचे", "जल्दी देखने पर खर्च ज़्यादा होता है"],
+];
+
+const limits: [string, string, string][] = [
+  ["सबसे छोटी bet", "मौजूदा stake का 1 गुना", "मौजूदा stake का 2 गुना"],
+  ["सबसे बड़ी bet", "मौजूदा stake का 2 गुना", "मौजूदा stake का 4 गुना"],
+  ["अगले खिलाड़ी के लिए stake", "आपकी पूरी bet", "आपकी bet का आधा"],
+  ["Show माँगना", "हाँ, stake का 1 गुना देकर", "तभी जब सामने वाला भी seen हो, stake का 2 गुना देकर"],
+  ["Side show माँगना", "नहीं", "हाँ, अपने से पहले वाले खिलाड़ी से"],
+];
+
+const round: [string, string, string, string][] = [
+  ["शुरुआत", "चार खिलाड़ी 10-10 का boot डालते हैं", "10", "40"],
+  ["आशा, blind", "10 लगाती है, सबसे छोटी blind bet", "10", "50"],
+  ["बाला", "पत्ते देखकर pack करता है", "10", "50"],
+  ["चित्रा, seen", "20 से 40 लगा सकती है। 40 लगाती है, stake उसका आधा हो जाता है", "20", "90"],
+  ["देव, blind", "20 से 40 लगा सकता है। 20 लगाता है", "20", "110"],
+  ["आशा, अब seen", "पत्ते देखती है। 40 से 80 लगा सकती है। 40 लगाती है", "20", "150"],
+  ["चित्रा", "Pack करती है। अब दो खिलाड़ी बचे", "20", "150"],
+  ["देव, blind", "20 देकर show माँगता है। बड़ा हाथ pot जीतता है", "20", "170"],
 ];
 
 const th = "p-3 text-left text-xs text-amber-300 font-semibold";
@@ -130,6 +163,29 @@ export default function TeenPattiBlindVsSeenHindi() {
       </section>
 
       <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Blind और seen में कितनी bet लगा सकते हैं?</h2>
+        <p>
+          हर bet <strong className="text-white">मौजूदा stake</strong> से नापी जाती है। यह boot की रकम से शुरू होता है और हर bet के
+          साथ बदलता है। Classic नियम की सीमाएँ ये हैं:
+        </p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-sm min-w-[560px]">
+            <thead className="bg-slate-900/80">
+              <tr><th className={th}>नियम</th><th className={th}>Blind</th><th className={th}>Seen (chaal)</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {limits.map(([p, b, s]) => (
+                <tr key={p}><td className="p-3 font-semibold text-white">{p}</td><td className="p-3">{b}</td><td className="p-3">{s}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>तीसरी लाइन याद रखें। Seen खिलाड़ी 40 लगाए तो stake 20 होता है, 40 नहीं। अगला blind खिलाड़ी 20 देकर बना रह सकता है।</p>
+        <h3 className="text-lg font-semibold text-white">Blind और seen bet calculator</h3>
+        <BlindSeenCalculator lang="hi" />
+      </section>
+
+      <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Blind और seen की तुलना</h2>
         <div className="overflow-x-auto rounded-2xl border border-slate-800">
           <table className="w-full text-sm min-w-[560px]">
@@ -186,6 +242,24 @@ export default function TeenPattiBlindVsSeenHindi() {
           में blind चुनने से उसकी ₹10 की बचत हुई, जो उसे उस round में देनी पड़ती। यह सिर्फ़ एक उदाहरण है। रकम और boot के
           पहली bet से जुड़ने का तरीका अलग-अलग app में बदल सकता है, इसलिए table की rules screen जरूर देखें।
         </p>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Blind और seen खिलाड़ियों का एक पूरा round</h2>
+        <p>Boot से show तक एक hand देखें। रकम chips में है और खिलाड़ी इसी क्रम में बैठे हैं।</p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-sm min-w-[560px]">
+            <thead className="bg-slate-900/80">
+              <tr><th className={th}>खिलाड़ी</th><th className={th}>क्या किया</th><th className={th}>अब stake</th><th className={th}>Pot</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {round.map(([p, w, s, pot], i) => (
+                <tr key={i}><td className="p-3 font-semibold text-white">{p}</td><td className="p-3">{w}</td><td className="p-3">{s}</td><td className="p-3">{pot}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>देव ने पत्ते कभी नहीं देखे, इसलिए उसका show सिर्फ 20 में हुआ। आशा seen थी और देव blind, इसलिए आशा खुद show नहीं माँग सकती थी।</p>
       </section>
 
       <section className="space-y-4">
@@ -271,6 +345,8 @@ export default function TeenPattiBlindVsSeenHindi() {
           ))}
         </div>
       </section>
+
+      <Sources lang="hi" ids={["teenPatti"]} />
 
       <p className="text-xs text-slate-400">
         18+ के लिए। अपना बजट तय करके खेलें। हमारा{" "}

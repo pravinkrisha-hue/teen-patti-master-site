@@ -6,6 +6,8 @@ const CYBER = "https://cybercrime.gov.in/";
 const PAGAT_TEEN_PATTI = "https://www.pagat.com/vying/teen_patti.html";
 const PAGAT_BRAG = "https://www.pagat.com/vying/brag.html";
 const BRITANNICA_BRAG = "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Brag";
+const PAGAT_28 = "https://www.pagat.com/jass/28.html";
+const PAGAT_SEEP = "https://www.pagat.com/fishing/seep.html";
 const WIKI_DECK = "https://en.wikipedia.org/wiki/Standard_52-card_deck";
 const WIKI_FACE = "https://en.wikipedia.org/wiki/Face_card";
 
@@ -40,6 +42,16 @@ const SOURCES = {
     en: "Teen Patti rules and its link to Three Card Brag (Pagat)",
     hi: "Teen Patti के नियम और Three Card Brag से रिश्ता (Pagat)",
   },
+  twentyEight: {
+    href: PAGAT_28,
+    en: "Twenty-Eight rules, scoring and variations (Pagat)",
+    hi: "Twenty-Eight (28) के नियम, scoring और variations, English (Pagat)",
+  },
+  seep: {
+    href: PAGAT_SEEP,
+    en: "Seep rules, houses, scoring and variations (Pagat)",
+    hi: "Seep के नियम, घर, scoring और variations, English (Pagat)",
+  },
   brag: {
     href: PAGAT_BRAG,
     en: "Three Card Brag rules and hand order (Pagat)",
@@ -62,7 +74,8 @@ const SOURCES = {
   },
 } as const;
 
-type Props = { ids: (keyof typeof SOURCES)[]; lang?: "en" | "hi"; inline?: boolean };
+export type SourceId = keyof typeof SOURCES;
+type Props = { ids: SourceId[]; lang?: "en" | "hi"; inline?: boolean };
 
 export default function Sources({ ids, lang = "en", inline = false }: Props) {
   const title = lang === "hi" ? "स्रोत" : "Sources";

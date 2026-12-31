@@ -74,7 +74,7 @@ export default function CallBreakRules() {
               ["Extra tricks", "+0.1 each", "No bonus"],
               ["Rounds", "5", "Any number you agree"],
             ] } },
-            { p: "Call Break is closely related to Call Bridge and Spades. For more games with the same pack, see our [Indian card games list](/blog/card-games-list) or learn [13 card rummy](/blog/how-to-play-rummy)." },
+            { p: "Call Break is closely related to Call Bridge and Spades. For a team game with bidding, read the [28 card game rules](/blog/28-card-game-rules). For more games with the same pack, see our [Indian card games list](/blog/card-games-list) or learn [13 card rummy](/blog/how-to-play-rummy)." },
           ],
         },
       ]}

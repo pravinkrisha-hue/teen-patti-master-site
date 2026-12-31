@@ -1,6 +1,8 @@
 import React from "react";
 import Link from "next/link";
 import { updatedMonth } from "./pageInfo";
+import BlindSeenCalculator from "@/app/components/tools/BlindSeenCalculator";
+import Sources from "@/content/Sources";
 
 const SLUG = "teen-patti-blind-vs-seen";
 
@@ -26,6 +28,22 @@ const faqs = [
     a: "Chaal is the word for a seen bet, which you place after looking at your cards. The seen amount is at least twice the blind amount at the same table.",
   },
   {
+    q: "What is the blind rule in Teen Patti?",
+    a: "A blind player bets without looking at their cards, and pays from 1 to 2 times the current stake. A seen player pays from 2 to 4 times the current stake. You can look at your cards when your turn comes, and you are a seen player from then on.",
+  },
+  {
+    q: "Can a seen player ask for a show against a blind player?",
+    a: "Not under the classic rules. If two players are left and one is still blind, the seen player can only bet or pack. The blind player can ask for a show by paying the current stake.",
+  },
+  {
+    q: "How many times can you play blind in Teen Patti?",
+    a: "The classic rules set no limit. Some tables allow a fixed number of blind turns, such as three, and then you must look at your cards. Check the rules screen or agree before you start.",
+  },
+  {
+    q: "Can a blind player ask for a side show?",
+    a: "No. A side show is for seen players, because both players must know their cards to compare them.",
+  },
+  {
     q: "What are the chances my blind cards are good?",
     a: "Three unseen cards are a Pair or better 25.61% of the time (about 1 in 4), a Colour or better 8.67% and a Sequence or better 3.71% (about 1 in 27). The other 74.39% are High Card hands.",
   },
@@ -44,6 +62,25 @@ const example: [string, string, string, string][] = [
   ["Round 1", "Priya plays blind and bets ₹10", "Half of the seen bet", "Cards still face down"],
   ["Round 2", "Priya looks at her cards and bets ₹20", "Seen bet, at least twice the blind bet", "Now she can judge her hand"],
   ["Choice", "If she had looked in round 1, that bet would be ₹20", "Going blind saved ₹10 in that round", "Looking early costs more"],
+];
+
+const limits: [string, string, string][] = [
+  ["Smallest bet", "1 × the current stake", "2 × the current stake"],
+  ["Largest bet", "2 × the current stake", "4 × the current stake"],
+  ["Stake for the next player", "The amount you bet", "Half the amount you bet"],
+  ["Asking for a show", "Yes, for 1 × the stake", "Only if the other player is seen, for 2 × the stake"],
+  ["Asking for a side show", "No", "Yes, with the player before you"],
+];
+
+const round: [string, string, string, string][] = [
+  ["Start", "Four players put in a boot of 10", "10", "40"],
+  ["Asha, blind", "Bets 10, the smallest blind bet", "10", "50"],
+  ["Bala", "Looks at his cards and packs", "10", "50"],
+  ["Chitra, seen", "Can bet 20 to 40. Bets 40, so the stake becomes half of that", "20", "90"],
+  ["Dev, blind", "Can bet 20 to 40. Bets 20", "20", "110"],
+  ["Asha, now seen", "Looks at her cards. Can bet 40 to 80. Bets 40", "20", "150"],
+  ["Chitra", "Packs, so two players are left", "20", "150"],
+  ["Dev, blind", "Pays 20 and asks for a show. The better hand takes the pot", "20", "170"],
 ];
 
 const th = "p-3 text-left text-xs uppercase tracking-wider text-amber-300 font-semibold";
@@ -132,6 +169,32 @@ export default function TeenPattiBlindVsSeen() {
       </section>
 
       <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">Blind and seen betting limits</h2>
+        <p>
+          Every bet is measured against the <strong className="text-white">current stake</strong>. It starts as the boot
+          amount and changes with each bet. These are the classic limits:
+        </p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-sm min-w-[560px]">
+            <thead className="bg-slate-900/80">
+              <tr><th className={th}>Rule</th><th className={th}>Blind</th><th className={th}>Seen (chaal)</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {limits.map(([p, b, s]) => (
+                <tr key={p}><td className="p-3 font-semibold text-white">{p}</td><td className="p-3">{b}</td><td className="p-3">{s}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>
+          The third row is the one people miss. If a seen player bets 40, the stake becomes 20, not 40. The next blind player
+          can stay in for 20.
+        </p>
+        <h3 className="text-lg font-semibold text-white">Blind and seen bet calculator</h3>
+        <BlindSeenCalculator />
+      </section>
+
+      <section className="space-y-4">
         <h2 className="text-2xl sm:text-3xl font-bold text-white">Blind vs seen: comparison table</h2>
         <div className="overflow-x-auto rounded-2xl border border-slate-800">
           <table className="w-full text-sm min-w-[560px]">
@@ -187,6 +250,27 @@ export default function TeenPattiBlindVsSeen() {
           In round 1, Priya stays blind and pays ₹10. In round 2, she looks at her cards and pays the seen bet of ₹20. Over these
           two rounds, the blind choice kept ₹10 in her pocket that she would otherwise have paid. This is only an illustration.
           The amounts and how the boot combines with the first bet can differ by app, so check the table&apos;s rules screen.
+        </p>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl sm:text-3xl font-bold text-white">A full round with blind and seen players</h2>
+        <p>Follow one hand from the boot to the show. The amounts are chips, and everyone sits in the order shown.</p>
+        <div className="overflow-x-auto rounded-2xl border border-slate-800">
+          <table className="w-full text-sm min-w-[560px]">
+            <thead className="bg-slate-900/80">
+              <tr><th className={th}>Player</th><th className={th}>What they do</th><th className={th}>Stake after</th><th className={th}>Pot</th></tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800">
+              {round.map(([p, w, s, pot], i) => (
+                <tr key={i}><td className="p-3 font-semibold text-white">{p}</td><td className="p-3">{w}</td><td className="p-3">{s}</td><td className="p-3">{pot}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Dev never looked at his cards, so his show cost only 20. Asha was seen and Dev was blind, so she could not have asked
+          for the show herself.
         </p>
       </section>
 
@@ -274,6 +358,8 @@ export default function TeenPattiBlindVsSeen() {
           ))}
         </div>
       </section>
+
+      <Sources ids={["teenPatti"]} />
 
       <p className="text-xs text-slate-400">
         For players 18+ only. Set a budget and play for fun. Read our{" "}
