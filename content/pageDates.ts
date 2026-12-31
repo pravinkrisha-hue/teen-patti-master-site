@@ -125,7 +125,7 @@ export const BLOG_DATES: Record<string, string> = {
   "teen-patti-bluffing-tips": "2026-11-28",
   "teen-patti-bluffing-tips-hindi": "2026-11-28",
   "teen-patti-faceoff-potluck-revolving-joker": "2026-11-28",
-  "teen-patti-faceoff-potluck-revolving-joker-hindi": "2026-12-31",
+  "teen-patti-faceoff-potluck-revolving-joker-hindi": "2026-11-28",
   "points-rummy": "2026-12-26",
   "points-rummy-hindi": "2026-12-16",
   "deals-rummy": "2026-11-28",
