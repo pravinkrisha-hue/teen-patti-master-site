@@ -23,7 +23,7 @@ export default function Score28({ lang = "en" }: { lang?: "en" | "hi" }) {
         <label className="space-y-2"><span className="block font-semibold text-white">{t.won}</span><select value={won} onChange={(e) => setWon(Number(e.target.value))} className={box}>{options(0)}</select></label>
       </div>
       <p role="status" className="bg-amber-500/10 border border-amber-500/30 rounded-xl p-4">
-        <strong className="text-amber-300">{made ? t.made : t.missed}.</strong> {t.line(bid, won, made ? win : -(win + 1))}
+        <strong className="text-amber-300">{made ? t.made : t.missed}{lang === "hi" ? "।" : "."}</strong> {t.line(bid, won, made ? win : -(win + 1))}
       </p>
     </div>
   );

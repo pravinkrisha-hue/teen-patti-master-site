@@ -56,7 +56,7 @@ export default function SequenceCheck({ lang = "en" }: { lang?: "en" | "hi" }) {
       <p role="status" className="bg-amber-500/10 border border-amber-500/30 rounded-xl p-4">
         {result ? (
           <>
-            <strong className="text-amber-300 text-lg">{lang === "hi" ? HI[result.name] : result.name}.</strong>{" "}
+            <strong className="text-amber-300 text-lg">{lang === "hi" ? `${HI[result.name]}।` : `${result.name}.`}</strong>{" "}
             {result.place ? t.place(result.place) : result.name === "Trail" ? "" : t.not} {t.beats(result.pct)}
           </>
         ) : t.same}
