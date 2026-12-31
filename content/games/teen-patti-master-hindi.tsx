@@ -50,7 +50,7 @@ const handDetails = [
 const installSteps = [
   "APK download करें: APK फ़ाइल ऐप की अपनी website से लें।",
   "Download की अनुमति दें: browser पर File might be harmful संदेश दिखे, तो Download anyway दबाएँ। Android Google Play के बाहर की हर APK फ़ाइल पर यही संदेश दिखाता है।",
-  "Install की अनुमति दें: Settings &gt; Security &amp; Privacy &gt; Install Unknown Apps में जाकर अपने browser या file manager के लिए इसे चालू करें।",
+  "Install की अनुमति दें: Settings > Security & Privacy > Install Unknown Apps में जाकर अपने browser या file manager के लिए इसे चालू करें।",
   "Install करें: Downloads folder खोलें, APK फ़ाइल दबाएँ और Install करें।",
   "ऐप खोलें और permissions देखें: launch करके permissions screen पढ़ लें। एक card game को बस basic storage और network access चाहिए।",
 ];

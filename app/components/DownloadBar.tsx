@@ -23,7 +23,7 @@ export default function DownloadBar({ hindi = false }: { hindi?: boolean }) {
         prefetch={false}
         className="shrink-0 bg-gradient-to-r from-amber-500 to-yellow-400 text-slate-950 font-extrabold text-sm px-5 py-2.5 rounded-xl shadow hover:scale-105 transition"
       >
-        {hindi ? "हाथों की ranking देखें" : "See the hand rankings"}
+        {hindi ? "हाथों की ranking देखें" : "See the Teen Patti hands chart"}
       </Link>
     </div>
   );

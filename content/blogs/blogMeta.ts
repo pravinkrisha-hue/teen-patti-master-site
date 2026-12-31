@@ -131,7 +131,7 @@ export const BLOG_TITLES: Record<string, string> = {
 export const BLOG_DESCRIPTIONS: Record<string, string> = {
   "card-games-list": "List of 18 popular Indian card games with players, goal and rules: Rummy, Teen Patti, Call Break, Court Piece, Mendikot, Satte pe Satta, Bhabhi, 28, 29 and more.",
   "tash-game-list-hindi": "ताश के 18 मशहूर खेलों के नाम, खिलाड़ी और नियम: Rummy, तीन पत्ती, Call Break, कोट पीस, मेंढीकोट, सत्ते पे सत्ता, भाभी, 28, 29। 2, 3 और 4 लोगों के लिए सही खेल चुनें।",
-  "call-break-rules": "Call Break rules for 4 players: 13 cards each, spades as trump, how to call, when you must play higher, scoring with 0.1 for extra tricks, plus a free score sheet that adds up for you.",
+  "call-break-rules": "Call Break rules for 4 players: 13 cards each, spades as trump, how to call, when to play higher and how to score, plus a free score sheet that adds up for you.",
   "call-break-kaise-khele": "Call Break कैसे खेलें: 13-13 पत्ते, हुकुम trump, call करने का तरीका, चाल के नियम, points की गिनती उदाहरण के साथ, और जीतने के 5 आसान टिप्स।",
   "29-card-game-rules": "29 card game rules for 4 players: 32 cards, Jack highest, card points (28 in all), bidding from 15 or 16, the hidden trump, the Pair and scoring with examples.",
   "29-card-game-kaise-khele": "29 (उनतीस) कैसे खेलें: 32 पत्ते, गुलाम सबसे बड़ा, पत्तों के 28 points, बोली लगाना, छुपा हुआ trump, Pair और scoring उदाहरण के साथ, और जीतने के 5 टिप्स।",
@@ -158,7 +158,7 @@ export const BLOG_DESCRIPTIONS: Record<string, string> = {
   "andar-bahar-rules": "Andar Bahar rules in simple steps: the middle card, which side is dealt first, an example round, exact odds (51.5% for the first side) and how to play at home.",
   "andar-bahar-kaise-khele": "अंदर बाहर कैसे खेलें: बीच का पत्ता, पहला पत्ता किस तरफ जाता है, एक पूरा उदाहरण, जीतने के सही chances (51.5% और 48.5%) और घर पर बिना पैसे खेलने का तरीका।",
   "how-to-play-poker": "Learn Texas Hold'em poker: the blinds, flop, turn and river, all 10 hand rankings with card pictures and exact odds, and what check, call, raise and fold mean.",
-  "poker-kaise-khele": "Poker rules in Hindi: Texas Hold'em कैसे खेलें, flop, turn और river, सभी 10 hands की ranking पत्तों की तस्वीरों के साथ, और check, call, raise, fold का मतलब हिंदी में।",
+  "poker-kaise-khele": "Poker rules in Hindi: Texas Hold'em कैसे खेलें, flop, turn और river, सभी 10 hands की ranking तस्वीरों के साथ, और check, call, raise, fold का मतलब।",
   "ludo-rules": "Ludo rules made simple: opening a token with a 6, safe squares, captures, three sixes in a row and reaching home, plus house rules to agree and 6 tips to win.",
   "ludo-kaise-khele": "Ludo कैसे खेलें: 6 पर गोटी खोलना, safe खाने, गोटी काटना, लगातार तीन बार 6 का नियम, घर पहुँचना, और ludo जीतने के लिए 6 आसान टिप्स।",
   "teen-patti-sequence-list-english": "Teen Patti (3 Patti) sequence list in English: the winning order from Trail to High Card, the biggest sequence A-K-Q, colour ranking, and how ties are decided.",

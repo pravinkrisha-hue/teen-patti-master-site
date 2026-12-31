@@ -176,7 +176,9 @@ export default function TeenPattiFaceoffPotluckRevolvingJokerHindi() {
           <Link href="/blog/teen-patti-variations-hindi" className="text-amber-400 underline">Teen Patti variations (हिंदी)</Link>{" "}
           पढ़ें। Hand की कीमत जाँचने के लिए{" "}
           <Link href="/tools/teen-patti-calculator-hindi" className="text-amber-400 underline">Teen Patti calculator (हिंदी)</Link>{" "}
-          भी काम आ सकता है। पहला hand खेलने से पहले rules screen पढ़ें, और मज़े के लिए खेलें।
+          भी काम आ सकता है। पाँच पत्तों वाला खेल सीखना हो, तो{" "}
+          <Link href="/blog/poker-kaise-khele" className="text-amber-400 underline">Poker rules in Hindi</Link>{" "}
+          पढ़ें। पहला hand खेलने से पहले rules screen पढ़ें, और मज़े के लिए खेलें।
         </p>
       </section>
 
