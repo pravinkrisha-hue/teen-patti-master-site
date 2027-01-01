@@ -292,6 +292,8 @@ export default function HowToPlayRummy() {
           <Link href="/games/junglee-rummy" className="text-amber-400 underline">Junglee Rummy</Link>, or compare the two
           favourite Indian card games in <Link href="/blog/teen-patti-master-vs-rummy" className="text-amber-400 underline">Teen Patti vs Rummy</Link>.
           Like quick 3-card rounds? Start with <Link href="/blog/teen-patti-master-game" className="text-amber-400 underline">how to play Teen Patti</Link>.
+          Want a longer game? Marriage is a Nepali relative of rummy with 21 cards each, and Play Marriage explains the{" "}
+          <a href="https://playmarriage.app/rules/" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">21 card Marriage rules</a>.
           Playing for money online? Our <Link href="/blog/is-teen-patti-master-legal" className="text-amber-400 underline">PROGA 2025 guide</Link> explains the law.
         </p>
       </section>
